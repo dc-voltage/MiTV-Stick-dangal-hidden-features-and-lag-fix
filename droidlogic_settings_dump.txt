@@ -1,0 +1,351 @@
+Activity Resolver Table:
+  Non-Data Actions:
+      android.settings.DISPLAY_SETTINGS:
+        374ff9c com.droidlogic.tv.settings/.display.DisplayActivity filter 8cde65c
+          Action: "android.intent.action.MAIN"
+          Action: "com.android.settings.DISPLAY_SETTINGS"
+          Action: "android.settings.DISPLAY_SETTINGS"
+          Category: "android.intent.category.DEFAULT"
+          Category: "android.intent.category.VOICE_LAUNCH"
+          Category: "com.android.settings.SHORTCUT"
+      android.intent.action.MAIN:
+        60116d com.droidlogic.tv.settings/.MainSettings filter 8a5fccf
+          Action: "android.intent.action.MAIN"
+          Category: "android.intent.category.LEANBACK_SETTINGS"
+        374ff9c com.droidlogic.tv.settings/.display.DisplayActivity filter 8cde65c
+          Action: "android.intent.action.MAIN"
+          Action: "com.android.settings.DISPLAY_SETTINGS"
+          Action: "android.settings.DISPLAY_SETTINGS"
+          Category: "android.intent.category.DEFAULT"
+          Category: "android.intent.category.VOICE_LAUNCH"
+          Category: "com.android.settings.SHORTCUT"
+        584d1a2 com.droidlogic.tv.settings/.SoundActivity filter 3034d65
+          Action: "android.intent.action.MAIN"
+          Action: "com.android.settings.SOUND_SETTINGS"
+          Action: "android.settings.SOUND_SETTINGS"
+          Category: "android.intent.category.DEFAULT"
+          Category: "android.intent.category.VOICE_LAUNCH"
+          Category: "com.android.settings.SHORTCUT"
+      android.settings.SOUND_SETTINGS:
+        584d1a2 com.droidlogic.tv.settings/.SoundActivity filter 3034d65
+          Action: "android.intent.action.MAIN"
+          Action: "com.android.settings.SOUND_SETTINGS"
+          Action: "android.settings.SOUND_SETTINGS"
+          Category: "android.intent.category.DEFAULT"
+          Category: "android.intent.category.VOICE_LAUNCH"
+          Category: "com.android.settings.SHORTCUT"
+      com.android.settings.DISPLAY_SETTINGS:
+        374ff9c com.droidlogic.tv.settings/.display.DisplayActivity filter 8cde65c
+          Action: "android.intent.action.MAIN"
+          Action: "com.android.settings.DISPLAY_SETTINGS"
+          Action: "android.settings.DISPLAY_SETTINGS"
+          Category: "android.intent.category.DEFAULT"
+          Category: "android.intent.category.VOICE_LAUNCH"
+          Category: "com.android.settings.SHORTCUT"
+      com.android.settings.SOUND_SETTINGS:
+        584d1a2 com.droidlogic.tv.settings/.SoundActivity filter 3034d65
+          Action: "android.intent.action.MAIN"
+          Action: "com.android.settings.SOUND_SETTINGS"
+          Action: "android.settings.SOUND_SETTINGS"
+          Category: "android.intent.category.DEFAULT"
+          Category: "android.intent.category.VOICE_LAUNCH"
+          Category: "com.android.settings.SHORTCUT"
+
+Receiver Resolver Table:
+  Non-Data Actions:
+      android.intent.action.BOOT_COMPLETED:
+        5eddfba com.droidlogic.tv.settings/.BluetoothAutoPairReceiver filter 85d5fa9
+          Action: "android.intent.action.BOOT_COMPLETED"
+          mPriority=1000, mOrder=0, mHasPartialTypes=false
+        44f1e6b com.droidlogic.tv.settings/.tvoption.SoundSetReceiver filter 89d692e
+          Action: "android.intent.action.BOOT_COMPLETED"
+          mPriority=1000, mOrder=0, mHasPartialTypes=false
+
+Registered ContentProviders:
+  com.droidlogic.tv.settings/.database.TvControlDataProvider:
+    Provider{cf1d842 com.droidlogic.tv.settings/.database.TvControlDataProvider}
+
+ContentProvider Authorities:
+  [com.droidlogic.tv.settings]:
+    Provider{cf1d842 com.droidlogic.tv.settings/.database.TvControlDataProvider}
+      applicationInfo=ApplicationInfo{c172e59 com.droidlogic.tv.settings}
+
+Key Set Manager:
+  [com.droidlogic.tv.settings]
+      Signing KeySets: 1
+
+Packages:
+  Package [com.droidlogic.tv.settings] (53fd23f):
+    userId=1000
+    sharedUser=SharedUserSetting{e21ac54 android.uid.system/1000}
+    pkg=Package{f3f8730 com.droidlogic.tv.settings}
+    codePath=/vendor/app/DroidTvSettings
+    resourcePath=/vendor/app/DroidTvSettings
+    legacyNativeLibraryDir=/vendor/app/DroidTvSettings/lib
+    primaryCpuAbi=armeabi-v7a
+    secondaryCpuAbi=null
+    versionCode=1 minSdk=23 targetSdk=28
+    versionName=1.0
+    splits=[base]
+    apkSigningVersion=3
+    applicationInfo=ApplicationInfo{c172e59 com.droidlogic.tv.settings}
+    flags=[ SYSTEM HAS_CODE ALLOW_CLEAR_USER_DATA ALLOW_BACKUP ]
+    privateFlags=[ PRIVATE_FLAG_ACTIVITIES_RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION DEFAULT_TO_DEVICE_PROTECTED_STORAGE DIRECT_BOOT_AWARE VENDOR ]
+    dataDir=/data/user_de/0/com.droidlogic.tv.settings
+    supportsScreens=[small, medium, large, xlarge, resizeable, anyDensity]
+    usesLibraries:
+      droidlogic.software.core
+      droidlogic.tv.software.core
+    usesLibraryFiles:
+      /vendor/framework/droidlogic.jar
+      /vendor/framework/droidlogic-tv.jar
+    timeStamp=2008-12-31 21:30:00
+    firstInstallTime=2008-12-31 21:30:00
+    lastUpdateTime=2008-12-31 21:30:00
+    signatures=PackageSignatures{3fabf53 version:3, signatures:[3f47b269], past signatures:[]}
+    installPermissionsFixed=true
+    pkgFlags=[ SYSTEM HAS_CODE ALLOW_CLEAR_USER_DATA ALLOW_BACKUP ]
+    requested permissions:
+      android.permission.BLUETOOTH
+      android.permission.BLUETOOTH_ADMIN
+      android.permission.REBOOT
+      android.permission.WRITE_SETTINGS
+      android.permission.WRITE_SECURE_SETTINGS
+      com.android.setupwizard.permission.SETUP
+      droidlogic.permission.SYSTEM_CONTROL
+      android.permission.SYSTEM_ALERT_WINDOW
+      com.netflix.ninja.permission.ESN
+      android.permission.INTERACT_ACROSS_USERS
+      android.permission.WRITE_EXTERNAL_STORAGE
+      android.permission.READ_PHONE_STATE
+      android.permission.READ_EXTERNAL_STORAGE
+    install permissions:
+      android.permission.REAL_GET_TASKS: granted=true
+      android.permission.DOWNLOAD_WITHOUT_NOTIFICATION: granted=true
+      android.permission.WRITE_SETTINGS: granted=true
+      com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE: granted=true
+      android.permission.CONTROL_KEYGUARD: granted=true
+      android.permission.CONFIGURE_WIFI_DISPLAY: granted=true
+      android.permission.USE_CREDENTIALS: granted=true
+      android.permission.MODIFY_AUDIO_SETTINGS: granted=true
+      android.permission.INSTALL_LOCATION_PROVIDER: granted=true
+      android.permission.USE_RESERVED_DISK: granted=true
+      android.permission.MANAGE_ACCOUNTS: granted=true
+      android.permission.SYSTEM_ALERT_WINDOW: granted=true
+      android.permission.CLEAR_APP_USER_DATA: granted=true
+      android.permission.INSTALL_PACKAGES: granted=true
+      android.permission.SHUTDOWN: granted=true
+      android.permission.CHANGE_COMPONENT_ENABLED_STATE: granted=true
+      android.permission.MODIFY_PARENTAL_CONTROLS: granted=true
+      android.permission.NETWORK_SETTINGS: granted=true
+      android.permission.CHANGE_NETWORK_STATE: granted=true
+      android.permission.FOREGROUND_SERVICE: granted=true
+      android.permission.RECEIVE_BOOT_COMPLETED: granted=true
+      android.permission.PEERS_MAC_ADDRESS: granted=true
+      android.permission.DEVICE_POWER: granted=true
+      android.permission.SET_TIME_ZONE: granted=true
+      com.android.providers.tv.permission.READ_EPG_DATA: granted=true
+      android.permission.READ_PROFILE: granted=true
+      android.permission.BLUETOOTH: granted=true
+      android.permission.CHANGE_WIFI_MULTICAST_STATE: granted=true
+      android.permission.DVB_DEVICE: granted=true
+      com.google.android.assistant.WRITE_HOTWORD_STATE: granted=true
+      android.permission.WRITE_MEDIA_STORAGE: granted=true
+      com.android.setupwizard.permission.SETUP: granted=true
+      android.permission.GET_TASKS: granted=true
+      android.permission.INTERNET: granted=true
+      android.permission.TV_INPUT_HARDWARE: granted=true
+      android.permission.BLUETOOTH_ADMIN: granted=true
+      android.permission.CONTROL_VPN: granted=true
+      com.android.providers.tv.permission.WRITE_EPG_DATA: granted=true
+      android.permission.ACCESS_INSTANT_APPS: granted=true
+      mitv.tvsetup.permission.CHANGE_APP_STATE: granted=true
+      android.permission.GET_PACKAGE_SIZE: granted=true
+      android.permission.INTERACT_ACROSS_USERS_FULL: granted=true
+      android.permission.PACKAGE_USAGE_STATS: granted=true
+      android.permission.MOUNT_UNMOUNT_FILESYSTEMS: granted=true
+      android.permission.GET_ACCOUNTS_PRIVILEGED: granted=true
+      android.permission.WRITE_SECURE_SETTINGS: granted=true
+      android.permission.MOVE_PACKAGE: granted=true
+      android.permission.TRIGGER_TIME_ZONE_RULES_CHECK: granted=true
+      android.permission.BROADCAST_STICKY: granted=true
+      android.permission.BLUETOOTH_PRIVILEGED: granted=true
+      android.intent.category.MASTER_CLEAR.permission.C2D_MESSAGE: granted=true
+      android.permission.BIND_JOB_SERVICE: granted=true
+      android.permission.CONFIRM_FULL_BACKUP: granted=true
+      android.permission.SET_TIME: granted=true
+      android.permission.CHANGE_WIFI_STATE: granted=true
+      com.android.providers.tv.permission.ACCESS_ALL_EPG_DATA: granted=true
+      android.permission.MANAGE_USERS: granted=true
+      android.permission.SET_PREFERRED_APPLICATIONS: granted=true
+      android.permission.DELETE_CACHE_FILES: granted=true
+      android.permission.ACCESS_NETWORK_STATE: granted=true
+      android.permission.DISABLE_KEYGUARD: granted=true
+      android.permission.BACKUP: granted=true
+      android.permission.CHANGE_CONFIGURATION: granted=true
+      android.permission.LOCAL_MAC_ADDRESS: granted=true
+      android.permission.READ_LOGS: granted=true
+      android.permission.COPY_PROTECTED_DATA: granted=true
+      android.permission.INTERACT_ACROSS_USERS: granted=true
+      com.netflix.ninja.permission.ESN: granted=true
+      com.netflix.ninja.permission.NETFLIX_KEY: granted=true
+      mitv.permission.ACCESS_INNER_APPLICATION: granted=true
+      android.permission.KILL_BACKGROUND_PROCESSES: granted=true
+      android.permission.CHANGE_HDMI_CEC_ACTIVE_SOURCE: granted=true
+      android.permission.WRITE_USER_DICTIONARY: granted=true
+      android.permission.REBOOT: granted=true
+      android.permission.REQUEST_DELETE_PACKAGES: granted=true
+      android.permission.MANAGE_DEVICE_ADMINS: granted=true
+      com.android.tv.permission.RECEIVE_INPUT_EVENT: granted=true
+      droidlogic.permission.SYSTEM_CONTROL: granted=true
+      android.permission.READ_CONTENT_RATING_SYSTEMS: granted=true
+      android.permission.GLOBAL_SEARCH: granted=true
+      com.google.android.assistant.READ_HOTWORD_STATE: granted=true
+      android.permission.SEND_SHOW_SUSPENDED_APP_DETAILS: granted=true
+      android.permission.OVERRIDE_WIFI_CONFIG: granted=true
+      android.permission.FORCE_STOP_PACKAGES: granted=true
+      com.android.providers.tv.permission.ACCESS_WATCHED_PROGRAMS: granted=true
+      android.permission.VIBRATE: granted=true
+      android.permission.HDMI_CEC: granted=true
+      android.permission.READ_USER_DICTIONARY: granted=true
+      android.permission.MANAGE_SCOPED_ACCESS_DIRECTORY_PERMISSIONS: granted=true
+      android.permission.ACCESS_WIFI_STATE: granted=true
+      android.permission.DUMP: granted=true
+      android.permission.LOCATION_HARDWARE: granted=true
+      android.permission.WAKE_LOCK: granted=true
+      android.permission.INJECT_EVENTS: granted=true
+      android.permission.BIND_NETWORK_RECOMMENDATION_SERVICE: granted=true
+      android.permission.DELETE_PACKAGES: granted=true
+    User 0: ceDataInode=-4294967031 installed=true hidden=false suspended=false stopped=false notLaunched=false enabled=0 instant=false virtual=false
+
+Shared users:
+  SharedUser [android.uid.system] (e21ac54):
+    userId=1000
+    install permissions:
+      android.permission.REAL_GET_TASKS: granted=true
+      android.permission.DOWNLOAD_WITHOUT_NOTIFICATION: granted=true
+      android.permission.WRITE_SETTINGS: granted=true
+      com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE: granted=true
+      android.permission.CONTROL_KEYGUARD: granted=true
+      android.permission.CONFIGURE_WIFI_DISPLAY: granted=true
+      android.permission.USE_CREDENTIALS: granted=true
+      android.permission.MODIFY_AUDIO_SETTINGS: granted=true
+      android.permission.INSTALL_LOCATION_PROVIDER: granted=true
+      android.permission.USE_RESERVED_DISK: granted=true
+      android.permission.MANAGE_ACCOUNTS: granted=true
+      android.permission.SYSTEM_ALERT_WINDOW: granted=true
+      android.permission.CLEAR_APP_USER_DATA: granted=true
+      android.permission.INSTALL_PACKAGES: granted=true
+      android.permission.SHUTDOWN: granted=true
+      android.permission.CHANGE_COMPONENT_ENABLED_STATE: granted=true
+      android.permission.MODIFY_PARENTAL_CONTROLS: granted=true
+      android.permission.NETWORK_SETTINGS: granted=true
+      android.permission.CHANGE_NETWORK_STATE: granted=true
+      android.permission.FOREGROUND_SERVICE: granted=true
+      android.permission.RECEIVE_BOOT_COMPLETED: granted=true
+      android.permission.PEERS_MAC_ADDRESS: granted=true
+      android.permission.DEVICE_POWER: granted=true
+      android.permission.SET_TIME_ZONE: granted=true
+      com.android.providers.tv.permission.READ_EPG_DATA: granted=true
+      android.permission.READ_PROFILE: granted=true
+      android.permission.BLUETOOTH: granted=true
+      android.permission.CHANGE_WIFI_MULTICAST_STATE: granted=true
+      android.permission.DVB_DEVICE: granted=true
+      com.google.android.assistant.WRITE_HOTWORD_STATE: granted=true
+      android.permission.WRITE_MEDIA_STORAGE: granted=true
+      com.android.setupwizard.permission.SETUP: granted=true
+      android.permission.GET_TASKS: granted=true
+      android.permission.INTERNET: granted=true
+      android.permission.TV_INPUT_HARDWARE: granted=true
+      android.permission.BLUETOOTH_ADMIN: granted=true
+      android.permission.CONTROL_VPN: granted=true
+      com.android.providers.tv.permission.WRITE_EPG_DATA: granted=true
+      android.permission.ACCESS_INSTANT_APPS: granted=true
+      mitv.tvsetup.permission.CHANGE_APP_STATE: granted=true
+      android.permission.GET_PACKAGE_SIZE: granted=true
+      android.permission.INTERACT_ACROSS_USERS_FULL: granted=true
+      android.permission.PACKAGE_USAGE_STATS: granted=true
+      android.permission.MOUNT_UNMOUNT_FILESYSTEMS: granted=true
+      android.permission.GET_ACCOUNTS_PRIVILEGED: granted=true
+      android.permission.WRITE_SECURE_SETTINGS: granted=true
+      android.permission.MOVE_PACKAGE: granted=true
+      android.permission.TRIGGER_TIME_ZONE_RULES_CHECK: granted=true
+      android.permission.BROADCAST_STICKY: granted=true
+      android.permission.BLUETOOTH_PRIVILEGED: granted=true
+      android.intent.category.MASTER_CLEAR.permission.C2D_MESSAGE: granted=true
+      android.permission.BIND_JOB_SERVICE: granted=true
+      android.permission.CONFIRM_FULL_BACKUP: granted=true
+      android.permission.SET_TIME: granted=true
+      android.permission.CHANGE_WIFI_STATE: granted=true
+      com.android.providers.tv.permission.ACCESS_ALL_EPG_DATA: granted=true
+      android.permission.MANAGE_USERS: granted=true
+      android.permission.SET_PREFERRED_APPLICATIONS: granted=true
+      android.permission.DELETE_CACHE_FILES: granted=true
+      android.permission.ACCESS_NETWORK_STATE: granted=true
+      android.permission.DISABLE_KEYGUARD: granted=true
+      android.permission.BACKUP: granted=true
+      android.permission.CHANGE_CONFIGURATION: granted=true
+      android.permission.LOCAL_MAC_ADDRESS: granted=true
+      android.permission.READ_LOGS: granted=true
+      android.permission.COPY_PROTECTED_DATA: granted=true
+      android.permission.INTERACT_ACROSS_USERS: granted=true
+      com.netflix.ninja.permission.ESN: granted=true
+      com.netflix.ninja.permission.NETFLIX_KEY: granted=true
+      mitv.permission.ACCESS_INNER_APPLICATION: granted=true
+      android.permission.KILL_BACKGROUND_PROCESSES: granted=true
+      android.permission.CHANGE_HDMI_CEC_ACTIVE_SOURCE: granted=true
+      android.permission.WRITE_USER_DICTIONARY: granted=true
+      android.permission.REBOOT: granted=true
+      android.permission.REQUEST_DELETE_PACKAGES: granted=true
+      android.permission.MANAGE_DEVICE_ADMINS: granted=true
+      com.android.tv.permission.RECEIVE_INPUT_EVENT: granted=true
+      droidlogic.permission.SYSTEM_CONTROL: granted=true
+      android.permission.READ_CONTENT_RATING_SYSTEMS: granted=true
+      android.permission.GLOBAL_SEARCH: granted=true
+      com.google.android.assistant.READ_HOTWORD_STATE: granted=true
+      android.permission.SEND_SHOW_SUSPENDED_APP_DETAILS: granted=true
+      android.permission.OVERRIDE_WIFI_CONFIG: granted=true
+      android.permission.FORCE_STOP_PACKAGES: granted=true
+      com.android.providers.tv.permission.ACCESS_WATCHED_PROGRAMS: granted=true
+      android.permission.VIBRATE: granted=true
+      android.permission.HDMI_CEC: granted=true
+      android.permission.READ_USER_DICTIONARY: granted=true
+      android.permission.MANAGE_SCOPED_ACCESS_DIRECTORY_PERMISSIONS: granted=true
+      android.permission.ACCESS_WIFI_STATE: granted=true
+      android.permission.DUMP: granted=true
+      android.permission.LOCATION_HARDWARE: granted=true
+      android.permission.WAKE_LOCK: granted=true
+      android.permission.INJECT_EVENTS: granted=true
+      android.permission.BIND_NETWORK_RECOMMENDATION_SERVICE: granted=true
+      android.permission.DELETE_PACKAGES: granted=true
+    User 0: 
+      gids=[1065, 3002, 1023, 3003, 3001, 1007]
+      runtime permissions:
+        android.permission.ACCESS_FINE_LOCATION: granted=true, flags=[ SYSTEM_FIXED GRANTED_BY_DEFAULT ]
+        android.permission.READ_TV_LISTINGS: granted=true, flags=[ SYSTEM_FIXED GRANTED_BY_DEFAULT ]
+        android.permission.READ_EXTERNAL_STORAGE: granted=true, flags=[ SYSTEM_FIXED GRANTED_BY_DEFAULT ]
+        android.permission.ACCESS_COARSE_LOCATION: granted=true, flags=[ SYSTEM_FIXED GRANTED_BY_DEFAULT ]
+        android.permission.READ_PHONE_STATE: granted=true, flags=[ SYSTEM_FIXED GRANTED_BY_DEFAULT ]
+        android.permission.GET_ACCOUNTS: granted=true, flags=[ SYSTEM_FIXED GRANTED_BY_DEFAULT ]
+        android.permission.WRITE_EXTERNAL_STORAGE: granted=true, flags=[ SYSTEM_FIXED GRANTED_BY_DEFAULT ]
+        android.permission.RECORD_AUDIO: granted=true, flags=[ SYSTEM_FIXED GRANTED_BY_DEFAULT ]
+        android.permission.READ_CONTACTS: granted=true, flags=[ SYSTEM_FIXED GRANTED_BY_DEFAULT ]
+
+Package Changes:
+  Sequence number=20
+  User 0:
+    seq=1, package=com.google.android.tvrecommendations
+    seq=3, package=com.google.android.gms
+    seq=5, package=com.sonyliv
+    seq=19, package=com.netflix.ninja
+
+
+Dexopt state:
+  [com.droidlogic.tv.settings]
+    path: /vendor/app/DroidTvSettings/DroidTvSettings.apk
+      arm: [status=speed-profile] [reason=bg-dexopt]
+
+
+Compiler stats:
+  [com.droidlogic.tv.settings]
+    (No recorded stats)

@@ -1,0 +1,1664 @@
+Bluetooth Status
+  enabled: true
+  state: ON
+  address: 20:72:A9:21:D2:ED
+  name: MiPro
+  time since enabled: 00:10:06.670
+
+Enable log:
+  01-01 05:30:32  Enabled  due to SYSTEM_BOOT by android
+  11-02 13:38:24 Disabled  due to APPLICATION_REQUEST by android
+  11-02 14:53:02  Enabled  due to APPLICATION_REQUEST by android
+  11-02 15:52:09 Disabled  due to APPLICATION_REQUEST by android
+  11-02 17:33:39  Enabled  due to APPLICATION_REQUEST by android
+  11-02 18:40:31 Disabled  due to APPLICATION_REQUEST by android
+  11-02 21:14:36  Enabled  due to APPLICATION_REQUEST by android
+  11-02 22:12:24 Disabled  due to APPLICATION_REQUEST by android
+  11-03 08:38:54  Enabled  due to APPLICATION_REQUEST by android
+
+Bluetooth crashed 0 times
+
+0 BLE appsregistered
+
+
+AdapterProperties
+  Name: MiPro
+  Address: 20:72:A9:21:D2:ED
+  BluetoothClass: null
+  ScanMode: SCAN_MODE_CONNECTABLE_DISCOVERABLE
+  ConnectionState: STATE_CONNECTED
+  State: ON
+  MaxConnectedAudioDevices: 5
+  A2dpOffloadEnabled: false
+  Discovering: false
+  DiscoveryEndMs: 0
+  Bonded devices:
+    A4:D1:20:16:A4:4D [  LE  ] Xiaomi RC
+mSnoopLogSettingAtEnable = false
+
+AdapterState:
+ total records=4
+ rec[0]: time=11-03 08:38:56.430 processed=OffState org=OffState dest=TurningBleOnState what=3(0x3) BLE_TURN_ON
+ rec[1]: time=11-03 08:38:59.082 processed=TurningBleOnState org=TurningBleOnState dest=BleOnState what=7(0x7) BLE_STARTED
+ rec[2]: time=11-03 08:38:59.098 processed=BleOnState org=BleOnState dest=TurningOnState what=1(0x1) USER_TURN_ON
+ rec[3]: time=11-03 08:38:59.817 processed=TurningOnState org=TurningOnState dest=OnState what=5(0x5) BREDR_STARTED
+curState=OnState
+
+Profile: GattService
+  mAdvertisingServiceUuids:
+  mMaxScanFilters: 0
+
+GATT Scanner Map
+  Entries: 0
+
+GATT Client Map
+  Entries: 1
+
+  android.uid.bluetooth:1002
+  LE scans (started/stopped)         : 0 / 0
+  Scan time in ms (min/max/avg/total): 0 / 0 / 0 / 0
+  Total number of results            : 0
+
+GATT Server Map
+  Entries: 0
+
+GATT Handle Map
+  Entries: 0
+  Requests: 0
+
+Profile: HeadsetService
+  mMaxHeadsetConnections: 5
+  DefaultMaxHeadsetConnections: 5
+  mActiveDevice: null
+  isInbandRingingEnabled: false
+  isInbandRingingSupported: false
+  mInbandRingingRuntimeDisable: false
+  mAudioRouteAllowed: true
+  mVoiceRecognitionStarted: false
+  mVoiceRecognitionTimeoutEvent: null
+  mVirtualCallStarted: false
+  mDialingOutTimeoutEvent: null
+  mForceScoAudio: false
+  mCreated: true
+  mStarted: true
+  AudioManager.isBluetoothScoOn(): false
+  Telecom.isInCall(): false
+  Telecom.isRinging(): false
+
+Profile: A2dpService
+  mActiveDevice: null
+AVRCP:
+  mMediaAttributes: [MediaAttributes: none]
+  mTransportControlFlags: 0
+  mCurrentPlayState: PlaybackState {state=1, position=-1, buffered position=0, speed=0.0, updated=49157, actions=0, custom actions=[], active item id=-1, error=null}
+  mPlayStatusChangedNT: 1
+  mTrackChangedNT: 1
+  mPlaybackIntervalMs: 0
+  mPlayPosChangedNT: 1
+  mNextPosMs: -1
+  mPrevPosMs: -1
+  mFeatures: 0
+  mRemoteVolume: -1
+  mLastRemoteVolume: -1
+  mLastDirection: 0
+  mVolumeStep: 1
+  mAudioStreamMax: 100
+  mVolCmdSetInProgress: false
+  mAbsVolRetryTimes: 0
+  mVolumeMapping: {}
+  mMediaController: android.media.session.MediaController@2af4258 pkg com.android.tv
+  
+  Media Players:
+   *#1: MediaPlayerInfo com.android.tv (as 'Live TV') Type = 1, SubType = 0, Status = 0 Feature Bits [40 41 42 44 45 47 48 58] Controller: MediaController (com.android.tv@2af4258) HDMI3, null, null
+  
+  AddressedPlayer info:
+  mLastTrackIdSent: -1
+  mNowPlayingList: 0 elements
+  
+  0 passthrough operations: 
+  
+  Runtime Blacklisted Devices (absolute volume):
+    None
+
+Profile: HidHostService
+  mTargetDevice: null
+  mInputDevices:
+    A4:D1:20:16:A4:4D : 2
+
+Profile: PanService
+  mMaxPanDevices: 5
+  mPanIfName: bt-pan
+  mTetherOn: false
+  mPanDevices:
+
+Profile: BluetoothMapService
+  mRemoteDevice: null
+  sRemoteDeviceName: null
+  mState: 0
+  mAppObserver: com.android.bluetooth.map.BluetoothMapAppObserver@2e63fb1
+  mIsWaitingAuthorization: false
+  mRemoveTimeoutMsg: false
+  mPermission: 0
+  mAccountChanged: false
+  mBluetoothMnsObexClient: null
+  mMasInstanceMap:
+  mEnabledAccounts:
+
+Profile: AvrcpTargetService:
+  List of MediaControllers: size=1
+  <Active>   Media Player 1: com.android.tv
+    MediaController (com.android.tv@7573c96) HDMI3, null, null
+    Current Data:
+      Song: { mediaId="currsong" title="HDMI3" artist="" album="" duration=0 trackPosition=1/1 }
+      PlayState: PlaybackState {state=1, position=-1, buffered position=0, speed=0.0, updated=49157, actions=0, custom actions=[], active item id=-1, error=null}
+      Queue: size=1
+        { mediaId="currsong" title="HDMI3" artist="" album="" duration=0 trackPosition=1/1 }
+  
+  List of Browsers: size=0
+  AvrcpVolumeManager:
+    mCurrentDevice: null
+    Current System Volume: 50
+    Device Volume Memory Map:
+      Device Address    : Device Name    : Vol : AbsVol
+
+Profile: HidDeviceService
+
+Connection Events:
+  11-03 08:39:01.579 CONNECTED    a4:d1:20:16:a4:4d
+  11-03 08:39:01.448 CONNECTED    a4:d1:20:16:a4:4d
+  11-03 08:38:59.428 CONNECTED    a4:d1:20:16:a4:4d
+  11-03 08:38:59.424 CONNECTED    a4:d1:20:16:a4:4d
+
+Bond Events: 
+  Total Number of events: 0
+
+A2DP State:
+  TxQueue:
+  Counts (enqueue/dequeue/readbuf)                        : 0 / 0 / 0
+  Last update time ago in ms (enqueue/dequeue/readbuf)    : 0 / 0 / 0
+  Frames per packet (total/max/ave)                       : 0 / 0 / 0
+  Counts (flushed/dropped/dropouts)                       : 0 / 0 / 0
+  Counts (max dropped)                                    : 0
+  Last update time ago in ms (flushed/dropped)            : 0 / 0
+  Counts (underflow)                                      : 0
+  Bytes (underflow)                                       : 0
+  Last update time ago in ms (underflow)                  : 0
+  Enqueue deviation counts (overdue/premature)            : 0 / 0
+  Enqueue overdue scheduling time in ms (total/max/ave)   : 0 / 0 / 0
+  Enqueue premature scheduling time in ms (total/max/ave) : 0 / 0 / 0
+  Dequeue deviation counts (overdue/premature)            : 0 / 0
+  Dequeue overdue scheduling time in ms (total/max/ave)   : 0 / 0 / 0
+  Dequeue premature scheduling time in ms (total/max/ave) : 0 / 0 / 0
+
+A2DP Codecs and Peers State:
+  Active peer: null
+  Peer: 00:00:00:00:00:00
+    Number of sinks: 0
+    Number of sources: 0
+    Number of SEPs: 0
+    Number of received sinks: 0
+    Number of received sources: 0
+    Number of supported sinks: 0
+    Number of supported sources: 0
+    Acceptor: false
+    Reconfig needed: false
+    Opened: false
+    MTU: 0
+    UUID to connect: 0x0
+    BTA AV handle: 65
+  Peer: 00:00:00:00:00:00
+    Number of sinks: 0
+    Number of sources: 0
+    Number of SEPs: 0
+    Number of received sinks: 0
+    Number of received sources: 0
+    Number of supported sinks: 0
+    Number of supported sources: 0
+    Acceptor: false
+    Reconfig needed: false
+    Opened: false
+    MTU: 0
+    UUID to connect: 0x0
+    BTA AV handle: 66
+  Peer: 00:00:00:00:00:00
+    Number of sinks: 0
+    Number of sources: 0
+    Number of SEPs: 0
+    Number of received sinks: 0
+    Number of received sources: 0
+    Number of supported sinks: 0
+    Number of supported sources: 0
+    Acceptor: false
+    Reconfig needed: false
+    Opened: false
+    MTU: 0
+    UUID to connect: 0x0
+    BTA AV handle: 67
+  Peer: 00:00:00:00:00:00
+    Number of sinks: 0
+    Number of sources: 0
+    Number of SEPs: 0
+    Number of received sinks: 0
+    Number of received sources: 0
+    Number of supported sinks: 0
+    Number of supported sources: 0
+    Acceptor: false
+    Reconfig needed: false
+    Opened: false
+    MTU: 0
+    UUID to connect: 0x0
+    BTA AV handle: 68
+  Peer: 00:00:00:00:00:00
+    Number of sinks: 0
+    Number of sources: 0
+    Number of SEPs: 0
+    Number of received sinks: 0
+    Number of received sources: 0
+    Number of supported sinks: 0
+    Number of supported sources: 0
+    Acceptor: false
+    Reconfig needed: false
+    Opened: false
+    MTU: 0
+    UUID to connect: 0x0
+    BTA AV handle: 69
+  Peer: 00:00:00:00:00:00
+    Number of sinks: 0
+    Number of sources: 0
+    Number of SEPs: 0
+    Number of received sinks: 0
+    Number of received sources: 0
+    Number of supported sinks: 0
+    Number of supported sources: 0
+    Acceptor: false
+    Reconfig needed: false
+    Opened: false
+    MTU: 0
+    UUID to connect: 0x0
+    BTA AV handle: 70
+
+A2DP Source State: Enabled
+  Active peer: 00:00:00:00:00:00
+
+A2DP Sink State: Disabled
+
+BTA AV State:
+  State Machine State: INIT
+  Link signalling timer: Not scheduled
+  Accept signalling timer: Not scheduled
+  SDP A2DP source handle: 65542
+  SDP A2DP sink handle: 0
+  Features: 0x865b
+  Security mask: 0x12
+  SDP handle: 0
+  Disabling: false
+  SCO occupied: false
+  Connected audio channels: 0
+  Connected audio channels mask: 0x0
+  Streaming audio channels mask: 0x0
+  Registered audio channels mask: 0x3f
+  Connected LCBs mask: 0x0
+
+  Link control block: 0 peer: 00:00:00:00:00:00
+    Connected stream handle mask: 0x0
+    Index(+1) to LCB: 0
+
+  Link control block: 1 peer: 00:00:00:00:00:00
+    Connected stream handle mask: 0x0
+    Index(+1) to LCB: 0
+
+  Link control block: 2 peer: 00:00:00:00:00:00
+    Connected stream handle mask: 0x0
+    Index(+1) to LCB: 0
+
+  Link control block: 3 peer: 00:00:00:00:00:00
+    Connected stream handle mask: 0x0
+    Index(+1) to LCB: 0
+
+  Link control block: 4 peer: 00:00:00:00:00:00
+    Connected stream handle mask: 0x0
+    Index(+1) to LCB: 0
+
+  Link control block: 5 peer: 00:00:00:00:00:00
+    Connected stream handle mask: 0x0
+    Index(+1) to LCB: 0
+
+  Link control block: 6 peer: 00:00:00:00:00:00
+    Connected stream handle mask: 0x0
+    Index(+1) to LCB: 0
+
+  BTA ID: 0 peer: 00:00:00:00:00:00
+    SDP discovery started: false
+    SEP ID: 0
+      SEP AVDTP handle: 1
+      Local SEP type: 0
+      Codec: SBC
+    SEP ID: 1
+      SEP AVDTP handle: 2
+      Local SEP type: 0
+      Codec: AAC
+    SEP ID: 2
+      SEP AVDTP handle: 0
+      Local SEP type: 0
+      Codec: SBC
+    SEP ID: 3
+      SEP AVDTP handle: 0
+      Local SEP type: 0
+      Codec: SBC
+    SEP ID: 4
+      SEP AVDTP handle: 3
+      Local SEP type: 0
+      Codec: LDAC
+    SEP ID: 5
+      SEP AVDTP handle: 0
+      Local SEP type: 0
+      Codec: SBC
+    SEP ID: 6
+      SEP AVDTP handle: 0
+      Local SEP type: 0
+      Codec: SBC
+    BTA info tag: 0
+    API Open peer: 00:00:00:00:00:00
+      Use AVRCP: false
+      Security mask: 0x0
+      Switch result: 0
+      Initiator UUID: 0x0
+    Saved API Open peer: 00:00:00:00:00:00
+      Use AVRCP: false
+      Security mask: 0x0
+      Switch result: 0
+      Initiator UUID: 0x0
+    L2CAP Channel ID: 0
+    Stream MTU: 0
+    AVDTP version: 0x0
+    Security mask: 0x0
+    Media type: 0
+    Congested: false
+    Open status: 0
+    Channel: 64
+    BTA handle: 0x41
+    Protocol service capabilities mask: 0x0
+    AVDTP handle: 0
+    Stream control block index: 0
+    State machine state: INIT(0)
+    AVDTP label: 0x0
+    Application ID: 0
+    Role: 0x0
+    Queued L2CAP buffers: 0
+    AVRCP allowed: false
+    Stream started: false
+    Stream call-out started: 0
+    AVDTP Reconfig supported: true
+    AVDTP Suspend supported: true
+    Deregistering: false
+    SCO automatic Suspend: false
+    Incoming/outgoing connection collusion mask: 0x0
+    Wait mask: 0x0
+    Don't use RTP header: false
+    Intended UUID of Initiator to connect to: 0x0
+
+  BTA ID: 1 peer: 00:00:00:00:00:00
+    SDP discovery started: false
+    SEP ID: 0
+      SEP AVDTP handle: 7
+      Local SEP type: 0
+      Codec: SBC
+    SEP ID: 1
+      SEP AVDTP handle: 8
+      Local SEP type: 0
+      Codec: AAC
+    SEP ID: 2
+      SEP AVDTP handle: 0
+      Local SEP type: 0
+      Codec: SBC
+    SEP ID: 3
+      SEP AVDTP handle: 0
+      Local SEP type: 0
+      Codec: SBC
+    SEP ID: 4
+      SEP AVDTP handle: 9
+      Local SEP type: 0
+      Codec: LDAC
+    SEP ID: 5
+      SEP AVDTP handle: 0
+      Local SEP type: 0
+      Codec: SBC
+    SEP ID: 6
+      SEP AVDTP handle: 0
+      Local SEP type: 0
+      Codec: SBC
+    BTA info tag: 0
+    API Open peer: 00:00:00:00:00:00
+      Use AVRCP: false
+      Security mask: 0x0
+      Switch result: 0
+      Initiator UUID: 0x0
+    Saved API Open peer: 00:00:00:00:00:00
+      Use AVRCP: false
+      Security mask: 0x0
+      Switch result: 0
+      Initiator UUID: 0x0
+    L2CAP Channel ID: 0
+    Stream MTU: 0
+    AVDTP version: 0x0
+    Security mask: 0x0
+    Media type: 0
+    Congested: false
+    Open status: 0
+    Channel: 64
+    BTA handle: 0x42
+    Protocol service capabilities mask: 0x0
+    AVDTP handle: 0
+    Stream control block index: 1
+    State machine state: INIT(0)
+    AVDTP label: 0x0
+    Application ID: 1
+    Role: 0x0
+    Queued L2CAP buffers: 0
+    AVRCP allowed: false
+    Stream started: false
+    Stream call-out started: 0
+    AVDTP Reconfig supported: true
+    AVDTP Suspend supported: true
+    Deregistering: false
+    SCO automatic Suspend: false
+    Incoming/outgoing connection collusion mask: 0x0
+    Wait mask: 0x0
+    Don't use RTP header: false
+    Intended UUID of Initiator to connect to: 0x0
+
+  BTA ID: 2 peer: 00:00:00:00:00:00
+    SDP discovery started: false
+    SEP ID: 0
+      SEP AVDTP handle: 13
+      Local SEP type: 0
+      Codec: SBC
+    SEP ID: 1
+      SEP AVDTP handle: 14
+      Local SEP type: 0
+      Codec: AAC
+    SEP ID: 2
+      SEP AVDTP handle: 0
+      Local SEP type: 0
+      Codec: SBC
+    SEP ID: 3
+      SEP AVDTP handle: 0
+      Local SEP type: 0
+      Codec: SBC
+    SEP ID: 4
+      SEP AVDTP handle: 15
+      Local SEP type: 0
+      Codec: LDAC
+    SEP ID: 5
+      SEP AVDTP handle: 0
+      Local SEP type: 0
+      Codec: SBC
+    SEP ID: 6
+      SEP AVDTP handle: 0
+      Local SEP type: 0
+      Codec: SBC
+    BTA info tag: 0
+    API Open peer: 00:00:00:00:00:00
+      Use AVRCP: false
+      Security mask: 0x0
+      Switch result: 0
+      Initiator UUID: 0x0
+    Saved API Open peer: 00:00:00:00:00:00
+      Use AVRCP: false
+      Security mask: 0x0
+      Switch result: 0
+      Initiator UUID: 0x0
+    L2CAP Channel ID: 0
+    Stream MTU: 0
+    AVDTP version: 0x0
+    Security mask: 0x0
+    Media type: 0
+    Congested: false
+    Open status: 0
+    Channel: 64
+    BTA handle: 0x43
+    Protocol service capabilities mask: 0x0
+    AVDTP handle: 0
+    Stream control block index: 2
+    State machine state: INIT(0)
+    AVDTP label: 0x0
+    Application ID: 2
+    Role: 0x0
+    Queued L2CAP buffers: 0
+    AVRCP allowed: false
+    Stream started: false
+    Stream call-out started: 0
+    AVDTP Reconfig supported: true
+    AVDTP Suspend supported: true
+    Deregistering: false
+    SCO automatic Suspend: false
+    Incoming/outgoing connection collusion mask: 0x0
+    Wait mask: 0x0
+    Don't use RTP header: false
+    Intended UUID of Initiator to connect to: 0x0
+
+  BTA ID: 3 peer: 00:00:00:00:00:00
+    SDP discovery started: false
+    SEP ID: 0
+      SEP AVDTP handle: 19
+      Local SEP type: 0
+      Codec: SBC
+    SEP ID: 1
+      SEP AVDTP handle: 20
+      Local SEP type: 0
+      Codec: AAC
+    SEP ID: 2
+      SEP AVDTP handle: 0
+      Local SEP type: 0
+      Codec: SBC
+    SEP ID: 3
+      SEP AVDTP handle: 0
+      Local SEP type: 0
+      Codec: SBC
+    SEP ID: 4
+      SEP AVDTP handle: 21
+      Local SEP type: 0
+      Codec: LDAC
+    SEP ID: 5
+      SEP AVDTP handle: 0
+      Local SEP type: 0
+      Codec: SBC
+    SEP ID: 6
+      SEP AVDTP handle: 0
+      Local SEP type: 0
+      Codec: SBC
+    BTA info tag: 0
+    API Open peer: 00:00:00:00:00:00
+      Use AVRCP: false
+      Security mask: 0x0
+      Switch result: 0
+      Initiator UUID: 0x0
+    Saved API Open peer: 00:00:00:00:00:00
+      Use AVRCP: false
+      Security mask: 0x0
+      Switch result: 0
+      Initiator UUID: 0x0
+    L2CAP Channel ID: 0
+    Stream MTU: 0
+    AVDTP version: 0x0
+    Security mask: 0x0
+    Media type: 0
+    Congested: false
+    Open status: 0
+    Channel: 64
+    BTA handle: 0x44
+    Protocol service capabilities mask: 0x0
+    AVDTP handle: 0
+    Stream control block index: 3
+    State machine state: INIT(0)
+    AVDTP label: 0x0
+    Application ID: 3
+    Role: 0x0
+    Queued L2CAP buffers: 0
+    AVRCP allowed: false
+    Stream started: false
+    Stream call-out started: 0
+    AVDTP Reconfig supported: true
+    AVDTP Suspend supported: true
+    Deregistering: false
+    SCO automatic Suspend: false
+    Incoming/outgoing connection collusion mask: 0x0
+    Wait mask: 0x0
+    Don't use RTP header: false
+    Intended UUID of Initiator to connect to: 0x0
+
+  BTA ID: 4 peer: 00:00:00:00:00:00
+    SDP discovery started: false
+    SEP ID: 0
+      SEP AVDTP handle: 25
+      Local SEP type: 0
+      Codec: SBC
+    SEP ID: 1
+      SEP AVDTP handle: 26
+      Local SEP type: 0
+      Codec: AAC
+    SEP ID: 2
+      SEP AVDTP handle: 0
+      Local SEP type: 0
+      Codec: SBC
+    SEP ID: 3
+      SEP AVDTP handle: 0
+      Local SEP type: 0
+      Codec: SBC
+    SEP ID: 4
+      SEP AVDTP handle: 27
+      Local SEP type: 0
+      Codec: LDAC
+    SEP ID: 5
+      SEP AVDTP handle: 0
+      Local SEP type: 0
+      Codec: SBC
+    SEP ID: 6
+      SEP AVDTP handle: 0
+      Local SEP type: 0
+      Codec: SBC
+    BTA info tag: 0
+    API Open peer: 00:00:00:00:00:00
+      Use AVRCP: false
+      Security mask: 0x0
+      Switch result: 0
+      Initiator UUID: 0x0
+    Saved API Open peer: 00:00:00:00:00:00
+      Use AVRCP: false
+      Security mask: 0x0
+      Switch result: 0
+      Initiator UUID: 0x0
+    L2CAP Channel ID: 0
+    Stream MTU: 0
+    AVDTP version: 0x0
+    Security mask: 0x0
+    Media type: 0
+    Congested: false
+    Open status: 0
+    Channel: 64
+    BTA handle: 0x45
+    Protocol service capabilities mask: 0x0
+    AVDTP handle: 0
+    Stream control block index: 4
+    State machine state: INIT(0)
+    AVDTP label: 0x0
+    Application ID: 4
+    Role: 0x0
+    Queued L2CAP buffers: 0
+    AVRCP allowed: false
+    Stream started: false
+    Stream call-out started: 0
+    AVDTP Reconfig supported: true
+    AVDTP Suspend supported: true
+    Deregistering: false
+    SCO automatic Suspend: false
+    Incoming/outgoing connection collusion mask: 0x0
+    Wait mask: 0x0
+    Don't use RTP header: false
+    Intended UUID of Initiator to connect to: 0x0
+
+  BTA ID: 5 peer: 00:00:00:00:00:00
+    SDP discovery started: false
+    SEP ID: 0
+      SEP AVDTP handle: 31
+      Local SEP type: 0
+      Codec: SBC
+    SEP ID: 1
+      SEP AVDTP handle: 32
+      Local SEP type: 0
+      Codec: AAC
+    SEP ID: 2
+      SEP AVDTP handle: 0
+      Local SEP type: 0
+      Codec: SBC
+    SEP ID: 3
+      SEP AVDTP handle: 0
+      Local SEP type: 0
+      Codec: SBC
+    SEP ID: 4
+      SEP AVDTP handle: 33
+      Local SEP type: 0
+      Codec: LDAC
+    SEP ID: 5
+      SEP AVDTP handle: 0
+      Local SEP type: 0
+      Codec: SBC
+    SEP ID: 6
+      SEP AVDTP handle: 0
+      Local SEP type: 0
+      Codec: SBC
+    BTA info tag: 0
+    API Open peer: 00:00:00:00:00:00
+      Use AVRCP: false
+      Security mask: 0x0
+      Switch result: 0
+      Initiator UUID: 0x0
+    Saved API Open peer: 00:00:00:00:00:00
+      Use AVRCP: false
+      Security mask: 0x0
+      Switch result: 0
+      Initiator UUID: 0x0
+    L2CAP Channel ID: 0
+    Stream MTU: 0
+    AVDTP version: 0x0
+    Security mask: 0x0
+    Media type: 0
+    Congested: false
+    Open status: 0
+    Channel: 64
+    BTA handle: 0x46
+    Protocol service capabilities mask: 0x0
+    AVDTP handle: 0
+    Stream control block index: 5
+    State machine state: INIT(0)
+    AVDTP label: 0x0
+    Application ID: 5
+    Role: 0x0
+    Queued L2CAP buffers: 0
+    AVRCP allowed: false
+    Stream started: false
+    Stream call-out started: 0
+    AVDTP Reconfig supported: true
+    AVDTP Suspend supported: true
+    Deregistering: false
+    SCO automatic Suspend: false
+    Incoming/outgoing connection collusion mask: 0x0
+    Wait mask: 0x0
+    Don't use RTP header: false
+    Intended UUID of Initiator to connect to: 0x0
+
+AVDTP Stack State:
+  AVDTP signalling L2CAP channel MTU: 672
+  Security mask: 0x12
+
+  Channel control block: 0 peer: 00:00:00:00:00:00
+    Allocated: false
+    State: 0
+    Link-layer opened: false
+    Discover in progress: false
+    Congested: false
+    Reinitiate connection on idle: false
+    Command retransmission count: 0
+    BTA AV SCB index: 0
+
+    Stream control block: 0
+      SEP codec: SBC
+      SEP protocol service capabilities: 0x102
+      SEP type: 0x0
+      Media type: 0x0
+      MTU: 1008
+      SCB handle: 1
+      SCB index: 0
+      Configured codec: SBC
+      Requested codec: SBC
+      Transport channel connect timer: Not scheduled
+      Channel control block peer: 00:00:00:00:00:00
+      Allocated: true
+      In use: false
+      Role: 0x0
+      Remove: false
+      State: 0
+      Peer SEID: 0
+      Current event: 0
+      Congested: false
+      Close response code: 0
+
+    Stream control block: 1
+      SEP codec: AAC
+      SEP protocol service capabilities: 0x102
+      SEP type: 0x0
+      Media type: 0x0
+      MTU: 1008
+      SCB handle: 2
+      SCB index: 0
+      Configured codec: SBC
+      Requested codec: SBC
+      Transport channel connect timer: Not scheduled
+      Channel control block peer: 00:00:00:00:00:00
+      Allocated: true
+      In use: false
+      Role: 0x0
+      Remove: false
+      State: 0
+      Peer SEID: 0
+      Current event: 0
+      Congested: false
+      Close response code: 0
+
+    Stream control block: 2
+      SEP codec: LDAC
+      SEP protocol service capabilities: 0x102
+      SEP type: 0x0
+      Media type: 0x0
+      MTU: 1008
+      SCB handle: 3
+      SCB index: 0
+      Configured codec: SBC
+      Requested codec: SBC
+      Transport channel connect timer: Not scheduled
+      Channel control block peer: 00:00:00:00:00:00
+      Allocated: true
+      In use: false
+      Role: 0x0
+      Remove: false
+      State: 0
+      Peer SEID: 0
+      Current event: 0
+      Congested: false
+      Close response code: 0
+
+    Stream control block: 3
+      SEP codec: SBC
+      SEP protocol service capabilities: 0x0
+      SEP type: 0x0
+      Media type: 0x0
+      MTU: 0
+      SCB handle: 0
+      SCB index: 0
+      Configured codec: SBC
+      Requested codec: SBC
+      Transport channel connect timer: Not scheduled
+      Channel control block peer: null
+      Allocated: false
+      In use: false
+      Role: 0x0
+      Remove: false
+      State: 0
+      Peer SEID: 0
+      Current event: 0
+      Congested: false
+      Close response code: 0
+
+    Stream control block: 4
+      SEP codec: SBC
+      SEP protocol service capabilities: 0x0
+      SEP type: 0x0
+      Media type: 0x0
+      MTU: 0
+      SCB handle: 0
+      SCB index: 0
+      Configured codec: SBC
+      Requested codec: SBC
+      Transport channel connect timer: Not scheduled
+      Channel control block peer: null
+      Allocated: false
+      In use: false
+      Role: 0x0
+      Remove: false
+      State: 0
+      Peer SEID: 0
+      Current event: 0
+      Congested: false
+      Close response code: 0
+
+    Stream control block: 5
+      SEP codec: SBC
+      SEP protocol service capabilities: 0x0
+      SEP type: 0x0
+      Media type: 0x0
+      MTU: 0
+      SCB handle: 0
+      SCB index: 0
+      Configured codec: SBC
+      Requested codec: SBC
+      Transport channel connect timer: Not scheduled
+      Channel control block peer: null
+      Allocated: false
+      In use: false
+      Role: 0x0
+      Remove: false
+      State: 0
+      Peer SEID: 0
+      Current event: 0
+      Congested: false
+      Close response code: 0
+
+  Channel control block: 1 peer: 00:00:00:00:00:00
+    Allocated: false
+    State: 0
+    Link-layer opened: false
+    Discover in progress: false
+    Congested: false
+    Reinitiate connection on idle: false
+    Command retransmission count: 0
+    BTA AV SCB index: 1
+
+    Stream control block: 0
+      SEP codec: SBC
+      SEP protocol service capabilities: 0x102
+      SEP type: 0x0
+      Media type: 0x0
+      MTU: 1008
+      SCB handle: 7
+      SCB index: 1
+      Configured codec: SBC
+      Requested codec: SBC
+      Transport channel connect timer: Not scheduled
+      Channel control block peer: 00:00:00:00:00:00
+      Allocated: true
+      In use: false
+      Role: 0x0
+      Remove: false
+      State: 0
+      Peer SEID: 0
+      Current event: 0
+      Congested: false
+      Close response code: 0
+
+    Stream control block: 1
+      SEP codec: AAC
+      SEP protocol service capabilities: 0x102
+      SEP type: 0x0
+      Media type: 0x0
+      MTU: 1008
+      SCB handle: 8
+      SCB index: 1
+      Configured codec: SBC
+      Requested codec: SBC
+      Transport channel connect timer: Not scheduled
+      Channel control block peer: 00:00:00:00:00:00
+      Allocated: true
+      In use: false
+      Role: 0x0
+      Remove: false
+      State: 0
+      Peer SEID: 0
+      Current event: 0
+      Congested: false
+      Close response code: 0
+
+    Stream control block: 2
+      SEP codec: LDAC
+      SEP protocol service capabilities: 0x102
+      SEP type: 0x0
+      Media type: 0x0
+      MTU: 1008
+      SCB handle: 9
+      SCB index: 1
+      Configured codec: SBC
+      Requested codec: SBC
+      Transport channel connect timer: Not scheduled
+      Channel control block peer: 00:00:00:00:00:00
+      Allocated: true
+      In use: false
+      Role: 0x0
+      Remove: false
+      State: 0
+      Peer SEID: 0
+      Current event: 0
+      Congested: false
+      Close response code: 0
+
+    Stream control block: 3
+      SEP codec: SBC
+      SEP protocol service capabilities: 0x0
+      SEP type: 0x0
+      Media type: 0x0
+      MTU: 0
+      SCB handle: 0
+      SCB index: 0
+      Configured codec: SBC
+      Requested codec: SBC
+      Transport channel connect timer: Not scheduled
+      Channel control block peer: null
+      Allocated: false
+      In use: false
+      Role: 0x0
+      Remove: false
+      State: 0
+      Peer SEID: 0
+      Current event: 0
+      Congested: false
+      Close response code: 0
+
+    Stream control block: 4
+      SEP codec: SBC
+      SEP protocol service capabilities: 0x0
+      SEP type: 0x0
+      Media type: 0x0
+      MTU: 0
+      SCB handle: 0
+      SCB index: 0
+      Configured codec: SBC
+      Requested codec: SBC
+      Transport channel connect timer: Not scheduled
+      Channel control block peer: null
+      Allocated: false
+      In use: false
+      Role: 0x0
+      Remove: false
+      State: 0
+      Peer SEID: 0
+      Current event: 0
+      Congested: false
+      Close response code: 0
+
+    Stream control block: 5
+      SEP codec: SBC
+      SEP protocol service capabilities: 0x0
+      SEP type: 0x0
+      Media type: 0x0
+      MTU: 0
+      SCB handle: 0
+      SCB index: 0
+      Configured codec: SBC
+      Requested codec: SBC
+      Transport channel connect timer: Not scheduled
+      Channel control block peer: null
+      Allocated: false
+      In use: false
+      Role: 0x0
+      Remove: false
+      State: 0
+      Peer SEID: 0
+      Current event: 0
+      Congested: false
+      Close response code: 0
+
+  Channel control block: 2 peer: 00:00:00:00:00:00
+    Allocated: false
+    State: 0
+    Link-layer opened: false
+    Discover in progress: false
+    Congested: false
+    Reinitiate connection on idle: false
+    Command retransmission count: 0
+    BTA AV SCB index: 2
+
+    Stream control block: 0
+      SEP codec: SBC
+      SEP protocol service capabilities: 0x102
+      SEP type: 0x0
+      Media type: 0x0
+      MTU: 1008
+      SCB handle: 13
+      SCB index: 2
+      Configured codec: SBC
+      Requested codec: SBC
+      Transport channel connect timer: Not scheduled
+      Channel control block peer: 00:00:00:00:00:00
+      Allocated: true
+      In use: false
+      Role: 0x0
+      Remove: false
+      State: 0
+      Peer SEID: 0
+      Current event: 0
+      Congested: false
+      Close response code: 0
+
+    Stream control block: 1
+      SEP codec: AAC
+      SEP protocol service capabilities: 0x102
+      SEP type: 0x0
+      Media type: 0x0
+      MTU: 1008
+      SCB handle: 14
+      SCB index: 2
+      Configured codec: SBC
+      Requested codec: SBC
+      Transport channel connect timer: Not scheduled
+      Channel control block peer: 00:00:00:00:00:00
+      Allocated: true
+      In use: false
+      Role: 0x0
+      Remove: false
+      State: 0
+      Peer SEID: 0
+      Current event: 0
+      Congested: false
+      Close response code: 0
+
+    Stream control block: 2
+      SEP codec: LDAC
+      SEP protocol service capabilities: 0x102
+      SEP type: 0x0
+      Media type: 0x0
+      MTU: 1008
+      SCB handle: 15
+      SCB index: 2
+      Configured codec: SBC
+      Requested codec: SBC
+      Transport channel connect timer: Not scheduled
+      Channel control block peer: 00:00:00:00:00:00
+      Allocated: true
+      In use: false
+      Role: 0x0
+      Remove: false
+      State: 0
+      Peer SEID: 0
+      Current event: 0
+      Congested: false
+      Close response code: 0
+
+    Stream control block: 3
+      SEP codec: SBC
+      SEP protocol service capabilities: 0x0
+      SEP type: 0x0
+      Media type: 0x0
+      MTU: 0
+      SCB handle: 0
+      SCB index: 0
+      Configured codec: SBC
+      Requested codec: SBC
+      Transport channel connect timer: Not scheduled
+      Channel control block peer: null
+      Allocated: false
+      In use: false
+      Role: 0x0
+      Remove: false
+      State: 0
+      Peer SEID: 0
+      Current event: 0
+      Congested: false
+      Close response code: 0
+
+    Stream control block: 4
+      SEP codec: SBC
+      SEP protocol service capabilities: 0x0
+      SEP type: 0x0
+      Media type: 0x0
+      MTU: 0
+      SCB handle: 0
+      SCB index: 0
+      Configured codec: SBC
+      Requested codec: SBC
+      Transport channel connect timer: Not scheduled
+      Channel control block peer: null
+      Allocated: false
+      In use: false
+      Role: 0x0
+      Remove: false
+      State: 0
+      Peer SEID: 0
+      Current event: 0
+      Congested: false
+      Close response code: 0
+
+    Stream control block: 5
+      SEP codec: SBC
+      SEP protocol service capabilities: 0x0
+      SEP type: 0x0
+      Media type: 0x0
+      MTU: 0
+      SCB handle: 0
+      SCB index: 0
+      Configured codec: SBC
+      Requested codec: SBC
+      Transport channel connect timer: Not scheduled
+      Channel control block peer: null
+      Allocated: false
+      In use: false
+      Role: 0x0
+      Remove: false
+      State: 0
+      Peer SEID: 0
+      Current event: 0
+      Congested: false
+      Close response code: 0
+
+  Channel control block: 3 peer: 00:00:00:00:00:00
+    Allocated: false
+    State: 0
+    Link-layer opened: false
+    Discover in progress: false
+    Congested: false
+    Reinitiate connection on idle: false
+    Command retransmission count: 0
+    BTA AV SCB index: 3
+
+    Stream control block: 0
+      SEP codec: SBC
+      SEP protocol service capabilities: 0x102
+      SEP type: 0x0
+      Media type: 0x0
+      MTU: 1008
+      SCB handle: 19
+      SCB index: 3
+      Configured codec: SBC
+      Requested codec: SBC
+      Transport channel connect timer: Not scheduled
+      Channel control block peer: 00:00:00:00:00:00
+      Allocated: true
+      In use: false
+      Role: 0x0
+      Remove: false
+      State: 0
+      Peer SEID: 0
+      Current event: 0
+      Congested: false
+      Close response code: 0
+
+    Stream control block: 1
+      SEP codec: AAC
+      SEP protocol service capabilities: 0x102
+      SEP type: 0x0
+      Media type: 0x0
+      MTU: 1008
+      SCB handle: 20
+      SCB index: 3
+      Configured codec: SBC
+      Requested codec: SBC
+      Transport channel connect timer: Not scheduled
+      Channel control block peer: 00:00:00:00:00:00
+      Allocated: true
+      In use: false
+      Role: 0x0
+      Remove: false
+      State: 0
+      Peer SEID: 0
+      Current event: 0
+      Congested: false
+      Close response code: 0
+
+    Stream control block: 2
+      SEP codec: LDAC
+      SEP protocol service capabilities: 0x102
+      SEP type: 0x0
+      Media type: 0x0
+      MTU: 1008
+      SCB handle: 21
+      SCB index: 3
+      Configured codec: SBC
+      Requested codec: SBC
+      Transport channel connect timer: Not scheduled
+      Channel control block peer: 00:00:00:00:00:00
+      Allocated: true
+      In use: false
+      Role: 0x0
+      Remove: false
+      State: 0
+      Peer SEID: 0
+      Current event: 0
+      Congested: false
+      Close response code: 0
+
+    Stream control block: 3
+      SEP codec: SBC
+      SEP protocol service capabilities: 0x0
+      SEP type: 0x0
+      Media type: 0x0
+      MTU: 0
+      SCB handle: 0
+      SCB index: 0
+      Configured codec: SBC
+      Requested codec: SBC
+      Transport channel connect timer: Not scheduled
+      Channel control block peer: null
+      Allocated: false
+      In use: false
+      Role: 0x0
+      Remove: false
+      State: 0
+      Peer SEID: 0
+      Current event: 0
+      Congested: false
+      Close response code: 0
+
+    Stream control block: 4
+      SEP codec: SBC
+      SEP protocol service capabilities: 0x0
+      SEP type: 0x0
+      Media type: 0x0
+      MTU: 0
+      SCB handle: 0
+      SCB index: 0
+      Configured codec: SBC
+      Requested codec: SBC
+      Transport channel connect timer: Not scheduled
+      Channel control block peer: null
+      Allocated: false
+      In use: false
+      Role: 0x0
+      Remove: false
+      State: 0
+      Peer SEID: 0
+      Current event: 0
+      Congested: false
+      Close response code: 0
+
+    Stream control block: 5
+      SEP codec: SBC
+      SEP protocol service capabilities: 0x0
+      SEP type: 0x0
+      Media type: 0x0
+      MTU: 0
+      SCB handle: 0
+      SCB index: 0
+      Configured codec: SBC
+      Requested codec: SBC
+      Transport channel connect timer: Not scheduled
+      Channel control block peer: null
+      Allocated: false
+      In use: false
+      Role: 0x0
+      Remove: false
+      State: 0
+      Peer SEID: 0
+      Current event: 0
+      Congested: false
+      Close response code: 0
+
+  Channel control block: 4 peer: 00:00:00:00:00:00
+    Allocated: false
+    State: 0
+    Link-layer opened: false
+    Discover in progress: false
+    Congested: false
+    Reinitiate connection on idle: false
+    Command retransmission count: 0
+    BTA AV SCB index: 4
+
+    Stream control block: 0
+      SEP codec: SBC
+      SEP protocol service capabilities: 0x102
+      SEP type: 0x0
+      Media type: 0x0
+      MTU: 1008
+      SCB handle: 25
+      SCB index: 4
+      Configured codec: SBC
+      Requested codec: SBC
+      Transport channel connect timer: Not scheduled
+      Channel control block peer: 00:00:00:00:00:00
+      Allocated: true
+      In use: false
+      Role: 0x0
+      Remove: false
+      State: 0
+      Peer SEID: 0
+      Current event: 0
+      Congested: false
+      Close response code: 0
+
+    Stream control block: 1
+      SEP codec: AAC
+      SEP protocol service capabilities: 0x102
+      SEP type: 0x0
+      Media type: 0x0
+      MTU: 1008
+      SCB handle: 26
+      SCB index: 4
+      Configured codec: SBC
+      Requested codec: SBC
+      Transport channel connect timer: Not scheduled
+      Channel control block peer: 00:00:00:00:00:00
+      Allocated: true
+      In use: false
+      Role: 0x0
+      Remove: false
+      State: 0
+      Peer SEID: 0
+      Current event: 0
+      Congested: false
+      Close response code: 0
+
+    Stream control block: 2
+      SEP codec: LDAC
+      SEP protocol service capabilities: 0x102
+      SEP type: 0x0
+      Media type: 0x0
+      MTU: 1008
+      SCB handle: 27
+      SCB index: 4
+      Configured codec: SBC
+      Requested codec: SBC
+      Transport channel connect timer: Not scheduled
+      Channel control block peer: 00:00:00:00:00:00
+      Allocated: true
+      In use: false
+      Role: 0x0
+      Remove: false
+      State: 0
+      Peer SEID: 0
+      Current event: 0
+      Congested: false
+      Close response code: 0
+
+    Stream control block: 3
+      SEP codec: SBC
+      SEP protocol service capabilities: 0x0
+      SEP type: 0x0
+      Media type: 0x0
+      MTU: 0
+      SCB handle: 0
+      SCB index: 0
+      Configured codec: SBC
+      Requested codec: SBC
+      Transport channel connect timer: Not scheduled
+      Channel control block peer: null
+      Allocated: false
+      In use: false
+      Role: 0x0
+      Remove: false
+      State: 0
+      Peer SEID: 0
+      Current event: 0
+      Congested: false
+      Close response code: 0
+
+    Stream control block: 4
+      SEP codec: SBC
+      SEP protocol service capabilities: 0x0
+      SEP type: 0x0
+      Media type: 0x0
+      MTU: 0
+      SCB handle: 0
+      SCB index: 0
+      Configured codec: SBC
+      Requested codec: SBC
+      Transport channel connect timer: Not scheduled
+      Channel control block peer: null
+      Allocated: false
+      In use: false
+      Role: 0x0
+      Remove: false
+      State: 0
+      Peer SEID: 0
+      Current event: 0
+      Congested: false
+      Close response code: 0
+
+    Stream control block: 5
+      SEP codec: SBC
+      SEP protocol service capabilities: 0x0
+      SEP type: 0x0
+      Media type: 0x0
+      MTU: 0
+      SCB handle: 0
+      SCB index: 0
+      Configured codec: SBC
+      Requested codec: SBC
+      Transport channel connect timer: Not scheduled
+      Channel control block peer: null
+      Allocated: false
+      In use: false
+      Role: 0x0
+      Remove: false
+      State: 0
+      Peer SEID: 0
+      Current event: 0
+      Congested: false
+      Close response code: 0
+
+  Channel control block: 5 peer: 00:00:00:00:00:00
+    Allocated: false
+    State: 0
+    Link-layer opened: false
+    Discover in progress: false
+    Congested: false
+    Reinitiate connection on idle: false
+    Command retransmission count: 0
+    BTA AV SCB index: 5
+
+    Stream control block: 0
+      SEP codec: SBC
+      SEP protocol service capabilities: 0x102
+      SEP type: 0x0
+      Media type: 0x0
+      MTU: 1008
+      SCB handle: 31
+      SCB index: 5
+      Configured codec: SBC
+      Requested codec: SBC
+      Transport channel connect timer: Not scheduled
+      Channel control block peer: 00:00:00:00:00:00
+      Allocated: true
+      In use: false
+      Role: 0x0
+      Remove: false
+      State: 0
+      Peer SEID: 0
+      Current event: 0
+      Congested: false
+      Close response code: 0
+
+    Stream control block: 1
+      SEP codec: AAC
+      SEP protocol service capabilities: 0x102
+      SEP type: 0x0
+      Media type: 0x0
+      MTU: 1008
+      SCB handle: 32
+      SCB index: 5
+      Configured codec: SBC
+      Requested codec: SBC
+      Transport channel connect timer: Not scheduled
+      Channel control block peer: 00:00:00:00:00:00
+      Allocated: true
+      In use: false
+      Role: 0x0
+      Remove: false
+      State: 0
+      Peer SEID: 0
+      Current event: 0
+      Congested: false
+      Close response code: 0
+
+    Stream control block: 2
+      SEP codec: LDAC
+      SEP protocol service capabilities: 0x102
+      SEP type: 0x0
+      Media type: 0x0
+      MTU: 1008
+      SCB handle: 33
+      SCB index: 5
+      Configured codec: SBC
+      Requested codec: SBC
+      Transport channel connect timer: Not scheduled
+      Channel control block peer: 00:00:00:00:00:00
+      Allocated: true
+      In use: false
+      Role: 0x0
+      Remove: false
+      State: 0
+      Peer SEID: 0
+      Current event: 0
+      Congested: false
+      Close response code: 0
+
+    Stream control block: 3
+      SEP codec: SBC
+      SEP protocol service capabilities: 0x0
+      SEP type: 0x0
+      Media type: 0x0
+      MTU: 0
+      SCB handle: 0
+      SCB index: 0
+      Configured codec: SBC
+      Requested codec: SBC
+      Transport channel connect timer: Not scheduled
+      Channel control block peer: null
+      Allocated: false
+      In use: false
+      Role: 0x0
+      Remove: false
+      State: 0
+      Peer SEID: 0
+      Current event: 0
+      Congested: false
+      Close response code: 0
+
+    Stream control block: 4
+      SEP codec: SBC
+      SEP protocol service capabilities: 0x0
+      SEP type: 0x0
+      Media type: 0x0
+      MTU: 0
+      SCB handle: 0
+      SCB index: 0
+      Configured codec: SBC
+      Requested codec: SBC
+      Transport channel connect timer: Not scheduled
+      Channel control block peer: null
+      Allocated: false
+      In use: false
+      Role: 0x0
+      Remove: false
+      State: 0
+      Peer SEID: 0
+      Current event: 0
+      Congested: false
+      Close response code: 0
+
+    Stream control block: 5
+      SEP codec: SBC
+      SEP protocol service capabilities: 0x0
+      SEP type: 0x0
+      Media type: 0x0
+      MTU: 0
+      SCB handle: 0
+      SCB index: 0
+      Configured codec: SBC
+      Requested codec: SBC
+      Transport channel connect timer: Not scheduled
+      Channel control block peer: null
+      Allocated: false
+      In use: false
+      Role: 0x0
+      Remove: false
+      State: 0
+      Peer SEID: 0
+      Current event: 0
+      Congested: false
+      Close response code: 0
+
+AVRCP Target Native Service: 0 devices
+
+Bluetooth Config:
+  Config Source: Original file
+  Devices loaded: 1
+  File created/tagged: 2019-01-01 01:25:23
+  File source: Backup
+
+Bluetooth HF Client BTA Statistics
+
+Bluetooth Wakelock Statistics:
+  Is acquired                    : false
+  Acquired/released count        : 59 / 59
+  Acquired/released error count  : 0 / 0
+  Last acquire/release error code: 0 / 0
+  Last acquired time (ms)        : 1
+  Acquired time min/max/avg (ms) : 1 / 13 / 3
+  Total acquired time (ms)       : 195
+  Total run time (ms)            : 602801
+
+Bluetooth Memory Allocation Statistics:
+  Total allocated/free/used counts : 0 / 0 / 0
+  Total allocated/free/used octets : 0 / 0 / 0
+
+Bluetooth Alarms Statistics:
+  Total Alarms: 1
+
+  Alarm : l2c_lcb.l2c_lcb_timer (SINGLE)
+    Action counts (sched/resched/exec/cancel)      : 10 / 0 / 0 / 2
+    Deviation counts (overdue/premature)           : 0 / 0
+    Time in ms (since creation/interval/remaining) : 576590 / 65535000 / 64958410
+    Overdue scheduling time in ms (total/max/avg)  : 0 / 0 / 0
+    Premature scheduling time in ms (total/max/avg): 0 / 0 / 0
+
+
+Hearing Aid Manager:
+  Hearing Aid Audio HAL:
+    Counts (underflow)                                      : 0
+    Bytes (underflow)                                       : 0
+    Last update time ago in ms (underflow)                  : 0
+--- BEGIN:BTSNOOP_LOG_SUMMARY (6460 bytes in) ---
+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
+--- END:BTSNOOP_LOG_SUMMARY ---

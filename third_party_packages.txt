@@ -1,0 +1,2 @@
+package:/data/app/com.sonyliv-Q2KVPvUWlynKQWD1HmfWiQ==/base.apk=com.sonyliv
+package:/data/app/in.startv.hotstar-UVKBUsq816mKk8DyWJYkug==/base.apk=in.startv.hotstar

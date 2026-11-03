@@ -1,0 +1,2497 @@
+82 activities found:
+  Activity #0:
+    priority=2 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=true
+    ActivityInfo:
+      name=com.google.android.tvlauncher.MainActivity
+      packageName=com.google.android.tvlauncher
+      enabled=true exported=true directBootAware=false
+      taskAffinity=.TvLauncher targetActivity=null persistableMode=PERSIST_ROOT_ONLY
+      launchMode=2 flags=0x4230 theme=0x0
+      screenOrientation=0 configChanges=0x13 softInputMode=0x0
+      lockTaskLaunchMode=LOCK_TASK_LAUNCH_MODE_DEFAULT
+      resizeMode=RESIZE_MODE_UNRESIZEABLE
+      ApplicationInfo:
+        name=com.google.android.tvlauncher.application.TvLauncherApplication
+        packageName=com.google.android.tvlauncher
+        labelRes=0x7f130055 nonLocalizedLabel=null icon=0x7f100000 banner=0x7f08024a
+        className=com.google.android.tvlauncher.application.TvLauncherApplication
+        processName=com.google.android.tvlauncher
+        taskAffinity=com.google.android.tvlauncher
+        uid=10003 flags=0x38c83ec5 privateFlags=0x1118 theme=0x7f140010
+        requiresSmallestWidthDp=0 compatibleWidthLimitDp=0 largestWidthLimitDp=0
+        sourceDir=/data/app/com.google.android.tvlauncher-fhnfCFLeNS5Ehly1Ar7zOw==/base.apk
+        splitSourceDirs=[/data/app/com.google.android.tvlauncher-fhnfCFLeNS5Ehly1Ar7zOw==/split_config.en.apk, /data/app/com.google.android.tvlauncher-fhnfCFLeNS5Ehly1Ar7zOw==/split_config.tvdpi.apk]
+        seinfo=default:privapp:targetSdkVersion=36
+        seinfoUser=:complete
+        dataDir=/data/user/0/com.google.android.tvlauncher
+        deviceProtectedDataDir=/data/user_de/0/com.google.android.tvlauncher
+        credentialProtectedDataDir=/data/user/0/com.google.android.tvlauncher
+        splitClassLoaderNames=[null, null]
+        enabled=true minSdkVersion=26 targetSdkVersion=36 versionCode=1010943512 targetSandboxVersion=1
+        supportsRtl=true
+        fullBackupContent=true
+        category=7
+        HiddenApiEnforcementPolicy=2
+  Activity #1:
+    priority=2 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=false
+    labelRes=0x7f0f0243 nonLocalizedLabel=null icon=0x7f0800b0
+    ActivityInfo:
+      name=com.android.tv.settings.connectivity.NetworkActivity
+      packageName=com.android.tv.settings
+      enabled=true exported=true directBootAware=true
+      taskAffinity=com.android.tv.settings targetActivity=null persistableMode=PERSIST_ROOT_ONLY
+      launchMode=0 flags=0x220 theme=0x7f1001a3
+      screenOrientation=-1 configChanges=0x73 softInputMode=0x0
+      lockTaskLaunchMode=LOCK_TASK_LAUNCH_MODE_DEFAULT
+      resizeMode=RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION
+      ApplicationInfo:
+        packageName=com.android.tv.settings
+        labelRes=0x7f0f0362 nonLocalizedLabel=null icon=0x7f080102 banner=0x7f080091
+        processName=com.android.tv.settings
+        taskAffinity=com.android.tv.settings
+        uid=1000 flags=0x38c8be45 privateFlags=0x101068 theme=0x7f1001a0
+        requiresSmallestWidthDp=0 compatibleWidthLimitDp=0 largestWidthLimitDp=0
+        sourceDir=/system/priv-app/TvSettings/TvSettings.apk
+        seinfo=platform:privapp:targetSdkVersion=23
+        seinfoUser=:complete
+        dataDir=/data/user_de/0/com.android.tv.settings
+        deviceProtectedDataDir=/data/user_de/0/com.android.tv.settings
+        credentialProtectedDataDir=/data/user/0/com.android.tv.settings
+        enabled=true minSdkVersion=23 targetSdkVersion=28 versionCode=1 targetSandboxVersion=1
+        supportsRtl=true
+        fullBackupContent=true
+        HiddenApiEnforcementPolicy=0
+  Activity #2:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=true
+    ActivityInfo:
+      name=com.android.camera.CameraActivity
+      packageName=com.android.camera2
+      labelRes=0x7f0e0018 nonLocalizedLabel=null icon=0x0 banner=0x0
+      enabled=true exported=true directBootAware=false
+      taskAffinity=com.android.camera.CameraActivity targetActivity=null persistableMode=PERSIST_ROOT_ONLY
+      launchMode=2 flags=0x204 theme=0x7f0f002a
+      screenOrientation=-1 configChanges=0x4a3 softInputMode=0x23
+      lockTaskLaunchMode=LOCK_TASK_LAUNCH_MODE_DEFAULT
+      resizeMode=RESIZE_MODE_UNRESIZEABLE
+      maxAspectRatio=1.86
+      ApplicationInfo:
+        name=com.android.camera.app.CameraApp
+        packageName=com.android.camera2
+        labelRes=0x7f0e0018 nonLocalizedLabel=null icon=0x7f0c0001 banner=0x0
+        className=com.android.camera.app.CameraApp
+        processName=com.android.camera2
+        taskAffinity=com.android.camera2
+        uid=10057 flags=0x30d8bc45 privateFlags=0x800 theme=0x7f0f002a
+        requiresSmallestWidthDp=0 compatibleWidthLimitDp=0 largestWidthLimitDp=0
+        sourceDir=/system/app/Camera2/Camera2.apk
+        seinfo=default:targetSdkVersion=24
+        seinfoUser=:complete
+        dataDir=/data/user/0/com.android.camera2
+        deviceProtectedDataDir=/data/user_de/0/com.android.camera2
+        credentialProtectedDataDir=/data/user/0/com.android.camera2
+        enabled=true minSdkVersion=19 targetSdkVersion=24 versionCode=20002130 targetSandboxVersion=1
+        supportsRtl=true
+        fullBackupContent=true
+        HiddenApiEnforcementPolicy=3
+  Activity #3:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=true
+    ActivityInfo:
+      name=com.android.gallery3d.app.GalleryActivity
+      packageName=com.android.gallery3d
+      labelRes=0x7f10001d nonLocalizedLabel=null icon=0x0 banner=0x0
+      enabled=true exported=true directBootAware=false
+      taskAffinity=com.android.gallery3d targetActivity=null persistableMode=PERSIST_ROOT_ONLY
+      launchMode=0 flags=0x300200 theme=0x0
+      screenOrientation=-1 configChanges=0x4a3 softInputMode=0x0
+      lockTaskLaunchMode=LOCK_TASK_LAUNCH_MODE_DEFAULT
+      resizeMode=RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION
+      ApplicationInfo:
+        name=com.android.gallery3d.app.GalleryAppImpl
+        packageName=com.android.gallery3d
+        labelRes=0x7f10001d nonLocalizedLabel=null icon=0x7f0d0001 banner=0x0
+        className=com.android.gallery3d.app.GalleryAppImpl
+        processName=com.android.gallery3d
+        taskAffinity=com.android.gallery3d
+        uid=10068 flags=0x38d8bc45 privateFlags=0x1010 theme=0x7f110039
+        requiresSmallestWidthDp=0 compatibleWidthLimitDp=0 largestWidthLimitDp=0
+        sourceDir=/system/app/Gallery2/Gallery2.apk
+        seinfo=default:targetSdkVersion=24
+        seinfoUser=:complete
+        dataDir=/data/user/0/com.android.gallery3d
+        deviceProtectedDataDir=/data/user_de/0/com.android.gallery3d
+        credentialProtectedDataDir=/data/user/0/com.android.gallery3d
+        enabled=true minSdkVersion=14 targetSdkVersion=24 versionCode=40030 targetSandboxVersion=1
+        supportsRtl=true
+        fullBackupContent=true
+        HiddenApiEnforcementPolicy=3
+  Activity #4:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=true
+    ActivityInfo:
+      name=com.android.gallery3d.app.Gallery
+      packageName=com.android.gallery3d
+      enabled=true exported=true directBootAware=false
+      taskAffinity=com.android.gallery3d targetActivity=null persistableMode=PERSIST_ROOT_ONLY
+      launchMode=0 flags=0x200 theme=0x1030055
+      screenOrientation=-1 configChanges=0x3 softInputMode=0x0
+      lockTaskLaunchMode=LOCK_TASK_LAUNCH_MODE_DEFAULT
+      resizeMode=RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION
+      ApplicationInfo:
+        name=com.android.gallery3d.app.GalleryAppImpl
+        packageName=com.android.gallery3d
+        labelRes=0x7f10001d nonLocalizedLabel=null icon=0x7f0d0001 banner=0x0
+        className=com.android.gallery3d.app.GalleryAppImpl
+        processName=com.android.gallery3d
+        taskAffinity=com.android.gallery3d
+        uid=10068 flags=0x38d8bc45 privateFlags=0x1010 theme=0x7f110039
+        requiresSmallestWidthDp=0 compatibleWidthLimitDp=0 largestWidthLimitDp=0
+        sourceDir=/system/app/Gallery2/Gallery2.apk
+        seinfo=default:targetSdkVersion=24
+        seinfoUser=:complete
+        dataDir=/data/user/0/com.android.gallery3d
+        deviceProtectedDataDir=/data/user_de/0/com.android.gallery3d
+        credentialProtectedDataDir=/data/user/0/com.android.gallery3d
+        enabled=true minSdkVersion=14 targetSdkVersion=24 versionCode=40030 targetSandboxVersion=1
+        supportsRtl=true
+        fullBackupContent=true
+        HiddenApiEnforcementPolicy=3
+  Activity #5:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=true
+    ActivityInfo:
+      name=com.android.providers.calendar.CalendarDebug
+      packageName=com.android.providers.calendar
+      labelRes=0x7f050002 nonLocalizedLabel=null icon=0x0 banner=0x0
+      enabled=true exported=true directBootAware=false
+      taskAffinity=com.android.providers.calendar targetActivity=null persistableMode=PERSIST_ROOT_ONLY
+      launchMode=0 flags=0x200 theme=0x0
+      screenOrientation=-1 configChanges=0x3 softInputMode=0x0
+      lockTaskLaunchMode=LOCK_TASK_LAUNCH_MODE_DEFAULT
+      resizeMode=RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION
+      ApplicationInfo:
+        packageName=com.android.providers.calendar
+        labelRes=0x7f050000 nonLocalizedLabel=null icon=0x7f020000 banner=0x0
+        processName=com.android.providers.calendar
+        taskAffinity=com.android.providers.calendar
+        uid=10029 flags=0x30883e45 privateFlags=0x1008 theme=0x0
+        requiresSmallestWidthDp=0 compatibleWidthLimitDp=0 largestWidthLimitDp=0
+        sourceDir=/system/priv-app/CalendarProvider/CalendarProvider.apk
+        seinfo=default:privapp:targetSdkVersion=28
+        seinfoUser=:complete
+        dataDir=/data/user/0/com.android.providers.calendar
+        deviceProtectedDataDir=/data/user_de/0/com.android.providers.calendar
+        credentialProtectedDataDir=/data/user/0/com.android.providers.calendar
+        enabled=true minSdkVersion=28 targetSdkVersion=28 versionCode=28 targetSandboxVersion=1
+        supportsRtl=false
+        fullBackupContent=true
+        HiddenApiEnforcementPolicy=0
+  Activity #6:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=true
+    ActivityInfo:
+      name=com.android.providers.calendar.CalendarDebugActivity
+      packageName=com.android.providers.calendar
+      labelRes=0x7f050002 nonLocalizedLabel=null icon=0x0 banner=0x0
+      enabled=true exported=true directBootAware=false
+      taskAffinity=com.android.providers.calendar targetActivity=null persistableMode=PERSIST_ROOT_ONLY
+      launchMode=0 flags=0x200 theme=0x103006f
+      screenOrientation=-1 configChanges=0x3 softInputMode=0x0
+      lockTaskLaunchMode=LOCK_TASK_LAUNCH_MODE_DEFAULT
+      resizeMode=RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION
+      ApplicationInfo:
+        packageName=com.android.providers.calendar
+        labelRes=0x7f050000 nonLocalizedLabel=null icon=0x7f020000 banner=0x0
+        processName=com.android.providers.calendar
+        taskAffinity=com.android.providers.calendar
+        uid=10029 flags=0x30883e45 privateFlags=0x1008 theme=0x0
+        requiresSmallestWidthDp=0 compatibleWidthLimitDp=0 largestWidthLimitDp=0
+        sourceDir=/system/priv-app/CalendarProvider/CalendarProvider.apk
+        seinfo=default:privapp:targetSdkVersion=28
+        seinfoUser=:complete
+        dataDir=/data/user/0/com.android.providers.calendar
+        deviceProtectedDataDir=/data/user_de/0/com.android.providers.calendar
+        credentialProtectedDataDir=/data/user/0/com.android.providers.calendar
+        enabled=true minSdkVersion=28 targetSdkVersion=28 versionCode=28 targetSandboxVersion=1
+        supportsRtl=false
+        fullBackupContent=true
+        HiddenApiEnforcementPolicy=0
+  Activity #7:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=true
+    ActivityInfo:
+      name=com.android.systemui.DessertCase
+      packageName=com.android.systemui
+      labelRes=0x7f110216 nonLocalizedLabel=null icon=0x0 banner=0x0
+      processName=com.android.systemui:sweetsweetdesserts
+      enabled=true exported=true directBootAware=true
+      taskAffinity=com.android.systemui targetActivity=null persistableMode=PERSIST_ROOT_ONLY
+      launchMode=3 flags=0x220 theme=0x103000a
+      screenOrientation=14 configChanges=0x3 softInputMode=0x0
+      lockTaskLaunchMode=LOCK_TASK_LAUNCH_MODE_DEFAULT
+      resizeMode=RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION
+      ApplicationInfo:
+        name=com.android.systemui.SystemUIApplication
+        packageName=com.android.systemui
+        labelRes=0x7f11012c nonLocalizedLabel=null icon=0x7f0802ce banner=0x0
+        className=com.android.systemui.SystemUIApplication
+        processName=com.android.systemui
+        taskAffinity=com.android.systemui
+        uid=10034 flags=0x30c83e0d privateFlags=0x101068 theme=0x7f120232
+        requiresSmallestWidthDp=0 compatibleWidthLimitDp=0 largestWidthLimitDp=0
+        sourceDir=/system/priv-app/SystemUI/SystemUI.apk
+        seinfo=platform:privapp:targetSdkVersion=28
+        seinfoUser=:complete
+        dataDir=/data/user_de/0/com.android.systemui
+        deviceProtectedDataDir=/data/user_de/0/com.android.systemui
+        credentialProtectedDataDir=/data/user/0/com.android.systemui
+        enabled=true minSdkVersion=28 targetSdkVersion=28 versionCode=28 targetSandboxVersion=1
+        supportsRtl=true
+        fullBackupContent=true
+        HiddenApiEnforcementPolicy=0
+  Activity #8:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=true
+    ActivityInfo:
+      name=com.android.systemui.egg.MLandActivity
+      packageName=com.android.systemui
+      labelRes=0x7f11037b nonLocalizedLabel=null icon=0x7f0802ce banner=0x0
+      processName=com.android.systemui:sweetsweetdesserts
+      enabled=true exported=true directBootAware=true
+      taskAffinity=com.android.systemui targetActivity=null persistableMode=PERSIST_ROOT_ONLY
+      launchMode=3 flags=0x220 theme=0x103022e
+      screenOrientation=14 configChanges=0x3 softInputMode=0x0
+      lockTaskLaunchMode=LOCK_TASK_LAUNCH_MODE_DEFAULT
+      resizeMode=RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION
+      ApplicationInfo:
+        name=com.android.systemui.SystemUIApplication
+        packageName=com.android.systemui
+        labelRes=0x7f11012c nonLocalizedLabel=null icon=0x7f0802ce banner=0x0
+        className=com.android.systemui.SystemUIApplication
+        processName=com.android.systemui
+        taskAffinity=com.android.systemui
+        uid=10034 flags=0x30c83e0d privateFlags=0x101068 theme=0x7f120232
+        requiresSmallestWidthDp=0 compatibleWidthLimitDp=0 largestWidthLimitDp=0
+        sourceDir=/system/priv-app/SystemUI/SystemUI.apk
+        seinfo=platform:privapp:targetSdkVersion=28
+        seinfoUser=:complete
+        dataDir=/data/user_de/0/com.android.systemui
+        deviceProtectedDataDir=/data/user_de/0/com.android.systemui
+        credentialProtectedDataDir=/data/user/0/com.android.systemui
+        enabled=true minSdkVersion=28 targetSdkVersion=28 versionCode=28 targetSandboxVersion=1
+        supportsRtl=true
+        fullBackupContent=true
+        HiddenApiEnforcementPolicy=0
+  Activity #9:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=true
+    ActivityInfo:
+      name=com.android.systemui.Somnambulator
+      packageName=com.android.systemui
+      labelRes=0x7f110520 nonLocalizedLabel=null icon=0x7f0e0001 banner=0x0
+      enabled=true exported=true directBootAware=true
+      taskAffinity=com.android.systemui targetActivity=null persistableMode=PERSIST_ROOT_ONLY
+      launchMode=0 flags=0x220 theme=0x103005f
+      screenOrientation=-1 configChanges=0x3 softInputMode=0x0
+      lockTaskLaunchMode=LOCK_TASK_LAUNCH_MODE_DEFAULT
+      resizeMode=RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION
+      ApplicationInfo:
+        name=com.android.systemui.SystemUIApplication
+        packageName=com.android.systemui
+        labelRes=0x7f11012c nonLocalizedLabel=null icon=0x7f0802ce banner=0x0
+        className=com.android.systemui.SystemUIApplication
+        processName=com.android.systemui
+        taskAffinity=com.android.systemui
+        uid=10034 flags=0x30c83e0d privateFlags=0x101068 theme=0x7f120232
+        requiresSmallestWidthDp=0 compatibleWidthLimitDp=0 largestWidthLimitDp=0
+        sourceDir=/system/priv-app/SystemUI/SystemUI.apk
+        seinfo=platform:privapp:targetSdkVersion=28
+        seinfoUser=:complete
+        dataDir=/data/user_de/0/com.android.systemui
+        deviceProtectedDataDir=/data/user_de/0/com.android.systemui
+        credentialProtectedDataDir=/data/user/0/com.android.systemui
+        enabled=true minSdkVersion=28 targetSdkVersion=28 versionCode=28 targetSandboxVersion=1
+        supportsRtl=true
+        fullBackupContent=true
+        HiddenApiEnforcementPolicy=0
+  Activity #10:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=true
+    ActivityInfo:
+      name=com.android.tv.settings.MainSettings
+      packageName=com.android.tv.settings
+      labelRes=0x7f0f0362 nonLocalizedLabel=null icon=0x0 banner=0x0
+      enabled=true exported=true directBootAware=true
+      taskAffinity=com.android.tv.settings targetActivity=null persistableMode=PERSIST_ROOT_ONLY
+      launchMode=0 flags=0x220 theme=0x7f1001a2
+      screenOrientation=-1 configChanges=0x73 softInputMode=0x0
+      lockTaskLaunchMode=LOCK_TASK_LAUNCH_MODE_DEFAULT
+      resizeMode=RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION
+      ApplicationInfo:
+        packageName=com.android.tv.settings
+        labelRes=0x7f0f0362 nonLocalizedLabel=null icon=0x7f080102 banner=0x7f080091
+        processName=com.android.tv.settings
+        taskAffinity=com.android.tv.settings
+        uid=1000 flags=0x38c8be45 privateFlags=0x101068 theme=0x7f1001a0
+        requiresSmallestWidthDp=0 compatibleWidthLimitDp=0 largestWidthLimitDp=0
+        sourceDir=/system/priv-app/TvSettings/TvSettings.apk
+        seinfo=platform:privapp:targetSdkVersion=23
+        seinfoUser=:complete
+        dataDir=/data/user_de/0/com.android.tv.settings
+        deviceProtectedDataDir=/data/user_de/0/com.android.tv.settings
+        credentialProtectedDataDir=/data/user/0/com.android.tv.settings
+        enabled=true minSdkVersion=23 targetSdkVersion=28 versionCode=1 targetSandboxVersion=1
+        supportsRtl=true
+        fullBackupContent=true
+        HiddenApiEnforcementPolicy=0
+  Activity #11:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=true
+    ActivityInfo:
+      name=com.android.tv.settings.connectivity.setup.WifiSetupActivity
+      packageName=com.android.tv.settings
+      enabled=true exported=true directBootAware=true
+      taskAffinity=com.android.tv.settings targetActivity=null persistableMode=PERSIST_ROOT_ONLY
+      launchMode=0 flags=0x224 theme=0x7f1001a5
+      screenOrientation=-1 configChanges=0x73 softInputMode=0x0
+      lockTaskLaunchMode=LOCK_TASK_LAUNCH_MODE_DEFAULT
+      resizeMode=RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION
+      ApplicationInfo:
+        packageName=com.android.tv.settings
+        labelRes=0x7f0f0362 nonLocalizedLabel=null icon=0x7f080102 banner=0x7f080091
+        processName=com.android.tv.settings
+        taskAffinity=com.android.tv.settings
+        uid=1000 flags=0x38c8be45 privateFlags=0x101068 theme=0x7f1001a0
+        requiresSmallestWidthDp=0 compatibleWidthLimitDp=0 largestWidthLimitDp=0
+        sourceDir=/system/priv-app/TvSettings/TvSettings.apk
+        seinfo=platform:privapp:targetSdkVersion=23
+        seinfoUser=:complete
+        dataDir=/data/user_de/0/com.android.tv.settings
+        deviceProtectedDataDir=/data/user_de/0/com.android.tv.settings
+        credentialProtectedDataDir=/data/user/0/com.android.tv.settings
+        enabled=true minSdkVersion=23 targetSdkVersion=28 versionCode=1 targetSandboxVersion=1
+        supportsRtl=true
+        fullBackupContent=true
+        HiddenApiEnforcementPolicy=0
+  Activity #12:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=true
+    ActivityInfo:
+      name=com.android.tv.settings.accounts.AccountSyncActivity
+      packageName=com.android.tv.settings
+      enabled=true exported=true directBootAware=true
+      taskAffinity=com.android.tv.settings targetActivity=null persistableMode=PERSIST_ROOT_ONLY
+      launchMode=0 flags=0x220 theme=0x7f1001a2
+      screenOrientation=-1 configChanges=0x73 softInputMode=0x0
+      lockTaskLaunchMode=LOCK_TASK_LAUNCH_MODE_DEFAULT
+      resizeMode=RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION
+      ApplicationInfo:
+        packageName=com.android.tv.settings
+        labelRes=0x7f0f0362 nonLocalizedLabel=null icon=0x7f080102 banner=0x7f080091
+        processName=com.android.tv.settings
+        taskAffinity=com.android.tv.settings
+        uid=1000 flags=0x38c8be45 privateFlags=0x101068 theme=0x7f1001a0
+        requiresSmallestWidthDp=0 compatibleWidthLimitDp=0 largestWidthLimitDp=0
+        sourceDir=/system/priv-app/TvSettings/TvSettings.apk
+        seinfo=platform:privapp:targetSdkVersion=23
+        seinfoUser=:complete
+        dataDir=/data/user_de/0/com.android.tv.settings
+        deviceProtectedDataDir=/data/user_de/0/com.android.tv.settings
+        credentialProtectedDataDir=/data/user/0/com.android.tv.settings
+        enabled=true minSdkVersion=23 targetSdkVersion=28 versionCode=1 targetSandboxVersion=1
+        supportsRtl=true
+        fullBackupContent=true
+        HiddenApiEnforcementPolicy=0
+  Activity #13:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=true
+    ActivityInfo:
+      name=com.android.tv.settings.device.apps.AppsActivity
+      packageName=com.android.tv.settings
+      enabled=true exported=true directBootAware=true
+      taskAffinity=com.android.tv.settings targetActivity=null persistableMode=PERSIST_ROOT_ONLY
+      launchMode=0 flags=0x220 theme=0x7f1001a2
+      screenOrientation=-1 configChanges=0x73 softInputMode=0x0
+      lockTaskLaunchMode=LOCK_TASK_LAUNCH_MODE_DEFAULT
+      resizeMode=RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION
+      ApplicationInfo:
+        packageName=com.android.tv.settings
+        labelRes=0x7f0f0362 nonLocalizedLabel=null icon=0x7f080102 banner=0x7f080091
+        processName=com.android.tv.settings
+        taskAffinity=com.android.tv.settings
+        uid=1000 flags=0x38c8be45 privateFlags=0x101068 theme=0x7f1001a0
+        requiresSmallestWidthDp=0 compatibleWidthLimitDp=0 largestWidthLimitDp=0
+        sourceDir=/system/priv-app/TvSettings/TvSettings.apk
+        seinfo=platform:privapp:targetSdkVersion=23
+        seinfoUser=:complete
+        dataDir=/data/user_de/0/com.android.tv.settings
+        deviceProtectedDataDir=/data/user_de/0/com.android.tv.settings
+        credentialProtectedDataDir=/data/user/0/com.android.tv.settings
+        enabled=true minSdkVersion=23 targetSdkVersion=28 versionCode=1 targetSandboxVersion=1
+        supportsRtl=true
+        fullBackupContent=true
+        HiddenApiEnforcementPolicy=0
+  Activity #14:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=true
+    ActivityInfo:
+      name=com.android.tv.settings.device.apps.AllAppsActivity
+      packageName=com.android.tv.settings
+      enabled=true exported=true directBootAware=true
+      taskAffinity=com.android.tv.settings targetActivity=null persistableMode=PERSIST_ROOT_ONLY
+      launchMode=0 flags=0x220 theme=0x7f1001a2
+      screenOrientation=-1 configChanges=0x73 softInputMode=0x0
+      lockTaskLaunchMode=LOCK_TASK_LAUNCH_MODE_DEFAULT
+      resizeMode=RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION
+      ApplicationInfo:
+        packageName=com.android.tv.settings
+        labelRes=0x7f0f0362 nonLocalizedLabel=null icon=0x7f080102 banner=0x7f080091
+        processName=com.android.tv.settings
+        taskAffinity=com.android.tv.settings
+        uid=1000 flags=0x38c8be45 privateFlags=0x101068 theme=0x7f1001a0
+        requiresSmallestWidthDp=0 compatibleWidthLimitDp=0 largestWidthLimitDp=0
+        sourceDir=/system/priv-app/TvSettings/TvSettings.apk
+        seinfo=platform:privapp:targetSdkVersion=23
+        seinfoUser=:complete
+        dataDir=/data/user_de/0/com.android.tv.settings
+        deviceProtectedDataDir=/data/user_de/0/com.android.tv.settings
+        credentialProtectedDataDir=/data/user/0/com.android.tv.settings
+        enabled=true minSdkVersion=23 targetSdkVersion=28 versionCode=1 targetSandboxVersion=1
+        supportsRtl=true
+        fullBackupContent=true
+        HiddenApiEnforcementPolicy=0
+  Activity #15:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=true
+    ActivityInfo:
+      name=com.android.tv.settings.device.StorageResetActivity
+      packageName=com.android.tv.settings
+      enabled=true exported=true directBootAware=true
+      taskAffinity=com.android.tv.settings targetActivity=null persistableMode=PERSIST_ROOT_ONLY
+      launchMode=0 flags=0x220 theme=0x7f1001a2
+      screenOrientation=-1 configChanges=0x73 softInputMode=0x0
+      lockTaskLaunchMode=LOCK_TASK_LAUNCH_MODE_DEFAULT
+      resizeMode=RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION
+      ApplicationInfo:
+        packageName=com.android.tv.settings
+        labelRes=0x7f0f0362 nonLocalizedLabel=null icon=0x7f080102 banner=0x7f080091
+        processName=com.android.tv.settings
+        taskAffinity=com.android.tv.settings
+        uid=1000 flags=0x38c8be45 privateFlags=0x101068 theme=0x7f1001a0
+        requiresSmallestWidthDp=0 compatibleWidthLimitDp=0 largestWidthLimitDp=0
+        sourceDir=/system/priv-app/TvSettings/TvSettings.apk
+        seinfo=platform:privapp:targetSdkVersion=23
+        seinfoUser=:complete
+        dataDir=/data/user_de/0/com.android.tv.settings
+        deviceProtectedDataDir=/data/user_de/0/com.android.tv.settings
+        credentialProtectedDataDir=/data/user/0/com.android.tv.settings
+        enabled=true minSdkVersion=23 targetSdkVersion=28 versionCode=1 targetSandboxVersion=1
+        supportsRtl=true
+        fullBackupContent=true
+        HiddenApiEnforcementPolicy=0
+  Activity #16:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=true
+    ActivityInfo:
+      name=com.android.tv.settings.device.sound.SoundActivity
+      packageName=com.android.tv.settings
+      enabled=true exported=true directBootAware=true
+      taskAffinity=com.android.tv.settings targetActivity=null persistableMode=PERSIST_ROOT_ONLY
+      launchMode=0 flags=0x220 theme=0x7f1001a3
+      screenOrientation=-1 configChanges=0x73 softInputMode=0x0
+      lockTaskLaunchMode=LOCK_TASK_LAUNCH_MODE_DEFAULT
+      resizeMode=RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION
+      ApplicationInfo:
+        packageName=com.android.tv.settings
+        labelRes=0x7f0f0362 nonLocalizedLabel=null icon=0x7f080102 banner=0x7f080091
+        processName=com.android.tv.settings
+        taskAffinity=com.android.tv.settings
+        uid=1000 flags=0x38c8be45 privateFlags=0x101068 theme=0x7f1001a0
+        requiresSmallestWidthDp=0 compatibleWidthLimitDp=0 largestWidthLimitDp=0
+        sourceDir=/system/priv-app/TvSettings/TvSettings.apk
+        seinfo=platform:privapp:targetSdkVersion=23
+        seinfoUser=:complete
+        dataDir=/data/user_de/0/com.android.tv.settings
+        deviceProtectedDataDir=/data/user_de/0/com.android.tv.settings
+        credentialProtectedDataDir=/data/user/0/com.android.tv.settings
+        enabled=true minSdkVersion=23 targetSdkVersion=28 versionCode=1 targetSandboxVersion=1
+        supportsRtl=true
+        fullBackupContent=true
+        HiddenApiEnforcementPolicy=0
+  Activity #17:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=true
+    ActivityInfo:
+      name=com.android.tv.settings.device.privacy.PrivacyActivity
+      packageName=com.android.tv.settings
+      enabled=true exported=true directBootAware=true
+      taskAffinity=com.android.tv.settings targetActivity=null persistableMode=PERSIST_ROOT_ONLY
+      launchMode=0 flags=0x220 theme=0x1030055
+      screenOrientation=-1 configChanges=0x73 softInputMode=0x0
+      lockTaskLaunchMode=LOCK_TASK_LAUNCH_MODE_DEFAULT
+      resizeMode=RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION
+      ApplicationInfo:
+        packageName=com.android.tv.settings
+        labelRes=0x7f0f0362 nonLocalizedLabel=null icon=0x7f080102 banner=0x7f080091
+        processName=com.android.tv.settings
+        taskAffinity=com.android.tv.settings
+        uid=1000 flags=0x38c8be45 privateFlags=0x101068 theme=0x7f1001a0
+        requiresSmallestWidthDp=0 compatibleWidthLimitDp=0 largestWidthLimitDp=0
+        sourceDir=/system/priv-app/TvSettings/TvSettings.apk
+        seinfo=platform:privapp:targetSdkVersion=23
+        seinfoUser=:complete
+        dataDir=/data/user_de/0/com.android.tv.settings
+        deviceProtectedDataDir=/data/user_de/0/com.android.tv.settings
+        credentialProtectedDataDir=/data/user/0/com.android.tv.settings
+        enabled=true minSdkVersion=23 targetSdkVersion=28 versionCode=1 targetSandboxVersion=1
+        supportsRtl=true
+        fullBackupContent=true
+        HiddenApiEnforcementPolicy=0
+  Activity #18:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=true
+    ActivityInfo:
+      name=com.android.tv.settings.system.LocationActivity
+      packageName=com.android.tv.settings
+      enabled=true exported=true directBootAware=true
+      taskAffinity=com.android.tv.settings targetActivity=null persistableMode=PERSIST_ROOT_ONLY
+      launchMode=0 flags=0x220 theme=0x7f1001a2
+      screenOrientation=-1 configChanges=0x73 softInputMode=0x0
+      lockTaskLaunchMode=LOCK_TASK_LAUNCH_MODE_DEFAULT
+      resizeMode=RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION
+      ApplicationInfo:
+        packageName=com.android.tv.settings
+        labelRes=0x7f0f0362 nonLocalizedLabel=null icon=0x7f080102 banner=0x7f080091
+        processName=com.android.tv.settings
+        taskAffinity=com.android.tv.settings
+        uid=1000 flags=0x38c8be45 privateFlags=0x101068 theme=0x7f1001a0
+        requiresSmallestWidthDp=0 compatibleWidthLimitDp=0 largestWidthLimitDp=0
+        sourceDir=/system/priv-app/TvSettings/TvSettings.apk
+        seinfo=platform:privapp:targetSdkVersion=23
+        seinfoUser=:complete
+        dataDir=/data/user_de/0/com.android.tv.settings
+        deviceProtectedDataDir=/data/user_de/0/com.android.tv.settings
+        credentialProtectedDataDir=/data/user/0/com.android.tv.settings
+        enabled=true minSdkVersion=23 targetSdkVersion=28 versionCode=1 targetSandboxVersion=1
+        supportsRtl=true
+        fullBackupContent=true
+        HiddenApiEnforcementPolicy=0
+  Activity #19:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=true
+    ActivityInfo:
+      name=com.android.tv.settings.system.development.DevelopmentActivity
+      packageName=com.android.tv.settings
+      enabled=true exported=true directBootAware=true
+      taskAffinity=com.android.tv.settings targetActivity=null persistableMode=PERSIST_ROOT_ONLY
+      launchMode=0 flags=0x220 theme=0x7f1001a2
+      screenOrientation=-1 configChanges=0x73 softInputMode=0x0
+      lockTaskLaunchMode=LOCK_TASK_LAUNCH_MODE_DEFAULT
+      resizeMode=RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION
+      ApplicationInfo:
+        packageName=com.android.tv.settings
+        labelRes=0x7f0f0362 nonLocalizedLabel=null icon=0x7f080102 banner=0x7f080091
+        processName=com.android.tv.settings
+        taskAffinity=com.android.tv.settings
+        uid=1000 flags=0x38c8be45 privateFlags=0x101068 theme=0x7f1001a0
+        requiresSmallestWidthDp=0 compatibleWidthLimitDp=0 largestWidthLimitDp=0
+        sourceDir=/system/priv-app/TvSettings/TvSettings.apk
+        seinfo=platform:privapp:targetSdkVersion=23
+        seinfoUser=:complete
+        dataDir=/data/user_de/0/com.android.tv.settings
+        deviceProtectedDataDir=/data/user_de/0/com.android.tv.settings
+        credentialProtectedDataDir=/data/user/0/com.android.tv.settings
+        enabled=true minSdkVersion=23 targetSdkVersion=28 versionCode=1 targetSandboxVersion=1
+        supportsRtl=true
+        fullBackupContent=true
+        HiddenApiEnforcementPolicy=0
+  Activity #20:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=true
+    ActivityInfo:
+      name=com.android.tv.settings.inputmethod.KeyboardActivity
+      packageName=com.android.tv.settings
+      enabled=true exported=true directBootAware=true
+      taskAffinity=com.android.tv.settings targetActivity=null persistableMode=PERSIST_ROOT_ONLY
+      launchMode=0 flags=0x220 theme=0x7f1001a2
+      screenOrientation=-1 configChanges=0x73 softInputMode=0x0
+      lockTaskLaunchMode=LOCK_TASK_LAUNCH_MODE_DEFAULT
+      resizeMode=RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION
+      ApplicationInfo:
+        packageName=com.android.tv.settings
+        labelRes=0x7f0f0362 nonLocalizedLabel=null icon=0x7f080102 banner=0x7f080091
+        processName=com.android.tv.settings
+        taskAffinity=com.android.tv.settings
+        uid=1000 flags=0x38c8be45 privateFlags=0x101068 theme=0x7f1001a0
+        requiresSmallestWidthDp=0 compatibleWidthLimitDp=0 largestWidthLimitDp=0
+        sourceDir=/system/priv-app/TvSettings/TvSettings.apk
+        seinfo=platform:privapp:targetSdkVersion=23
+        seinfoUser=:complete
+        dataDir=/data/user_de/0/com.android.tv.settings
+        deviceProtectedDataDir=/data/user_de/0/com.android.tv.settings
+        credentialProtectedDataDir=/data/user/0/com.android.tv.settings
+        enabled=true minSdkVersion=23 targetSdkVersion=28 versionCode=1 targetSandboxVersion=1
+        supportsRtl=true
+        fullBackupContent=true
+        HiddenApiEnforcementPolicy=0
+  Activity #21:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=true
+    ActivityInfo:
+      name=com.android.tv.settings.about.AboutActivity
+      packageName=com.android.tv.settings
+      enabled=true exported=true directBootAware=true
+      taskAffinity=com.android.tv.settings targetActivity=null persistableMode=PERSIST_ROOT_ONLY
+      launchMode=0 flags=0x220 theme=0x7f1001a2
+      screenOrientation=-1 configChanges=0x3 softInputMode=0x0
+      lockTaskLaunchMode=LOCK_TASK_LAUNCH_MODE_DEFAULT
+      resizeMode=RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION
+      ApplicationInfo:
+        packageName=com.android.tv.settings
+        labelRes=0x7f0f0362 nonLocalizedLabel=null icon=0x7f080102 banner=0x7f080091
+        processName=com.android.tv.settings
+        taskAffinity=com.android.tv.settings
+        uid=1000 flags=0x38c8be45 privateFlags=0x101068 theme=0x7f1001a0
+        requiresSmallestWidthDp=0 compatibleWidthLimitDp=0 largestWidthLimitDp=0
+        sourceDir=/system/priv-app/TvSettings/TvSettings.apk
+        seinfo=platform:privapp:targetSdkVersion=23
+        seinfoUser=:complete
+        dataDir=/data/user_de/0/com.android.tv.settings
+        deviceProtectedDataDir=/data/user_de/0/com.android.tv.settings
+        credentialProtectedDataDir=/data/user/0/com.android.tv.settings
+        enabled=true minSdkVersion=23 targetSdkVersion=28 versionCode=1 targetSandboxVersion=1
+        supportsRtl=true
+        fullBackupContent=true
+        HiddenApiEnforcementPolicy=0
+  Activity #22:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=true
+    ActivityInfo:
+      name=com.android.tv.settings.about.StatusActivity
+      packageName=com.android.tv.settings
+      processName=com.android.phone
+      enabled=true exported=true directBootAware=true
+      taskAffinity=com.android.tv.settings targetActivity=null persistableMode=PERSIST_ROOT_ONLY
+      launchMode=0 flags=0x220 theme=0x7f1001a2
+      screenOrientation=-1 configChanges=0x3 softInputMode=0x0
+      lockTaskLaunchMode=LOCK_TASK_LAUNCH_MODE_DEFAULT
+      resizeMode=RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION
+      ApplicationInfo:
+        packageName=com.android.tv.settings
+        labelRes=0x7f0f0362 nonLocalizedLabel=null icon=0x7f080102 banner=0x7f080091
+        processName=com.android.tv.settings
+        taskAffinity=com.android.tv.settings
+        uid=1000 flags=0x38c8be45 privateFlags=0x101068 theme=0x7f1001a0
+        requiresSmallestWidthDp=0 compatibleWidthLimitDp=0 largestWidthLimitDp=0
+        sourceDir=/system/priv-app/TvSettings/TvSettings.apk
+        seinfo=platform:privapp:targetSdkVersion=23
+        seinfoUser=:complete
+        dataDir=/data/user_de/0/com.android.tv.settings
+        deviceProtectedDataDir=/data/user_de/0/com.android.tv.settings
+        credentialProtectedDataDir=/data/user/0/com.android.tv.settings
+        enabled=true minSdkVersion=23 targetSdkVersion=28 versionCode=1 targetSandboxVersion=1
+        supportsRtl=true
+        fullBackupContent=true
+        HiddenApiEnforcementPolicy=0
+  Activity #23:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=true
+    ActivityInfo:
+      name=com.android.tv.settings.inputmethod.InputMethodAndSubtypeEnablerActivity
+      packageName=com.android.tv.settings
+      labelRes=0x0 nonLocalizedLabel= icon=0x0 banner=0x0
+      enabled=true exported=true directBootAware=true
+      taskAffinity=com.android.tv.settings targetActivity=null persistableMode=PERSIST_ROOT_ONLY
+      launchMode=0 flags=0x204 theme=0x7f1001a3
+      screenOrientation=-1 configChanges=0x3 softInputMode=0x0
+      lockTaskLaunchMode=LOCK_TASK_LAUNCH_MODE_DEFAULT
+      resizeMode=RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION
+      ApplicationInfo:
+        packageName=com.android.tv.settings
+        labelRes=0x7f0f0362 nonLocalizedLabel=null icon=0x7f080102 banner=0x7f080091
+        processName=com.android.tv.settings
+        taskAffinity=com.android.tv.settings
+        uid=1000 flags=0x38c8be45 privateFlags=0x101068 theme=0x7f1001a0
+        requiresSmallestWidthDp=0 compatibleWidthLimitDp=0 largestWidthLimitDp=0
+        sourceDir=/system/priv-app/TvSettings/TvSettings.apk
+        seinfo=platform:privapp:targetSdkVersion=23
+        seinfoUser=:complete
+        dataDir=/data/user_de/0/com.android.tv.settings
+        deviceProtectedDataDir=/data/user_de/0/com.android.tv.settings
+        credentialProtectedDataDir=/data/user/0/com.android.tv.settings
+        enabled=true minSdkVersion=23 targetSdkVersion=28 versionCode=1 targetSandboxVersion=1
+        supportsRtl=true
+        fullBackupContent=true
+        HiddenApiEnforcementPolicy=0
+  Activity #24:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=true
+    ActivityInfo:
+      name=com.xiaomi.mitv.settings.sound.SoundActivity
+      packageName=com.android.tv.settings
+      enabled=true exported=true directBootAware=true
+      taskAffinity=com.android.tv.settings targetActivity=null persistableMode=PERSIST_ROOT_ONLY
+      launchMode=0 flags=0x220 theme=0x7f1001a3
+      screenOrientation=-1 configChanges=0x73 softInputMode=0x0
+      lockTaskLaunchMode=LOCK_TASK_LAUNCH_MODE_DEFAULT
+      resizeMode=RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION
+      ApplicationInfo:
+        packageName=com.android.tv.settings
+        labelRes=0x7f0f0362 nonLocalizedLabel=null icon=0x7f080102 banner=0x7f080091
+        processName=com.android.tv.settings
+        taskAffinity=com.android.tv.settings
+        uid=1000 flags=0x38c8be45 privateFlags=0x101068 theme=0x7f1001a0
+        requiresSmallestWidthDp=0 compatibleWidthLimitDp=0 largestWidthLimitDp=0
+        sourceDir=/system/priv-app/TvSettings/TvSettings.apk
+        seinfo=platform:privapp:targetSdkVersion=23
+        seinfoUser=:complete
+        dataDir=/data/user_de/0/com.android.tv.settings
+        deviceProtectedDataDir=/data/user_de/0/com.android.tv.settings
+        credentialProtectedDataDir=/data/user/0/com.android.tv.settings
+        enabled=true minSdkVersion=23 targetSdkVersion=28 versionCode=1 targetSandboxVersion=1
+        supportsRtl=true
+        fullBackupContent=true
+        HiddenApiEnforcementPolicy=0
+  Activity #25:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=true
+    ActivityInfo:
+      name=com.google.android.finsky.tvmainactivity.TvMainActivity
+      packageName=com.android.vending
+      labelRes=0x7f140656 nonLocalizedLabel=null icon=0x0 banner=0x0
+      enabled=true exported=true directBootAware=false
+      taskAffinity=com.android.vending targetActivity=null persistableMode=PERSIST_ROOT_ONLY
+      launchMode=2 flags=0x300200 theme=0x7f150246
+      screenOrientation=-1 configChanges=0x3 softInputMode=0x0
+      lockTaskLaunchMode=LOCK_TASK_LAUNCH_MODE_DEFAULT
+      resizeMode=RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION
+      ApplicationInfo:
+        name=com.google.android.finsky.application.tvimpl.TubeskyApplication
+        packageName=com.android.vending
+        labelRes=0x7f1400e5 nonLocalizedLabel=null icon=0x7f110001 banner=0x7f080212
+        className=com.google.android.finsky.application.tvimpl.TubeskyApplication
+        processName=com.android.vending
+        taskAffinity=com.android.vending
+        uid=10024 flags=0x30cabec5 privateFlags=0x1118 theme=0x0
+        requiresSmallestWidthDp=0 compatibleWidthLimitDp=0 largestWidthLimitDp=0
+        sourceDir=/data/app/com.android.vending-326S5umWlcjdpr4Y3C9MUw==/base.apk
+        splitSourceDirs=[/data/app/com.android.vending-326S5umWlcjdpr4Y3C9MUw==/split_config.armeabi_v7a.apk, /data/app/com.android.vending-326S5umWlcjdpr4Y3C9MUw==/split_config.en.apk]
+        seinfo=default:privapp:targetSdkVersion=37
+        seinfoUser=:complete
+        dataDir=/data/user/0/com.android.vending
+        deviceProtectedDataDir=/data/user_de/0/com.android.vending
+        credentialProtectedDataDir=/data/user/0/com.android.vending
+        sharedLibraryFiles=[/system/framework/org.apache.http.legacy.boot.jar]
+        splitClassLoaderNames=[null, null]
+        enabled=true minSdkVersion=24 targetSdkVersion=37 versionCode=85341708 targetSandboxVersion=1
+        supportsRtl=true
+        fullBackupContent=true
+        category=7
+        HiddenApiEnforcementPolicy=2
+  Activity #26:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=true
+    ActivityInfo:
+      name=com.android.vpndialogs.ConfirmDialog
+      packageName=com.android.vpndialogs
+      enabled=true exported=true directBootAware=false
+      taskAffinity=com.android.vpndialogs targetActivity=null persistableMode=PERSIST_ROOT_ONLY
+      launchMode=0 flags=0x200 theme=0x103023a
+      screenOrientation=-1 configChanges=0x3 softInputMode=0x0
+      lockTaskLaunchMode=LOCK_TASK_LAUNCH_MODE_DEFAULT
+      resizeMode=RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION
+      ApplicationInfo:
+        packageName=com.android.vpndialogs
+        labelRes=0x0 nonLocalizedLabel=VpnDialogs icon=0x0 banner=0x0
+        processName=com.android.vpndialogs
+        taskAffinity=com.android.vpndialogs
+        uid=10031 flags=0x30883e45 privateFlags=0x101008 theme=0x0
+        requiresSmallestWidthDp=0 compatibleWidthLimitDp=0 largestWidthLimitDp=0
+        sourceDir=/system/priv-app/VpnDialogs/VpnDialogs.apk
+        seinfo=platform:privapp:targetSdkVersion=28
+        seinfoUser=:complete
+        dataDir=/data/user/0/com.android.vpndialogs
+        deviceProtectedDataDir=/data/user_de/0/com.android.vpndialogs
+        credentialProtectedDataDir=/data/user/0/com.android.vpndialogs
+        enabled=true minSdkVersion=28 targetSdkVersion=28 versionCode=28 targetSandboxVersion=1
+        supportsRtl=false
+        fullBackupContent=true
+        HiddenApiEnforcementPolicy=0
+  Activity #27:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=true
+    ActivityInfo:
+      name=com.droidlogic.tv.settings.display.DisplayActivity
+      packageName=com.droidlogic.tv.settings
+      enabled=true exported=true directBootAware=true
+      taskAffinity=com.droidlogic.tv.settings targetActivity=null persistableMode=PERSIST_ROOT_ONLY
+      launchMode=0 flags=0x200 theme=0x0
+      screenOrientation=-1 configChanges=0x73 softInputMode=0x0
+      lockTaskLaunchMode=LOCK_TASK_LAUNCH_MODE_DEFAULT
+      resizeMode=RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION
+      ApplicationInfo:
+        packageName=com.droidlogic.tv.settings
+        labelRes=0x7f0e012d nonLocalizedLabel=null icon=0x7f0800b2 banner=0x7f08006c
+        processName=com.droidlogic.tv.settings
+        taskAffinity=com.droidlogic.tv.settings
+        uid=1000 flags=0x38c8be45 privateFlags=0x141060 theme=0x7f0f0183
+        requiresSmallestWidthDp=0 compatibleWidthLimitDp=0 largestWidthLimitDp=0
+        sourceDir=/vendor/app/DroidTvSettings/DroidTvSettings.apk
+        seinfo=platform:privapp:targetSdkVersion=23
+        seinfoUser=:complete
+        dataDir=/data/user_de/0/com.droidlogic.tv.settings
+        deviceProtectedDataDir=/data/user_de/0/com.droidlogic.tv.settings
+        credentialProtectedDataDir=/data/user/0/com.droidlogic.tv.settings
+        enabled=true minSdkVersion=23 targetSdkVersion=28 versionCode=1 targetSandboxVersion=1
+        supportsRtl=true
+        fullBackupContent=true
+        HiddenApiEnforcementPolicy=0
+  Activity #28:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=true
+    ActivityInfo:
+      name=com.droidlogic.tv.settings.SoundActivity
+      packageName=com.droidlogic.tv.settings
+      enabled=true exported=true directBootAware=true
+      taskAffinity=com.droidlogic.tv.settings targetActivity=null persistableMode=PERSIST_ROOT_ONLY
+      launchMode=0 flags=0x220 theme=0x7f0f0186
+      screenOrientation=-1 configChanges=0x73 softInputMode=0x0
+      lockTaskLaunchMode=LOCK_TASK_LAUNCH_MODE_DEFAULT
+      resizeMode=RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION
+      ApplicationInfo:
+        packageName=com.droidlogic.tv.settings
+        labelRes=0x7f0e012d nonLocalizedLabel=null icon=0x7f0800b2 banner=0x7f08006c
+        processName=com.droidlogic.tv.settings
+        taskAffinity=com.droidlogic.tv.settings
+        uid=1000 flags=0x38c8be45 privateFlags=0x141060 theme=0x7f0f0183
+        requiresSmallestWidthDp=0 compatibleWidthLimitDp=0 largestWidthLimitDp=0
+        sourceDir=/vendor/app/DroidTvSettings/DroidTvSettings.apk
+        seinfo=platform:privapp:targetSdkVersion=23
+        seinfoUser=:complete
+        dataDir=/data/user_de/0/com.droidlogic.tv.settings
+        deviceProtectedDataDir=/data/user_de/0/com.droidlogic.tv.settings
+        credentialProtectedDataDir=/data/user/0/com.droidlogic.tv.settings
+        enabled=true minSdkVersion=23 targetSdkVersion=28 versionCode=1 targetSandboxVersion=1
+        supportsRtl=true
+        fullBackupContent=true
+        HiddenApiEnforcementPolicy=0
+  Activity #29:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=true
+    ActivityInfo:
+      name=com.google.android.gms.location.settings.LocationAccuracyNonwearableActivity
+      packageName=com.google.android.gms
+      labelRes=0x7f1c0056 nonLocalizedLabel=null icon=0x7f08047a banner=0x0
+      processName=com.google.android.gms.ui
+      enabled=true exported=true directBootAware=false
+      taskAffinity=com.google.android.gms.common.settings targetActivity=null persistableMode=PERSIST_ROOT_ONLY
+      launchMode=0 flags=0x100200 theme=0x7f160be8
+      screenOrientation=-1 configChanges=0x3 softInputMode=0x0
+      lockTaskLaunchMode=LOCK_TASK_LAUNCH_MODE_DEFAULT
+      resizeMode=RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION
+      ApplicationInfo:
+        name=co.g.App
+        packageName=com.google.android.gms
+        labelRes=0x7f1c0024 nonLocalizedLabel=null icon=0x7f08022f banner=0x0
+        className=co.g.App
+        processName=com.google.android.gms
+        taskAffinity=com.google.android.gms
+        uid=10007 flags=0xb0c83ec5 privateFlags=0x1118 theme=0x0
+        requiresSmallestWidthDp=0 compatibleWidthLimitDp=0 largestWidthLimitDp=0
+        sourceDir=/data/app/com.google.android.gms-rhpYNPR6EAphvBQplO9heQ==/base.apk
+        seinfo=default:privapp:targetSdkVersion=28
+        seinfoUser=:complete
+        dataDir=/data/user/0/com.google.android.gms
+        deviceProtectedDataDir=/data/user_de/0/com.google.android.gms
+        credentialProtectedDataDir=/data/user/0/com.google.android.gms
+        enabled=true minSdkVersion=24 targetSdkVersion=37 versionCode=264231112 targetSandboxVersion=1
+        manageSpaceActivityName=co.g.Space
+        supportsRtl=true
+        fullBackupContent=true
+        networkSecurityConfigRes=0x7f190092
+        category=7
+        HiddenApiEnforcementPolicy=2
+  Activity #30:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=true
+    ActivityInfo:
+      name=com.google.android.gms.auth.managed.ui.SetupWorkProfileActivity
+      packageName=com.google.android.gms
+      labelRes=0x7f1c0010 nonLocalizedLabel=null icon=0x7f0807d5 banner=0x0
+      processName=com.google.android.gms.ui
+      enabled=true exported=true directBootAware=false
+      taskAffinity=com.google.android.gms targetActivity=null persistableMode=PERSIST_ROOT_ONLY
+      launchMode=0 flags=0x300200 theme=0x7f160724
+      screenOrientation=-1 configChanges=0xd83 softInputMode=0x0
+      lockTaskLaunchMode=LOCK_TASK_LAUNCH_MODE_DEFAULT
+      resizeMode=RESIZE_MODE_RESIZEABLE
+      ApplicationInfo:
+        name=co.g.App
+        packageName=com.google.android.gms
+        labelRes=0x7f1c0024 nonLocalizedLabel=null icon=0x7f08022f banner=0x0
+        className=co.g.App
+        processName=com.google.android.gms
+        taskAffinity=com.google.android.gms
+        uid=10007 flags=0xb0c83ec5 privateFlags=0x1118 theme=0x0
+        requiresSmallestWidthDp=0 compatibleWidthLimitDp=0 largestWidthLimitDp=0
+        sourceDir=/data/app/com.google.android.gms-rhpYNPR6EAphvBQplO9heQ==/base.apk
+        seinfo=default:privapp:targetSdkVersion=28
+        seinfoUser=:complete
+        dataDir=/data/user/0/com.google.android.gms
+        deviceProtectedDataDir=/data/user_de/0/com.google.android.gms
+        credentialProtectedDataDir=/data/user/0/com.google.android.gms
+        enabled=true minSdkVersion=24 targetSdkVersion=37 versionCode=264231112 targetSandboxVersion=1
+        manageSpaceActivityName=co.g.Space
+        supportsRtl=true
+        fullBackupContent=true
+        networkSecurityConfigRes=0x7f190092
+        category=7
+        HiddenApiEnforcementPolicy=2
+  Activity #31:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=true
+    ActivityInfo:
+      name=com.google.android.gms.people.sync.coreui.ContactsSyncCoreActivity
+      packageName=com.google.android.gms
+      labelRes=0x7f1c005f nonLocalizedLabel=null icon=0x0 banner=0x0
+      processName=com.google.android.gms.ui
+      enabled=true exported=true directBootAware=false
+      taskAffinity=com.google.android.gms.common.settings targetActivity=null persistableMode=PERSIST_ROOT_ONLY
+      launchMode=0 flags=0x200 theme=0x7f161255
+      screenOrientation=-1 configChanges=0x483 softInputMode=0x0
+      lockTaskLaunchMode=LOCK_TASK_LAUNCH_MODE_DEFAULT
+      resizeMode=RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION
+      ApplicationInfo:
+        name=co.g.App
+        packageName=com.google.android.gms
+        labelRes=0x7f1c0024 nonLocalizedLabel=null icon=0x7f08022f banner=0x0
+        className=co.g.App
+        processName=com.google.android.gms
+        taskAffinity=com.google.android.gms
+        uid=10007 flags=0xb0c83ec5 privateFlags=0x1118 theme=0x0
+        requiresSmallestWidthDp=0 compatibleWidthLimitDp=0 largestWidthLimitDp=0
+        sourceDir=/data/app/com.google.android.gms-rhpYNPR6EAphvBQplO9heQ==/base.apk
+        seinfo=default:privapp:targetSdkVersion=28
+        seinfoUser=:complete
+        dataDir=/data/user/0/com.google.android.gms
+        deviceProtectedDataDir=/data/user_de/0/com.google.android.gms
+        credentialProtectedDataDir=/data/user/0/com.google.android.gms
+        enabled=true minSdkVersion=24 targetSdkVersion=37 versionCode=264231112 targetSandboxVersion=1
+        manageSpaceActivityName=co.g.Space
+        supportsRtl=true
+        fullBackupContent=true
+        networkSecurityConfigRes=0x7f190092
+        category=7
+        HiddenApiEnforcementPolicy=2
+  Activity #32:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=true
+    ActivityInfo:
+      name=com.google.android.gms.people.sync.coreui.ContactsSyncCoreToolbarActivity
+      packageName=com.google.android.gms
+      labelRes=0x7f1c005f nonLocalizedLabel=null icon=0x0 banner=0x0
+      processName=com.google.android.gms.ui
+      enabled=true exported=false directBootAware=false
+      taskAffinity=com.google.android.gms.common.settings targetActivity=null persistableMode=PERSIST_ROOT_ONLY
+      launchMode=0 flags=0x200 theme=0x7f161255
+      screenOrientation=-1 configChanges=0x483 softInputMode=0x0
+      lockTaskLaunchMode=LOCK_TASK_LAUNCH_MODE_DEFAULT
+      resizeMode=RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION
+      ApplicationInfo:
+        name=co.g.App
+        packageName=com.google.android.gms
+        labelRes=0x7f1c0024 nonLocalizedLabel=null icon=0x7f08022f banner=0x0
+        className=co.g.App
+        processName=com.google.android.gms
+        taskAffinity=com.google.android.gms
+        uid=10007 flags=0xb0c83ec5 privateFlags=0x1118 theme=0x0
+        requiresSmallestWidthDp=0 compatibleWidthLimitDp=0 largestWidthLimitDp=0
+        sourceDir=/data/app/com.google.android.gms-rhpYNPR6EAphvBQplO9heQ==/base.apk
+        seinfo=default:privapp:targetSdkVersion=28
+        seinfoUser=:complete
+        dataDir=/data/user/0/com.google.android.gms
+        deviceProtectedDataDir=/data/user_de/0/com.google.android.gms
+        credentialProtectedDataDir=/data/user/0/com.google.android.gms
+        enabled=true minSdkVersion=24 targetSdkVersion=37 versionCode=264231112 targetSandboxVersion=1
+        manageSpaceActivityName=co.g.Space
+        supportsRtl=true
+        fullBackupContent=true
+        networkSecurityConfigRes=0x7f190092
+        category=7
+        HiddenApiEnforcementPolicy=2
+  Activity #33:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=true
+    ActivityInfo:
+      name=com.google.android.apps.youtube.tv.activity.ShellActivity
+      packageName=com.google.android.youtube.tv
+      enabled=true exported=true directBootAware=false
+      taskAffinity=com.google.android.youtube.tv targetActivity=null persistableMode=PERSIST_ROOT_ONLY
+      launchMode=0 flags=0x13002a0 theme=0x7f150185
+      screenOrientation=6 configChanges=0x6f3 softInputMode=0x0
+      lockTaskLaunchMode=LOCK_TASK_LAUNCH_MODE_DEFAULT
+      resizeMode=RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION
+      ApplicationInfo:
+        name=com.google.android.apps.youtube.tv.application.TvRoot_Application
+        packageName=com.google.android.youtube.tv
+        labelRes=0x7f140031 nonLocalizedLabel=null icon=0x7f110001 banner=0x7f08007a
+        className=com.google.android.apps.youtube.tv.application.TvRoot_Application
+        processName=com.google.android.youtube.tv
+        taskAffinity=com.google.android.youtube.tv
+        uid=10066 flags=0x2088bec5 privateFlags=0x1110 theme=0x0
+        requiresSmallestWidthDp=0 compatibleWidthLimitDp=0 largestWidthLimitDp=0
+        sourceDir=/data/app/com.google.android.youtube.tv-qjBRWrb3YRBRB9iufzYQkA==/base.apk
+        splitSourceDirs=[/data/app/com.google.android.youtube.tv-qjBRWrb3YRBRB9iufzYQkA==/split_config.armeabi_v7a.apk]
+        seinfo=default:targetSdkVersion=34
+        seinfoUser=:complete
+        dataDir=/data/user/0/com.google.android.youtube.tv
+        deviceProtectedDataDir=/data/user_de/0/com.google.android.youtube.tv
+        credentialProtectedDataDir=/data/user/0/com.google.android.youtube.tv
+        splitClassLoaderNames=[null]
+        enabled=true minSdkVersion=24 targetSdkVersion=34 versionCode=530304320 targetSandboxVersion=1
+        supportsRtl=false
+        fullBackupContent=true
+        HiddenApiEnforcementPolicy=2
+  Activity #34:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=true
+    ActivityInfo:
+      name=com.google.android.apps.youtube.tvmusic.activity.MainActivity
+      packageName=com.google.android.youtube.tvmusic
+      enabled=true exported=true directBootAware=false
+      taskAffinity=null targetActivity=null persistableMode=PERSIST_ROOT_ONLY
+      launchMode=2 flags=0x300280 theme=0x0
+      screenOrientation=6 configChanges=0x6f3 softInputMode=0x0
+      lockTaskLaunchMode=LOCK_TASK_LAUNCH_MODE_DEFAULT
+      resizeMode=RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION
+      ApplicationInfo:
+        name=com.google.android.apps.youtube.tvmusic.application.MusicTvApplication
+        packageName=com.google.android.youtube.tvmusic
+        labelRes=0x7f0f001c nonLocalizedLabel=null icon=0x7f0d0001 banner=0x7f07004f
+        className=com.google.android.apps.youtube.tvmusic.application.MusicTvApplication
+        processName=com.google.android.youtube.tvmusic
+        taskAffinity=null
+        uid=10071 flags=0x2088bec5 privateFlags=0x81010 theme=0x7f100132
+        requiresSmallestWidthDp=0 compatibleWidthLimitDp=0 largestWidthLimitDp=0
+        sourceDir=/data/app/com.google.android.youtube.tvmusic-j-kTVQeQnpUxMaR5mG-wwQ==/base.apk
+        seinfo=default:targetSdkVersion=36
+        seinfoUser=:complete
+        dataDir=/data/user/0/com.google.android.youtube.tvmusic
+        deviceProtectedDataDir=/data/user_de/0/com.google.android.youtube.tvmusic
+        credentialProtectedDataDir=/data/user/0/com.google.android.youtube.tvmusic
+        enabled=true minSdkVersion=24 targetSdkVersion=36 versionCode=112007300 targetSandboxVersion=1
+        supportsRtl=false
+        fullBackupContent=true
+        category=1
+        HiddenApiEnforcementPolicy=2
+  Activity #35:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=true
+    ActivityInfo:
+      name=com.mitv.dream.settings.MiDreamSettingsActivity
+      packageName=com.mitv.dream
+      labelRes=0x0 nonLocalizedLabel=null icon=0x0 banner=0x7f0800ea
+      enabled=true exported=true directBootAware=false
+      taskAffinity=com.mitv.dream targetActivity=null persistableMode=PERSIST_ROOT_ONLY
+      launchMode=1 flags=0x200 theme=0x7f110005
+      screenOrientation=-1 configChanges=0x4a3 softInputMode=0x0
+      lockTaskLaunchMode=LOCK_TASK_LAUNCH_MODE_DEFAULT
+      resizeMode=RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION
+      ApplicationInfo:
+        name=com.mitv.dream.MiDreamApp
+        packageName=com.mitv.dream
+        labelRes=0x7f100029 nonLocalizedLabel=null icon=0x7f0e0000 banner=0x7f0800ea
+        className=com.mitv.dream.MiDreamApp
+        processName=com.mitv.dream
+        taskAffinity=com.mitv.dream
+        uid=10005 flags=0x30c83e45 privateFlags=0x101108 theme=0x7f110005
+        requiresSmallestWidthDp=0 compatibleWidthLimitDp=0 largestWidthLimitDp=0
+        sourceDir=/system/priv-app/MiTVDream/MiTVDream.apk
+        seinfo=platform:privapp:targetSdkVersion=29
+        seinfoUser=:complete
+        dataDir=/data/user/0/com.mitv.dream
+        deviceProtectedDataDir=/data/user_de/0/com.mitv.dream
+        credentialProtectedDataDir=/data/user/0/com.mitv.dream
+        enabled=true minSdkVersion=22 targetSdkVersion=29 versionCode=16 targetSandboxVersion=1
+        supportsRtl=true
+        fullBackupContent=true
+        HiddenApiEnforcementPolicy=0
+  Activity #36:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=true
+    ActivityInfo:
+      name=com.mitv.tvhome.atv.app.BannerLogoA
+      packageName=com.mitv.tvhome.atv
+      labelRes=0x7f110038 nonLocalizedLabel=null icon=0x0 banner=0x7f080072
+      enabled=false exported=true directBootAware=false
+      taskAffinity=.PatchWall targetActivity=com.mitv.tvhome.atv.app.PatchWallActivity persistableMode=PERSIST_ROOT_ONLY
+      launchMode=2 flags=0x4234 theme=0x0
+      screenOrientation=-1 configChanges=0x3 softInputMode=0x0
+      lockTaskLaunchMode=LOCK_TASK_LAUNCH_MODE_DEFAULT
+      resizeMode=RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION
+      ApplicationInfo:
+        name=com.mitv.tvhome.atv.app.TvHomeApplicationAtv
+        packageName=com.mitv.tvhome.atv
+        labelRes=0x7f110038 nonLocalizedLabel=null icon=0x7f0e0002 banner=0x0
+        className=com.mitv.tvhome.atv.app.TvHomeApplicationAtv
+        processName=com.mitv.tvhome.atv
+        taskAffinity=com.mitv.tvhome.atv
+        uid=10032 flags=0x38d83ec5 privateFlags=0x1108 theme=0x7f12000e
+        requiresSmallestWidthDp=0 compatibleWidthLimitDp=0 largestWidthLimitDp=0
+        sourceDir=/data/app/com.mitv.tvhome.atv-_APVi0GKbr3NNFjd0oF0lA==/base.apk
+        seinfo=default:privapp:targetSdkVersion=26
+        seinfoUser=:complete
+        dataDir=/data/user/0/com.mitv.tvhome.atv
+        deviceProtectedDataDir=/data/user_de/0/com.mitv.tvhome.atv
+        credentialProtectedDataDir=/data/user/0/com.mitv.tvhome.atv
+        enabled=true minSdkVersion=23 targetSdkVersion=26 versionCode=147 targetSandboxVersion=1
+        supportsRtl=true
+        fullBackupContent=true
+        HiddenApiEnforcementPolicy=3
+  Activity #37:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=true
+    ActivityInfo:
+      name=com.mitv.tvhome.atv.app.GTSActivity
+      packageName=com.mitv.tvhome.atv
+      enabled=true exported=true directBootAware=false
+      taskAffinity=com.mitv.tvhome.atv targetActivity=null persistableMode=PERSIST_ROOT_ONLY
+      launchMode=1 flags=0x200 theme=0x0
+      screenOrientation=-1 configChanges=0x3 softInputMode=0x0
+      lockTaskLaunchMode=LOCK_TASK_LAUNCH_MODE_DEFAULT
+      resizeMode=RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION
+      ApplicationInfo:
+        name=com.mitv.tvhome.atv.app.TvHomeApplicationAtv
+        packageName=com.mitv.tvhome.atv
+        labelRes=0x7f110038 nonLocalizedLabel=null icon=0x7f0e0002 banner=0x0
+        className=com.mitv.tvhome.atv.app.TvHomeApplicationAtv
+        processName=com.mitv.tvhome.atv
+        taskAffinity=com.mitv.tvhome.atv
+        uid=10032 flags=0x38d83ec5 privateFlags=0x1108 theme=0x7f12000e
+        requiresSmallestWidthDp=0 compatibleWidthLimitDp=0 largestWidthLimitDp=0
+        sourceDir=/data/app/com.mitv.tvhome.atv-_APVi0GKbr3NNFjd0oF0lA==/base.apk
+        seinfo=default:privapp:targetSdkVersion=26
+        seinfoUser=:complete
+        dataDir=/data/user/0/com.mitv.tvhome.atv
+        deviceProtectedDataDir=/data/user_de/0/com.mitv.tvhome.atv
+        credentialProtectedDataDir=/data/user/0/com.mitv.tvhome.atv
+        enabled=true minSdkVersion=23 targetSdkVersion=26 versionCode=147 targetSandboxVersion=1
+        supportsRtl=true
+        fullBackupContent=true
+        HiddenApiEnforcementPolicy=3
+  Activity #38:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=true
+    ActivityInfo:
+      name=com.mitv.tvhome.ErrorActivity
+      packageName=com.mitv.tvhome.atv
+      enabled=true exported=true directBootAware=false
+      taskAffinity=com.mitv.tvhome.atv targetActivity=null persistableMode=PERSIST_ROOT_ONLY
+      launchMode=0 flags=0x200 theme=0x0
+      screenOrientation=-1 configChanges=0x4e3 softInputMode=0x0
+      lockTaskLaunchMode=LOCK_TASK_LAUNCH_MODE_DEFAULT
+      resizeMode=RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION
+      ApplicationInfo:
+        name=com.mitv.tvhome.atv.app.TvHomeApplicationAtv
+        packageName=com.mitv.tvhome.atv
+        labelRes=0x7f110038 nonLocalizedLabel=null icon=0x7f0e0002 banner=0x0
+        className=com.mitv.tvhome.atv.app.TvHomeApplicationAtv
+        processName=com.mitv.tvhome.atv
+        taskAffinity=com.mitv.tvhome.atv
+        uid=10032 flags=0x38d83ec5 privateFlags=0x1108 theme=0x7f12000e
+        requiresSmallestWidthDp=0 compatibleWidthLimitDp=0 largestWidthLimitDp=0
+        sourceDir=/data/app/com.mitv.tvhome.atv-_APVi0GKbr3NNFjd0oF0lA==/base.apk
+        seinfo=default:privapp:targetSdkVersion=26
+        seinfoUser=:complete
+        dataDir=/data/user/0/com.mitv.tvhome.atv
+        deviceProtectedDataDir=/data/user_de/0/com.mitv.tvhome.atv
+        credentialProtectedDataDir=/data/user/0/com.mitv.tvhome.atv
+        enabled=true minSdkVersion=23 targetSdkVersion=26 versionCode=147 targetSandboxVersion=1
+        supportsRtl=true
+        fullBackupContent=true
+        HiddenApiEnforcementPolicy=3
+  Activity #39:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=true
+    ActivityInfo:
+      name=com.mitv.tvlock.TVLockMainActivity
+      packageName=com.mitv.tvlock
+      labelRes=0x7f0f003d nonLocalizedLabel=null icon=0x0 banner=0x0
+      enabled=true exported=true directBootAware=false
+      taskAffinity=com.mitv.tvlock targetActivity=null persistableMode=PERSIST_ROOT_ONLY
+      launchMode=0 flags=0x220 theme=0x7f1001a0
+      screenOrientation=-1 configChanges=0x73 softInputMode=0x0
+      lockTaskLaunchMode=LOCK_TASK_LAUNCH_MODE_DEFAULT
+      resizeMode=RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION
+      ApplicationInfo:
+        packageName=com.mitv.tvlock
+        labelRes=0x7f0f003d nonLocalizedLabel=null icon=0x7f080074 banner=0x0
+        processName=com.mitv.tvlock
+        taskAffinity=com.mitv.tvlock
+        uid=1000 flags=0x30c8be45 privateFlags=0x101008 theme=0x7f10019d
+        requiresSmallestWidthDp=0 compatibleWidthLimitDp=0 largestWidthLimitDp=0
+        sourceDir=/system/priv-app/TvLock/TvLock.apk
+        seinfo=platform:privapp:targetSdkVersion=23
+        seinfoUser=:complete
+        dataDir=/data/user/0/com.mitv.tvlock
+        deviceProtectedDataDir=/data/user_de/0/com.mitv.tvlock
+        credentialProtectedDataDir=/data/user/0/com.mitv.tvlock
+        enabled=true minSdkVersion=28 targetSdkVersion=28 versionCode=1 targetSandboxVersion=1
+        supportsRtl=true
+        fullBackupContent=true
+        HiddenApiEnforcementPolicy=0
+  Activity #40:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=true
+    ActivityInfo:
+      name=com.mitv.tvlock.TVLockSetPasswordActivity
+      packageName=com.mitv.tvlock
+      enabled=true exported=true directBootAware=false
+      taskAffinity=null targetActivity=null persistableMode=PERSIST_NEVER
+      launchMode=2 flags=0x220 theme=0x7f10019d
+      screenOrientation=-1 configChanges=0x73 softInputMode=0x0
+      lockTaskLaunchMode=LOCK_TASK_LAUNCH_MODE_DEFAULT
+      resizeMode=RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION
+      ApplicationInfo:
+        packageName=com.mitv.tvlock
+        labelRes=0x7f0f003d nonLocalizedLabel=null icon=0x7f080074 banner=0x0
+        processName=com.mitv.tvlock
+        taskAffinity=com.mitv.tvlock
+        uid=1000 flags=0x30c8be45 privateFlags=0x101008 theme=0x7f10019d
+        requiresSmallestWidthDp=0 compatibleWidthLimitDp=0 largestWidthLimitDp=0
+        sourceDir=/system/priv-app/TvLock/TvLock.apk
+        seinfo=platform:privapp:targetSdkVersion=23
+        seinfoUser=:complete
+        dataDir=/data/user/0/com.mitv.tvlock
+        deviceProtectedDataDir=/data/user_de/0/com.mitv.tvlock
+        credentialProtectedDataDir=/data/user/0/com.mitv.tvlock
+        enabled=true minSdkVersion=28 targetSdkVersion=28 versionCode=1 targetSandboxVersion=1
+        supportsRtl=true
+        fullBackupContent=true
+        HiddenApiEnforcementPolicy=0
+  Activity #41:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=true
+    ActivityInfo:
+      name=com.mitv.tvlock.TVLockChangePasswordActivity
+      packageName=com.mitv.tvlock
+      enabled=true exported=true directBootAware=false
+      taskAffinity=null targetActivity=null persistableMode=PERSIST_NEVER
+      launchMode=2 flags=0x220 theme=0x7f10019d
+      screenOrientation=-1 configChanges=0x73 softInputMode=0x0
+      lockTaskLaunchMode=LOCK_TASK_LAUNCH_MODE_DEFAULT
+      resizeMode=RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION
+      ApplicationInfo:
+        packageName=com.mitv.tvlock
+        labelRes=0x7f0f003d nonLocalizedLabel=null icon=0x7f080074 banner=0x0
+        processName=com.mitv.tvlock
+        taskAffinity=com.mitv.tvlock
+        uid=1000 flags=0x30c8be45 privateFlags=0x101008 theme=0x7f10019d
+        requiresSmallestWidthDp=0 compatibleWidthLimitDp=0 largestWidthLimitDp=0
+        sourceDir=/system/priv-app/TvLock/TvLock.apk
+        seinfo=platform:privapp:targetSdkVersion=23
+        seinfoUser=:complete
+        dataDir=/data/user/0/com.mitv.tvlock
+        deviceProtectedDataDir=/data/user_de/0/com.mitv.tvlock
+        credentialProtectedDataDir=/data/user/0/com.mitv.tvlock
+        enabled=true minSdkVersion=28 targetSdkVersion=28 versionCode=1 targetSandboxVersion=1
+        supportsRtl=true
+        fullBackupContent=true
+        HiddenApiEnforcementPolicy=0
+  Activity #42:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=true
+    ActivityInfo:
+      name=com.mitv.tvlock.TVLockFactoryPasswordActivity
+      packageName=com.mitv.tvlock
+      enabled=true exported=true directBootAware=false
+      taskAffinity=null targetActivity=null persistableMode=PERSIST_NEVER
+      launchMode=2 flags=0x220 theme=0x7f10019d
+      screenOrientation=-1 configChanges=0x73 softInputMode=0x0
+      lockTaskLaunchMode=LOCK_TASK_LAUNCH_MODE_DEFAULT
+      resizeMode=RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION
+      ApplicationInfo:
+        packageName=com.mitv.tvlock
+        labelRes=0x7f0f003d nonLocalizedLabel=null icon=0x7f080074 banner=0x0
+        processName=com.mitv.tvlock
+        taskAffinity=com.mitv.tvlock
+        uid=1000 flags=0x30c8be45 privateFlags=0x101008 theme=0x7f10019d
+        requiresSmallestWidthDp=0 compatibleWidthLimitDp=0 largestWidthLimitDp=0
+        sourceDir=/system/priv-app/TvLock/TvLock.apk
+        seinfo=platform:privapp:targetSdkVersion=23
+        seinfoUser=:complete
+        dataDir=/data/user/0/com.mitv.tvlock
+        deviceProtectedDataDir=/data/user_de/0/com.mitv.tvlock
+        credentialProtectedDataDir=/data/user/0/com.mitv.tvlock
+        enabled=true minSdkVersion=28 targetSdkVersion=28 versionCode=1 targetSandboxVersion=1
+        supportsRtl=true
+        fullBackupContent=true
+        HiddenApiEnforcementPolicy=0
+  Activity #43:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=true
+    ActivityInfo:
+      name=com.mitv.tvlock.TVLockLoginActivity
+      packageName=com.mitv.tvlock
+      enabled=true exported=true directBootAware=false
+      taskAffinity=com.mitv.tvlock targetActivity=null persistableMode=PERSIST_ROOT_ONLY
+      launchMode=2 flags=0x220 theme=0x7f10019d
+      screenOrientation=-1 configChanges=0x73 softInputMode=0x0
+      lockTaskLaunchMode=LOCK_TASK_LAUNCH_MODE_DEFAULT
+      resizeMode=RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION
+      ApplicationInfo:
+        packageName=com.mitv.tvlock
+        labelRes=0x7f0f003d nonLocalizedLabel=null icon=0x7f080074 banner=0x0
+        processName=com.mitv.tvlock
+        taskAffinity=com.mitv.tvlock
+        uid=1000 flags=0x30c8be45 privateFlags=0x101008 theme=0x7f10019d
+        requiresSmallestWidthDp=0 compatibleWidthLimitDp=0 largestWidthLimitDp=0
+        sourceDir=/system/priv-app/TvLock/TvLock.apk
+        seinfo=platform:privapp:targetSdkVersion=23
+        seinfoUser=:complete
+        dataDir=/data/user/0/com.mitv.tvlock
+        deviceProtectedDataDir=/data/user_de/0/com.mitv.tvlock
+        credentialProtectedDataDir=/data/user/0/com.mitv.tvlock
+        enabled=true minSdkVersion=28 targetSdkVersion=28 versionCode=1 targetSandboxVersion=1
+        supportsRtl=true
+        fullBackupContent=true
+        HiddenApiEnforcementPolicy=0
+  Activity #44:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=true
+    ActivityInfo:
+      name=com.mitv.videoplayer.VideoPlayerActivity
+      packageName=com.mitv.videoplayer
+      labelRes=0x7f110237 nonLocalizedLabel=null icon=0x0 banner=0x0
+      enabled=true exported=true directBootAware=false
+      taskAffinity=com.mitv.videoplayer targetActivity=null persistableMode=PERSIST_ROOT_ONLY
+      launchMode=3 flags=0x300200 theme=0x7f1202ba
+      screenOrientation=10 configChanges=0x24b7 softInputMode=0x0
+      lockTaskLaunchMode=LOCK_TASK_LAUNCH_MODE_DEFAULT
+      resizeMode=RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION
+      ApplicationInfo:
+        name=com.mitv.videoplayer.VideoPlayerApplication
+        packageName=com.mitv.videoplayer
+        labelRes=0x7f110237 nonLocalizedLabel=null icon=0x7f0e0000 banner=0x0
+        className=com.mitv.videoplayer.VideoPlayerApplication
+        processName=com.mitv.videoplayer
+        taskAffinity=com.mitv.videoplayer
+        uid=10014 flags=0x38d83ec5 privateFlags=0x101118 theme=0x0
+        requiresSmallestWidthDp=0 compatibleWidthLimitDp=0 largestWidthLimitDp=0
+        sourceDir=/data/app/com.mitv.videoplayer-T2JsK7oFz_G7hwfHfOYTFQ==/base.apk
+        seinfo=platform:privapp:targetSdkVersion=26
+        seinfoUser=:complete
+        dataDir=/data/user/0/com.mitv.videoplayer
+        deviceProtectedDataDir=/data/user_de/0/com.mitv.videoplayer
+        credentialProtectedDataDir=/data/user/0/com.mitv.videoplayer
+        enabled=true minSdkVersion=21 targetSdkVersion=26 versionCode=322 targetSandboxVersion=1
+        supportsRtl=true
+        fullBackupContent=true
+        HiddenApiEnforcementPolicy=0
+  Activity #45:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=true
+    ActivityInfo:
+      name=com.xiaomi.android.TV.audio.MainActivity
+      packageName=com.xiaomi.android.TV.audio
+      labelRes=0x7f110020 nonLocalizedLabel=null icon=0x0 banner=0x0
+      enabled=true exported=true directBootAware=false
+      taskAffinity=com.xiaomi.android.TV.audio targetActivity=null persistableMode=PERSIST_ROOT_ONLY
+      launchMode=0 flags=0x200 theme=0x0
+      screenOrientation=-1 configChanges=0x3 softInputMode=0x0
+      lockTaskLaunchMode=LOCK_TASK_LAUNCH_MODE_DEFAULT
+      resizeMode=RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION
+      ApplicationInfo:
+        packageName=com.xiaomi.android.TV.audio
+        labelRes=0x7f110020 nonLocalizedLabel=null icon=0x7f0e0000 banner=0x0
+        processName=com.xiaomi.android.TV.audio
+        taskAffinity=com.xiaomi.android.TV.audio
+        uid=1000 flags=0x38c8be45 privateFlags=0x101008 theme=0x1030128
+        requiresSmallestWidthDp=0 compatibleWidthLimitDp=0 largestWidthLimitDp=0
+        sourceDir=/system/priv-app/AudioDebugTool/AudioDebugTool.apk
+        seinfo=platform:privapp:targetSdkVersion=23
+        seinfoUser=:complete
+        dataDir=/data/user/0/com.xiaomi.android.TV.audio
+        deviceProtectedDataDir=/data/user_de/0/com.xiaomi.android.TV.audio
+        credentialProtectedDataDir=/data/user/0/com.xiaomi.android.TV.audio
+        enabled=true minSdkVersion=23 targetSdkVersion=26 versionCode=1 targetSandboxVersion=1
+        supportsRtl=true
+        fullBackupContent=true
+        HiddenApiEnforcementPolicy=0
+  Activity #46:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=true
+    ActivityInfo:
+      name=com.xiaomi.mitv.mediaexplorer.NewScraperMainEntryActivity
+      packageName=com.xiaomi.mitv.mediaexplorer
+      enabled=true exported=true directBootAware=false
+      taskAffinity=com.xiaomi.mitv.mediaexplorer targetActivity=null persistableMode=PERSIST_ROOT_ONLY
+      launchMode=0 flags=0x200 theme=0x0
+      screenOrientation=-1 configChanges=0xf3 softInputMode=0x30
+      lockTaskLaunchMode=LOCK_TASK_LAUNCH_MODE_DEFAULT
+      resizeMode=RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION
+      ApplicationInfo:
+        name=com.xiaomi.mitv.mediaexplorer.App
+        packageName=com.xiaomi.mitv.mediaexplorer
+        labelRes=0x7f0d000c nonLocalizedLabel=null icon=0x7f06004a banner=0x7f060049
+        className=com.xiaomi.mitv.mediaexplorer.App
+        processName=com.xiaomi.mitv.mediaexplorer
+        taskAffinity=com.xiaomi.mitv.mediaexplorer
+        uid=10028 flags=0x30f8b845 privateFlags=0x101108 theme=0x7f0e0000
+        requiresSmallestWidthDp=0 compatibleWidthLimitDp=0 largestWidthLimitDp=0
+        sourceDir=/system/priv-app/TVMediaExplorer/TVMediaExplorer.apk
+        seinfo=platform:privapp:targetSdkVersion=30
+        seinfoUser=:complete
+        dataDir=/data/user/0/com.xiaomi.mitv.mediaexplorer
+        deviceProtectedDataDir=/data/user_de/0/com.xiaomi.mitv.mediaexplorer
+        credentialProtectedDataDir=/data/user/0/com.xiaomi.mitv.mediaexplorer
+        enabled=true minSdkVersion=21 targetSdkVersion=30 versionCode=169 targetSandboxVersion=1
+        supportsRtl=true
+        fullBackupContent=true
+        HiddenApiEnforcementPolicy=0
+  Activity #47:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=false
+    ActivityInfo:
+      name=com.amazon.ignition.IgnitionActivity
+      packageName=com.amazon.amazonvideo.livingroom
+      enabled=true exported=true directBootAware=false
+      taskAffinity=com.amazon.amazonvideo.livingroom targetActivity=com.amazon.ignitionshared.MainActivity persistableMode=PERSIST_ROOT_ONLY
+      launchMode=2 flags=0x1300200 theme=0x0
+      screenOrientation=0 configChanges=0x80b3 softInputMode=0x0
+      lockTaskLaunchMode=LOCK_TASK_LAUNCH_MODE_DEFAULT
+      resizeMode=RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION
+      ApplicationInfo:
+        name=com.amazon.primevideo.PrimeVideoApplication
+        packageName=com.amazon.amazonvideo.livingroom
+        labelRes=0x7f0e001c nonLocalizedLabel=null icon=0x7f0c0000 banner=0x7f07004f
+        className=com.amazon.primevideo.PrimeVideoApplication
+        processName=com.amazon.amazonvideo.livingroom
+        taskAffinity=com.amazon.amazonvideo.livingroom
+        uid=10058 flags=0x20883ec5 privateFlags=0x1110 theme=0x7f0f0111
+        requiresSmallestWidthDp=0 compatibleWidthLimitDp=0 largestWidthLimitDp=0
+        sourceDir=/data/app/com.amazon.amazonvideo.livingroom-H0mWE0-ccOKZ696HY9Jwzg==/base.apk
+        splitSourceDirs=[/data/app/com.amazon.amazonvideo.livingroom-H0mWE0-ccOKZ696HY9Jwzg==/split_config.armeabi_v7a.apk, /data/app/com.amazon.amazonvideo.livingroom-H0mWE0-ccOKZ696HY9Jwzg==/split_config.bn.apk, /data/app/com.amazon.amazonvideo.livingroom-H0mWE0-ccOKZ696HY9Jwzg==/split_config.en.apk, /data/app/com.amazon.amazonvideo.livingroom-H0mWE0-ccOKZ696HY9Jwzg==/split_config.gu.apk, /data/app/com.amazon.amazonvideo.livingroom-H0mWE0-ccOKZ696HY9Jwzg==/split_config.hi.apk, /data/app/com.amazon.amazonvideo.livingroom-H0mWE0-ccOKZ696HY9Jwzg==/split_config.kn.apk, /data/app/com.amazon.amazonvideo.livingroom-H0mWE0-ccOKZ696HY9Jwzg==/split_config.mr.apk, /data/app/com.amazon.amazonvideo.livingroom-H0mWE0-ccOKZ696HY9Jwzg==/split_config.ta.apk, /data/app/com.amazon.amazonvideo.livingroom-H0mWE0-ccOKZ696HY9Jwzg==/split_config.te.apk, /data/app/com.amazon.amazonvideo.livingroom-H0mWE0-ccOKZ696HY9Jwzg==/split_config.tvdpi.apk]
+        seinfo=default:targetSdkVersion=35
+        seinfoUser=:complete
+        dataDir=/data/user/0/com.amazon.amazonvideo.livingroom
+        deviceProtectedDataDir=/data/user_de/0/com.amazon.amazonvideo.livingroom
+        credentialProtectedDataDir=/data/user/0/com.amazon.amazonvideo.livingroom
+        splitClassLoaderNames=[null, null, null, null, null, null, null, null, null, null]
+        enabled=true minSdkVersion=21 targetSdkVersion=35 versionCode=606024130 targetSandboxVersion=1
+        supportsRtl=false
+        fullBackupContent=true
+        HiddenApiEnforcementPolicy=2
+  Activity #48:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=false
+    ActivityInfo:
+      name=com.cooliris.media.Gallery
+      packageName=com.android.gallery3d
+      labelRes=0x7f10001d nonLocalizedLabel=null icon=0x0 banner=0x0
+      enabled=true exported=true directBootAware=false
+      taskAffinity=com.android.gallery3d targetActivity=com.android.gallery3d.app.GalleryActivity persistableMode=PERSIST_ROOT_ONLY
+      launchMode=0 flags=0x300200 theme=0x0
+      screenOrientation=-1 configChanges=0x4a3 softInputMode=0x0
+      lockTaskLaunchMode=LOCK_TASK_LAUNCH_MODE_DEFAULT
+      resizeMode=RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION
+      ApplicationInfo:
+        name=com.android.gallery3d.app.GalleryAppImpl
+        packageName=com.android.gallery3d
+        labelRes=0x7f10001d nonLocalizedLabel=null icon=0x7f0d0001 banner=0x0
+        className=com.android.gallery3d.app.GalleryAppImpl
+        processName=com.android.gallery3d
+        taskAffinity=com.android.gallery3d
+        uid=10068 flags=0x38d8bc45 privateFlags=0x1010 theme=0x7f110039
+        requiresSmallestWidthDp=0 compatibleWidthLimitDp=0 largestWidthLimitDp=0
+        sourceDir=/system/app/Gallery2/Gallery2.apk
+        seinfo=default:targetSdkVersion=24
+        seinfoUser=:complete
+        dataDir=/data/user/0/com.android.gallery3d
+        deviceProtectedDataDir=/data/user_de/0/com.android.gallery3d
+        credentialProtectedDataDir=/data/user/0/com.android.gallery3d
+        enabled=true minSdkVersion=14 targetSdkVersion=24 versionCode=40030 targetSandboxVersion=1
+        supportsRtl=true
+        fullBackupContent=true
+        HiddenApiEnforcementPolicy=3
+  Activity #49:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=false
+    ActivityInfo:
+      name=com.android.providers.calendar.CalendarContentProviderTests
+      packageName=com.android.providers.calendar
+      labelRes=0x0 nonLocalizedLabel=Calendar Content Provider icon=0x0 banner=0x0
+      enabled=true exported=false directBootAware=false
+      taskAffinity=com.android.providers.calendar targetActivity=null persistableMode=PERSIST_ROOT_ONLY
+      launchMode=0 flags=0x200 theme=0x0
+      screenOrientation=-1 configChanges=0x3 softInputMode=0x0
+      lockTaskLaunchMode=LOCK_TASK_LAUNCH_MODE_DEFAULT
+      resizeMode=RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION
+      ApplicationInfo:
+        packageName=com.android.providers.calendar
+        labelRes=0x7f050000 nonLocalizedLabel=null icon=0x7f020000 banner=0x0
+        processName=com.android.providers.calendar
+        taskAffinity=com.android.providers.calendar
+        uid=10029 flags=0x30883e45 privateFlags=0x1008 theme=0x0
+        requiresSmallestWidthDp=0 compatibleWidthLimitDp=0 largestWidthLimitDp=0
+        sourceDir=/system/priv-app/CalendarProvider/CalendarProvider.apk
+        seinfo=default:privapp:targetSdkVersion=28
+        seinfoUser=:complete
+        dataDir=/data/user/0/com.android.providers.calendar
+        deviceProtectedDataDir=/data/user_de/0/com.android.providers.calendar
+        credentialProtectedDataDir=/data/user/0/com.android.providers.calendar
+        enabled=true minSdkVersion=28 targetSdkVersion=28 versionCode=28 targetSandboxVersion=1
+        supportsRtl=false
+        fullBackupContent=true
+        HiddenApiEnforcementPolicy=0
+  Activity #50:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=false
+    ActivityInfo:
+      name=com.android.tv.tuner.setup.LiveTvTunerSetupActivity
+      packageName=com.android.tv
+      labelRes=0x7f0f003c nonLocalizedLabel=null icon=0x0 banner=0x0
+      processName=com.android.tv.tuner
+      enabled=true exported=true directBootAware=false
+      taskAffinity=com.android.tv targetActivity=null persistableMode=PERSIST_ROOT_ONLY
+      launchMode=3 flags=0x200 theme=0x7f10017d
+      screenOrientation=-1 configChanges=0x33 softInputMode=0x0
+      lockTaskLaunchMode=LOCK_TASK_LAUNCH_MODE_DEFAULT
+      resizeMode=RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION
+      ApplicationInfo:
+        name=com.android.tv.app.LiveTvApplication
+        packageName=com.android.tv
+        labelRes=0x7f0f002a nonLocalizedLabel=null icon=0x7f0800fa banner=0x7f0800cf
+        className=com.android.tv.app.LiveTvApplication
+        processName=com.android.tv
+        taskAffinity=com.android.tv
+        uid=1000 flags=0x38c8be45 privateFlags=0x101008 theme=0x7f10017e
+        requiresSmallestWidthDp=0 compatibleWidthLimitDp=0 largestWidthLimitDp=0
+        sourceDir=/system/priv-app/LiveTv/LiveTv.apk
+        seinfo=platform:privapp:targetSdkVersion=23
+        seinfoUser=:complete
+        dataDir=/data/user/0/com.android.tv
+        deviceProtectedDataDir=/data/user_de/0/com.android.tv
+        credentialProtectedDataDir=/data/user/0/com.android.tv
+        enabled=true minSdkVersion=23 targetSdkVersion=26 versionCode=417001130 targetSandboxVersion=1
+        supportsRtl=true
+        fullBackupContent=true
+        HiddenApiEnforcementPolicy=0
+  Activity #51:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=false
+    ActivityInfo:
+      name=com.android.tv.TvActivity
+      packageName=com.android.tv
+      enabled=true exported=true directBootAware=false
+      taskAffinity=com.android.tv targetActivity=null persistableMode=PERSIST_ROOT_ONLY
+      launchMode=0 flags=0x200 theme=0x0
+      screenOrientation=-1 configChanges=0x3 softInputMode=0x0
+      lockTaskLaunchMode=LOCK_TASK_LAUNCH_MODE_DEFAULT
+      resizeMode=RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION
+      ApplicationInfo:
+        name=com.android.tv.app.LiveTvApplication
+        packageName=com.android.tv
+        labelRes=0x7f0f002a nonLocalizedLabel=null icon=0x7f0800fa banner=0x7f0800cf
+        className=com.android.tv.app.LiveTvApplication
+        processName=com.android.tv
+        taskAffinity=com.android.tv
+        uid=1000 flags=0x38c8be45 privateFlags=0x101008 theme=0x7f10017e
+        requiresSmallestWidthDp=0 compatibleWidthLimitDp=0 largestWidthLimitDp=0
+        sourceDir=/system/priv-app/LiveTv/LiveTv.apk
+        seinfo=platform:privapp:targetSdkVersion=23
+        seinfoUser=:complete
+        dataDir=/data/user/0/com.android.tv
+        deviceProtectedDataDir=/data/user_de/0/com.android.tv
+        credentialProtectedDataDir=/data/user/0/com.android.tv
+        enabled=true minSdkVersion=23 targetSdkVersion=26 versionCode=417001130 targetSandboxVersion=1
+        supportsRtl=true
+        fullBackupContent=true
+        HiddenApiEnforcementPolicy=0
+  Activity #52:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=false
+    ActivityInfo:
+      name=com.android.tv.droidlogic.ChannelSearchActivity
+      packageName=com.android.tv
+      labelRes=0x7f0f002a nonLocalizedLabel=null icon=0x0 banner=0x0
+      enabled=true exported=true directBootAware=false
+      taskAffinity=com.android.tv targetActivity=null persistableMode=PERSIST_ROOT_ONLY
+      launchMode=0 flags=0x210 theme=0x7f1000ef
+      screenOrientation=-1 configChanges=0x33 softInputMode=0x20
+      lockTaskLaunchMode=LOCK_TASK_LAUNCH_MODE_DEFAULT
+      resizeMode=RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION
+      ApplicationInfo:
+        name=com.android.tv.app.LiveTvApplication
+        packageName=com.android.tv
+        labelRes=0x7f0f002a nonLocalizedLabel=null icon=0x7f0800fa banner=0x7f0800cf
+        className=com.android.tv.app.LiveTvApplication
+        processName=com.android.tv
+        taskAffinity=com.android.tv
+        uid=1000 flags=0x38c8be45 privateFlags=0x101008 theme=0x7f10017e
+        requiresSmallestWidthDp=0 compatibleWidthLimitDp=0 largestWidthLimitDp=0
+        sourceDir=/system/priv-app/LiveTv/LiveTv.apk
+        seinfo=platform:privapp:targetSdkVersion=23
+        seinfoUser=:complete
+        dataDir=/data/user/0/com.android.tv
+        deviceProtectedDataDir=/data/user_de/0/com.android.tv
+        credentialProtectedDataDir=/data/user/0/com.android.tv
+        enabled=true minSdkVersion=23 targetSdkVersion=26 versionCode=417001130 targetSandboxVersion=1
+        supportsRtl=true
+        fullBackupContent=true
+        HiddenApiEnforcementPolicy=0
+  Activity #53:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=false
+    ActivityInfo:
+      name=com.android.tv.settings.name.DeviceNameSuggestionActivity
+      packageName=com.android.tv.settings
+      enabled=true exported=true directBootAware=true
+      taskAffinity=com.android.tv.settings targetActivity=null persistableMode=PERSIST_ROOT_ONLY
+      launchMode=0 flags=0x220 theme=0x0
+      screenOrientation=-1 configChanges=0x3 softInputMode=0x0
+      lockTaskLaunchMode=LOCK_TASK_LAUNCH_MODE_DEFAULT
+      resizeMode=RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION
+      ApplicationInfo:
+        packageName=com.android.tv.settings
+        labelRes=0x7f0f0362 nonLocalizedLabel=null icon=0x7f080102 banner=0x7f080091
+        processName=com.android.tv.settings
+        taskAffinity=com.android.tv.settings
+        uid=1000 flags=0x38c8be45 privateFlags=0x101068 theme=0x7f1001a0
+        requiresSmallestWidthDp=0 compatibleWidthLimitDp=0 largestWidthLimitDp=0
+        sourceDir=/system/priv-app/TvSettings/TvSettings.apk
+        seinfo=platform:privapp:targetSdkVersion=23
+        seinfoUser=:complete
+        dataDir=/data/user_de/0/com.android.tv.settings
+        deviceProtectedDataDir=/data/user_de/0/com.android.tv.settings
+        credentialProtectedDataDir=/data/user/0/com.android.tv.settings
+        enabled=true minSdkVersion=23 targetSdkVersion=28 versionCode=1 targetSandboxVersion=1
+        supportsRtl=true
+        fullBackupContent=true
+        HiddenApiEnforcementPolicy=0
+  Activity #54:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=false
+    ActivityInfo:
+      name=com.droidlogic.droidlivetv.DroidLiveTvActivity
+      packageName=com.droidlogic.droidlivetv
+      labelRes=0x7f090000 nonLocalizedLabel=null icon=0x0 banner=0x0
+      enabled=true exported=true directBootAware=false
+      taskAffinity=com.droidlogic.droidlivetv targetActivity=null persistableMode=PERSIST_ROOT_ONLY
+      launchMode=0 flags=0x200 theme=0x0
+      screenOrientation=-1 configChanges=0x3 softInputMode=0x0
+      lockTaskLaunchMode=LOCK_TASK_LAUNCH_MODE_DEFAULT
+      resizeMode=RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION
+      ApplicationInfo:
+        packageName=com.droidlogic.droidlivetv
+        labelRes=0x7f090000 nonLocalizedLabel=null icon=0x7f020003 banner=0x0
+        processName=com.droidlogic.droidlivetv
+        taskAffinity=com.droidlogic.droidlivetv
+        uid=1000 flags=0x3088be45 privateFlags=0x141000 theme=0x7f0a0004
+        requiresSmallestWidthDp=0 compatibleWidthLimitDp=0 largestWidthLimitDp=0
+        sourceDir=/vendor/app/DroidLiveTv/DroidLiveTv.apk
+        seinfo=platform:privapp:targetSdkVersion=23
+        seinfoUser=:complete
+        dataDir=/data/user/0/com.droidlogic.droidlivetv
+        deviceProtectedDataDir=/data/user_de/0/com.droidlogic.droidlivetv
+        credentialProtectedDataDir=/data/user/0/com.droidlogic.droidlivetv
+        enabled=true minSdkVersion=22 targetSdkVersion=28 versionCode=1 targetSandboxVersion=1
+        supportsRtl=false
+        fullBackupContent=true
+        HiddenApiEnforcementPolicy=0
+  Activity #55:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=false
+    ActivityInfo:
+      name=com.droidlogic.droidlivetv.shortcut.ShortCutActivity
+      packageName=com.droidlogic.droidlivetv
+      labelRes=0x7f090001 nonLocalizedLabel=null icon=0x0 banner=0x0
+      enabled=true exported=true directBootAware=false
+      taskAffinity=com.droidlogic.droidlivetv targetActivity=null persistableMode=PERSIST_ROOT_ONLY
+      launchMode=0 flags=0x200 theme=0x0
+      screenOrientation=-1 configChanges=0x3 softInputMode=0x0
+      lockTaskLaunchMode=LOCK_TASK_LAUNCH_MODE_DEFAULT
+      resizeMode=RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION
+      ApplicationInfo:
+        packageName=com.droidlogic.droidlivetv
+        labelRes=0x7f090000 nonLocalizedLabel=null icon=0x7f020003 banner=0x0
+        processName=com.droidlogic.droidlivetv
+        taskAffinity=com.droidlogic.droidlivetv
+        uid=1000 flags=0x3088be45 privateFlags=0x141000 theme=0x7f0a0004
+        requiresSmallestWidthDp=0 compatibleWidthLimitDp=0 largestWidthLimitDp=0
+        sourceDir=/vendor/app/DroidLiveTv/DroidLiveTv.apk
+        seinfo=platform:privapp:targetSdkVersion=23
+        seinfoUser=:complete
+        dataDir=/data/user/0/com.droidlogic.droidlivetv
+        deviceProtectedDataDir=/data/user_de/0/com.droidlogic.droidlivetv
+        credentialProtectedDataDir=/data/user/0/com.droidlogic.droidlivetv
+        enabled=true minSdkVersion=22 targetSdkVersion=28 versionCode=1 targetSandboxVersion=1
+        supportsRtl=false
+        fullBackupContent=true
+        HiddenApiEnforcementPolicy=0
+  Activity #56:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=false
+    labelRes=0x7f0e00a4 nonLocalizedLabel=null icon=0x7f080071
+    ActivityInfo:
+      name=com.droidlogic.tv.settings.MainSettings
+      packageName=com.droidlogic.tv.settings
+      labelRes=0x7f0e012d nonLocalizedLabel=null icon=0x0 banner=0x0
+      enabled=true exported=true directBootAware=true
+      taskAffinity=com.droidlogic.tv.settings targetActivity=null persistableMode=PERSIST_ROOT_ONLY
+      launchMode=0 flags=0x220 theme=0x7f0f0186
+      screenOrientation=-1 configChanges=0x73 softInputMode=0x0
+      lockTaskLaunchMode=LOCK_TASK_LAUNCH_MODE_DEFAULT
+      resizeMode=RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION
+      ApplicationInfo:
+        packageName=com.droidlogic.tv.settings
+        labelRes=0x7f0e012d nonLocalizedLabel=null icon=0x7f0800b2 banner=0x7f08006c
+        processName=com.droidlogic.tv.settings
+        taskAffinity=com.droidlogic.tv.settings
+        uid=1000 flags=0x38c8be45 privateFlags=0x141060 theme=0x7f0f0183
+        requiresSmallestWidthDp=0 compatibleWidthLimitDp=0 largestWidthLimitDp=0
+        sourceDir=/vendor/app/DroidTvSettings/DroidTvSettings.apk
+        seinfo=platform:privapp:targetSdkVersion=23
+        seinfoUser=:complete
+        dataDir=/data/user_de/0/com.droidlogic.tv.settings
+        deviceProtectedDataDir=/data/user_de/0/com.droidlogic.tv.settings
+        credentialProtectedDataDir=/data/user/0/com.droidlogic.tv.settings
+        enabled=true minSdkVersion=23 targetSdkVersion=28 versionCode=1 targetSandboxVersion=1
+        supportsRtl=true
+        fullBackupContent=true
+        HiddenApiEnforcementPolicy=0
+  Activity #57:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=false
+    ActivityInfo:
+      name=com.droidlogic.tv.soundeffectsettings.SoundModeActivity
+      packageName=com.droidlogic.tv.soundeffectsettings
+      labelRes=0x7f0e0061 nonLocalizedLabel=null icon=0x0 banner=0x0
+      enabled=true exported=true directBootAware=true
+      taskAffinity=com.droidlogic.tv.soundeffectsettings targetActivity=null persistableMode=PERSIST_ROOT_ONLY
+      launchMode=0 flags=0x220 theme=0x7f0f0185
+      screenOrientation=-1 configChanges=0x73 softInputMode=0x0
+      lockTaskLaunchMode=LOCK_TASK_LAUNCH_MODE_DEFAULT
+      resizeMode=RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION
+      ApplicationInfo:
+        packageName=com.droidlogic.tv.soundeffectsettings
+        labelRes=0x7f0e0061 nonLocalizedLabel=null icon=0x7f08005a banner=0x7f080056
+        processName=com.droidlogic.tv.soundeffectsettings
+        taskAffinity=com.droidlogic.tv.soundeffectsettings
+        uid=1000 flags=0x38c8be45 privateFlags=0x181060 theme=0x7f0f0182
+        requiresSmallestWidthDp=0 compatibleWidthLimitDp=0 largestWidthLimitDp=0
+        sourceDir=/product/app/DroidSoundEffectSettings/DroidSoundEffectSettings.apk
+        seinfo=platform:privapp:targetSdkVersion=23
+        seinfoUser=:complete
+        dataDir=/data/user_de/0/com.droidlogic.tv.soundeffectsettings
+        deviceProtectedDataDir=/data/user_de/0/com.droidlogic.tv.soundeffectsettings
+        credentialProtectedDataDir=/data/user/0/com.droidlogic.tv.soundeffectsettings
+        enabled=true minSdkVersion=23 targetSdkVersion=28 versionCode=1 targetSandboxVersion=1
+        supportsRtl=true
+        fullBackupContent=true
+        HiddenApiEnforcementPolicy=0
+  Activity #58:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=false
+    ActivityInfo:
+      name=com.droidlogic.tvinput.settings.TvSettingsActivity
+      packageName=com.droidlogic.tvinput
+      labelRes=0x7f0a0000 nonLocalizedLabel=null icon=0x0 banner=0x0
+      enabled=true exported=true directBootAware=true
+      taskAffinity=com.droidlogic.tvinput targetActivity=null persistableMode=PERSIST_ROOT_ONLY
+      launchMode=0 flags=0x210 theme=0x7f0b0000
+      screenOrientation=-1 configChanges=0x3 softInputMode=0x20
+      lockTaskLaunchMode=LOCK_TASK_LAUNCH_MODE_DEFAULT
+      resizeMode=RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION
+      ApplicationInfo:
+        name=com.droidlogic.tvinput.TvApplication
+        packageName=com.droidlogic.tvinput
+        labelRes=0x7f0a0000 nonLocalizedLabel=null icon=0x7f020018 banner=0x0
+        className=com.droidlogic.tvinput.TvApplication
+        processName=com.droidlogic.tvinput
+        taskAffinity=com.droidlogic.tvinput
+        uid=1000 flags=0x3088be45 privateFlags=0x181060 theme=0x0
+        requiresSmallestWidthDp=0 compatibleWidthLimitDp=0 largestWidthLimitDp=0
+        sourceDir=/product/app/DroidLogicTvInput/DroidLogicTvInput.apk
+        seinfo=platform:privapp:targetSdkVersion=23
+        seinfoUser=:complete
+        dataDir=/data/user_de/0/com.droidlogic.tvinput
+        deviceProtectedDataDir=/data/user_de/0/com.droidlogic.tvinput
+        credentialProtectedDataDir=/data/user/0/com.droidlogic.tvinput
+        enabled=true minSdkVersion=24 targetSdkVersion=28 versionCode=1 targetSandboxVersion=1
+        supportsRtl=false
+        fullBackupContent=true
+        HiddenApiEnforcementPolicy=0
+  Activity #59:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=false
+    ActivityInfo:
+      name=com.droidlogic.tvinput.shortcut.ShortCutActivity
+      packageName=com.droidlogic.tvinput
+      labelRes=0x7f0a0000 nonLocalizedLabel=null icon=0x0 banner=0x0
+      enabled=true exported=true directBootAware=true
+      taskAffinity=com.droidlogic.tvinput targetActivity=null persistableMode=PERSIST_ROOT_ONLY
+      launchMode=3 flags=0x200 theme=0x7f0b0002
+      screenOrientation=-1 configChanges=0x3 softInputMode=0x0
+      lockTaskLaunchMode=LOCK_TASK_LAUNCH_MODE_DEFAULT
+      resizeMode=RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION
+      ApplicationInfo:
+        name=com.droidlogic.tvinput.TvApplication
+        packageName=com.droidlogic.tvinput
+        labelRes=0x7f0a0000 nonLocalizedLabel=null icon=0x7f020018 banner=0x0
+        className=com.droidlogic.tvinput.TvApplication
+        processName=com.droidlogic.tvinput
+        taskAffinity=com.droidlogic.tvinput
+        uid=1000 flags=0x3088be45 privateFlags=0x181060 theme=0x0
+        requiresSmallestWidthDp=0 compatibleWidthLimitDp=0 largestWidthLimitDp=0
+        sourceDir=/product/app/DroidLogicTvInput/DroidLogicTvInput.apk
+        seinfo=platform:privapp:targetSdkVersion=23
+        seinfoUser=:complete
+        dataDir=/data/user_de/0/com.droidlogic.tvinput
+        deviceProtectedDataDir=/data/user_de/0/com.droidlogic.tvinput
+        credentialProtectedDataDir=/data/user/0/com.droidlogic.tvinput
+        enabled=true minSdkVersion=24 targetSdkVersion=28 versionCode=1 targetSandboxVersion=1
+        supportsRtl=false
+        fullBackupContent=true
+        HiddenApiEnforcementPolicy=0
+  Activity #60:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=false
+    ActivityInfo:
+      name=com.droidlogic.tvinput.settings.ChannelSearchActivity
+      packageName=com.droidlogic.tvinput
+      labelRes=0x7f0a0000 nonLocalizedLabel=null icon=0x0 banner=0x0
+      enabled=true exported=true directBootAware=true
+      taskAffinity=com.droidlogic.tvinput targetActivity=null persistableMode=PERSIST_ROOT_ONLY
+      launchMode=0 flags=0x210 theme=0x7f0b0000
+      screenOrientation=-1 configChanges=0x3 softInputMode=0x20
+      lockTaskLaunchMode=LOCK_TASK_LAUNCH_MODE_DEFAULT
+      resizeMode=RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION
+      ApplicationInfo:
+        name=com.droidlogic.tvinput.TvApplication
+        packageName=com.droidlogic.tvinput
+        labelRes=0x7f0a0000 nonLocalizedLabel=null icon=0x7f020018 banner=0x0
+        className=com.droidlogic.tvinput.TvApplication
+        processName=com.droidlogic.tvinput
+        taskAffinity=com.droidlogic.tvinput
+        uid=1000 flags=0x3088be45 privateFlags=0x181060 theme=0x0
+        requiresSmallestWidthDp=0 compatibleWidthLimitDp=0 largestWidthLimitDp=0
+        sourceDir=/product/app/DroidLogicTvInput/DroidLogicTvInput.apk
+        seinfo=platform:privapp:targetSdkVersion=23
+        seinfoUser=:complete
+        dataDir=/data/user_de/0/com.droidlogic.tvinput
+        deviceProtectedDataDir=/data/user_de/0/com.droidlogic.tvinput
+        credentialProtectedDataDir=/data/user/0/com.droidlogic.tvinput
+        enabled=true minSdkVersion=24 targetSdkVersion=28 versionCode=1 targetSandboxVersion=1
+        supportsRtl=false
+        fullBackupContent=true
+        HiddenApiEnforcementPolicy=0
+  Activity #61:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=false
+    ActivityInfo:
+      name=com.droidlogic.tvinput.settings.HdmiExtendSetupActivity
+      packageName=com.droidlogic.tvinput
+      labelRes=0x7f0a0000 nonLocalizedLabel=null icon=0x0 banner=0x0
+      enabled=true exported=true directBootAware=true
+      taskAffinity=com.droidlogic.tvinput targetActivity=null persistableMode=PERSIST_ROOT_ONLY
+      launchMode=0 flags=0x200 theme=0x0
+      screenOrientation=-1 configChanges=0x3 softInputMode=0x0
+      lockTaskLaunchMode=LOCK_TASK_LAUNCH_MODE_DEFAULT
+      resizeMode=RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION
+      ApplicationInfo:
+        name=com.droidlogic.tvinput.TvApplication
+        packageName=com.droidlogic.tvinput
+        labelRes=0x7f0a0000 nonLocalizedLabel=null icon=0x7f020018 banner=0x0
+        className=com.droidlogic.tvinput.TvApplication
+        processName=com.droidlogic.tvinput
+        taskAffinity=com.droidlogic.tvinput
+        uid=1000 flags=0x3088be45 privateFlags=0x181060 theme=0x0
+        requiresSmallestWidthDp=0 compatibleWidthLimitDp=0 largestWidthLimitDp=0
+        sourceDir=/product/app/DroidLogicTvInput/DroidLogicTvInput.apk
+        seinfo=platform:privapp:targetSdkVersion=23
+        seinfoUser=:complete
+        dataDir=/data/user_de/0/com.droidlogic.tvinput
+        deviceProtectedDataDir=/data/user_de/0/com.droidlogic.tvinput
+        credentialProtectedDataDir=/data/user/0/com.droidlogic.tvinput
+        enabled=true minSdkVersion=24 targetSdkVersion=28 versionCode=1 targetSandboxVersion=1
+        supportsRtl=false
+        fullBackupContent=true
+        HiddenApiEnforcementPolicy=0
+  Activity #62:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=false
+    ActivityInfo:
+      name=com.google.android.accessibility.talkback.preference.GestureChangeNotificationActivity
+      packageName=com.google.android.marvin.talkback
+      enabled=true exported=true directBootAware=true
+      taskAffinity=com.google.android.marvin.talkback targetActivity=null persistableMode=PERSIST_ROOT_ONLY
+      launchMode=0 flags=0x200 theme=0x7f1501bb
+      screenOrientation=-1 configChanges=0x3 softInputMode=0x0
+      lockTaskLaunchMode=LOCK_TASK_LAUNCH_MODE_DEFAULT
+      resizeMode=RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION
+      ApplicationInfo:
+        name=com.google.android.accessibility.talkback.TalkBackApplication
+        packageName=com.google.android.marvin.talkback
+        labelRes=0x7f14006e nonLocalizedLabel=null icon=0x7f0801d5 banner=0x0
+        className=com.google.android.accessibility.talkback.TalkBackApplication
+        processName=com.google.android.marvin.talkback
+        taskAffinity=com.google.android.marvin.talkback
+        uid=10060 flags=0x20cbbec5 privateFlags=0x1100 theme=0x0
+        requiresSmallestWidthDp=0 compatibleWidthLimitDp=0 largestWidthLimitDp=0
+        sourceDir=/data/app/com.google.android.marvin.talkback-28p0jAD3eUECYy28ltiH8A==/base.apk
+        splitSourceDirs=[/data/app/com.google.android.marvin.talkback-28p0jAD3eUECYy28ltiH8A==/split_config.armeabi_v7a.apk, /data/app/com.google.android.marvin.talkback-28p0jAD3eUECYy28ltiH8A==/split_config.en.apk, /data/app/com.google.android.marvin.talkback-28p0jAD3eUECYy28ltiH8A==/split_config.tvdpi.apk]
+        seinfo=default:targetSdkVersion=36
+        seinfoUser=:complete
+        dataDir=/data/user/0/com.google.android.marvin.talkback
+        deviceProtectedDataDir=/data/user_de/0/com.google.android.marvin.talkback
+        credentialProtectedDataDir=/data/user/0/com.google.android.marvin.talkback
+        splitClassLoaderNames=[null, null, null]
+        enabled=true minSdkVersion=26 targetSdkVersion=36 versionCode=60146745 targetSandboxVersion=1
+        supportsRtl=true
+        fullBackupContent=true
+        category=7
+        HiddenApiEnforcementPolicy=2
+  Activity #63:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=false
+    ActivityInfo:
+      name=com.google.android.accessibility.talkback.NotificationActivity
+      packageName=com.google.android.marvin.talkback
+      enabled=true exported=true directBootAware=true
+      taskAffinity=com.google.android.marvin.talkback targetActivity=null persistableMode=PERSIST_ROOT_ONLY
+      launchMode=0 flags=0x200 theme=0x7f1501bb
+      screenOrientation=-1 configChanges=0x3 softInputMode=0x0
+      lockTaskLaunchMode=LOCK_TASK_LAUNCH_MODE_DEFAULT
+      resizeMode=RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION
+      ApplicationInfo:
+        name=com.google.android.accessibility.talkback.TalkBackApplication
+        packageName=com.google.android.marvin.talkback
+        labelRes=0x7f14006e nonLocalizedLabel=null icon=0x7f0801d5 banner=0x0
+        className=com.google.android.accessibility.talkback.TalkBackApplication
+        processName=com.google.android.marvin.talkback
+        taskAffinity=com.google.android.marvin.talkback
+        uid=10060 flags=0x20cbbec5 privateFlags=0x1100 theme=0x0
+        requiresSmallestWidthDp=0 compatibleWidthLimitDp=0 largestWidthLimitDp=0
+        sourceDir=/data/app/com.google.android.marvin.talkback-28p0jAD3eUECYy28ltiH8A==/base.apk
+        splitSourceDirs=[/data/app/com.google.android.marvin.talkback-28p0jAD3eUECYy28ltiH8A==/split_config.armeabi_v7a.apk, /data/app/com.google.android.marvin.talkback-28p0jAD3eUECYy28ltiH8A==/split_config.en.apk, /data/app/com.google.android.marvin.talkback-28p0jAD3eUECYy28ltiH8A==/split_config.tvdpi.apk]
+        seinfo=default:targetSdkVersion=36
+        seinfoUser=:complete
+        dataDir=/data/user/0/com.google.android.marvin.talkback
+        deviceProtectedDataDir=/data/user_de/0/com.google.android.marvin.talkback
+        credentialProtectedDataDir=/data/user/0/com.google.android.marvin.talkback
+        splitClassLoaderNames=[null, null, null]
+        enabled=true minSdkVersion=26 targetSdkVersion=36 versionCode=60146745 targetSandboxVersion=1
+        supportsRtl=true
+        fullBackupContent=true
+        category=7
+        HiddenApiEnforcementPolicy=2
+  Activity #64:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=false
+    ActivityInfo:
+      name=com.google.android.accessibility.talkback.keyboard.TalkBackKeymapChangesActivity
+      packageName=com.google.android.marvin.talkback
+      labelRes=0x7f140357 nonLocalizedLabel=null icon=0x0 banner=0x0
+      enabled=true exported=true directBootAware=false
+      taskAffinity=com.google.android.marvin.talkback targetActivity=null persistableMode=PERSIST_ROOT_ONLY
+      launchMode=1 flags=0x200 theme=0x7f15035c
+      screenOrientation=-1 configChanges=0x3 softInputMode=0x0
+      lockTaskLaunchMode=LOCK_TASK_LAUNCH_MODE_DEFAULT
+      resizeMode=RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION
+      ApplicationInfo:
+        name=com.google.android.accessibility.talkback.TalkBackApplication
+        packageName=com.google.android.marvin.talkback
+        labelRes=0x7f14006e nonLocalizedLabel=null icon=0x7f0801d5 banner=0x0
+        className=com.google.android.accessibility.talkback.TalkBackApplication
+        processName=com.google.android.marvin.talkback
+        taskAffinity=com.google.android.marvin.talkback
+        uid=10060 flags=0x20cbbec5 privateFlags=0x1100 theme=0x0
+        requiresSmallestWidthDp=0 compatibleWidthLimitDp=0 largestWidthLimitDp=0
+        sourceDir=/data/app/com.google.android.marvin.talkback-28p0jAD3eUECYy28ltiH8A==/base.apk
+        splitSourceDirs=[/data/app/com.google.android.marvin.talkback-28p0jAD3eUECYy28ltiH8A==/split_config.armeabi_v7a.apk, /data/app/com.google.android.marvin.talkback-28p0jAD3eUECYy28ltiH8A==/split_config.en.apk, /data/app/com.google.android.marvin.talkback-28p0jAD3eUECYy28ltiH8A==/split_config.tvdpi.apk]
+        seinfo=default:targetSdkVersion=36
+        seinfoUser=:complete
+        dataDir=/data/user/0/com.google.android.marvin.talkback
+        deviceProtectedDataDir=/data/user_de/0/com.google.android.marvin.talkback
+        credentialProtectedDataDir=/data/user/0/com.google.android.marvin.talkback
+        splitClassLoaderNames=[null, null, null]
+        enabled=true minSdkVersion=26 targetSdkVersion=36 versionCode=60146745 targetSandboxVersion=1
+        supportsRtl=true
+        fullBackupContent=true
+        category=7
+        HiddenApiEnforcementPolicy=2
+  Activity #65:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=false
+    ActivityInfo:
+      name=com.google.android.apps.play.games.app.atv.features.home.HomeActivity
+      packageName=com.google.android.play.games
+      labelRes=0x7f1403f5 nonLocalizedLabel=null icon=0x7f110006 banner=0x7f0800b7
+      enabled=true exported=true directBootAware=false
+      taskAffinity=null targetActivity=null persistableMode=PERSIST_ROOT_ONLY
+      launchMode=0 flags=0x200 theme=0x7f1501f8
+      screenOrientation=-1 configChanges=0x63 softInputMode=0x0
+      lockTaskLaunchMode=LOCK_TASK_LAUNCH_MODE_DEFAULT
+      resizeMode=RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION
+      ApplicationInfo:
+        name=com.google.android.apps.play.games.app.atv.core.PlayGamesApplication
+        packageName=com.google.android.play.games
+        labelRes=0x7f1403f6 nonLocalizedLabel=null icon=0x7f110006 banner=0x0
+        className=com.google.android.apps.play.games.app.atv.core.PlayGamesApplication
+        processName=com.google.android.play.games
+        taskAffinity=null
+        uid=10069 flags=0x3088bec5 privateFlags=0x1100 theme=0x0
+        requiresSmallestWidthDp=0 compatibleWidthLimitDp=0 largestWidthLimitDp=0
+        sourceDir=/data/app/com.google.android.play.games-luOeRevQJq8sR0fVeWyuNg==/base.apk
+        splitSourceDirs=[/data/app/com.google.android.play.games-luOeRevQJq8sR0fVeWyuNg==/split_config.en.apk, /data/app/com.google.android.play.games-luOeRevQJq8sR0fVeWyuNg==/split_config.tvdpi.apk]
+        seinfo=default:targetSdkVersion=37
+        seinfoUser=:complete
+        dataDir=/data/user/0/com.google.android.play.games
+        deviceProtectedDataDir=/data/user_de/0/com.google.android.play.games
+        credentialProtectedDataDir=/data/user/0/com.google.android.play.games
+        splitClassLoaderNames=[null, null]
+        enabled=true minSdkVersion=24 targetSdkVersion=37 versionCode=708361470 targetSandboxVersion=1
+        supportsRtl=false
+        fullBackupContent=true
+        HiddenApiEnforcementPolicy=2
+  Activity #66:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=false
+    ActivityInfo:
+      name=com.google.android.tvsetup.app.deferred.DeferredActivity
+      packageName=com.google.android.tungsten.setupwraith
+      enabled=false exported=true directBootAware=false
+      taskAffinity=com.google.android.tungsten.setupwraith targetActivity=null persistableMode=PERSIST_ROOT_ONLY
+      launchMode=0 flags=0x220 theme=0x0
+      screenOrientation=-1 configChanges=0x3 softInputMode=0x0
+      lockTaskLaunchMode=LOCK_TASK_LAUNCH_MODE_DEFAULT
+      resizeMode=RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION
+      ApplicationInfo:
+        name=com.google.android.apps.tv.setupwraith.application.SetupWraithApplication
+        packageName=com.google.android.tungsten.setupwraith
+        labelRes=0x7f12008b nonLocalizedLabel=null icon=0x0 banner=0x0
+        className=com.google.android.apps.tv.setupwraith.application.SetupWraithApplication
+        processName=com.google.android.tungsten.setupwraith
+        taskAffinity=com.google.android.tungsten.setupwraith
+        uid=10023 flags=0x28c83ec5 privateFlags=0x1118 theme=0x7f13027a
+        requiresSmallestWidthDp=0 compatibleWidthLimitDp=0 largestWidthLimitDp=0
+        sourceDir=/data/app/com.google.android.tungsten.setupwraith-cpycA_I3_vTKNdAhajpMAg==/base.apk
+        seinfo=default:privapp:targetSdkVersion=36
+        seinfoUser=:complete
+        dataDir=/data/user/0/com.google.android.tungsten.setupwraith
+        deviceProtectedDataDir=/data/user_de/0/com.google.android.tungsten.setupwraith
+        credentialProtectedDataDir=/data/user/0/com.google.android.tungsten.setupwraith
+        enabled=true minSdkVersion=28 targetSdkVersion=36 versionCode=2018124228 targetSandboxVersion=1
+        supportsRtl=true
+        fullBackupContent=true
+        category=7
+        HiddenApiEnforcementPolicy=0
+  Activity #67:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=false
+    ActivityInfo:
+      name=com.google.android.videos.tv.presenter.activity.TvLauncherActivity
+      packageName=com.google.android.videos
+      labelRes=0x7f140073 nonLocalizedLabel=null icon=0x0 banner=0x0
+      enabled=true exported=true directBootAware=false
+      taskAffinity=com.google.android.videos targetActivity=com.google.android.apps.play.movies.tv.presenter.activity.TvLauncherActivity persistableMode=PERSIST_ROOT_ONLY
+      launchMode=0 flags=0x200 theme=0x7f150736
+      screenOrientation=-1 configChanges=0x3 softInputMode=0x0
+      lockTaskLaunchMode=LOCK_TASK_LAUNCH_MODE_DEFAULT
+      resizeMode=RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION
+      ApplicationInfo:
+        name=com.google.android.apps.play.movies.tv.TvVideosApplication
+        packageName=com.google.android.videos
+        labelRes=0x7f140319 nonLocalizedLabel=null icon=0x7f110003 banner=0x7f110006
+        className=com.google.android.apps.play.movies.tv.TvVideosApplication
+        processName=com.google.android.videos
+        taskAffinity=com.google.android.videos
+        uid=10059 flags=0x20dbbcc5 privateFlags=0x1110 theme=0x7f150026
+        requiresSmallestWidthDp=0 compatibleWidthLimitDp=0 largestWidthLimitDp=0
+        sourceDir=/data/app/com.google.android.videos-Xj7dP1MCZTWymeCMLBRCTw==/base.apk
+        splitSourceDirs=[/data/app/com.google.android.videos-Xj7dP1MCZTWymeCMLBRCTw==/split_config.armeabi_v7a.apk, /data/app/com.google.android.videos-Xj7dP1MCZTWymeCMLBRCTw==/split_config.tvdpi.apk]
+        seinfo=default:targetSdkVersion=33
+        seinfoUser=:complete
+        dataDir=/data/user/0/com.google.android.videos
+        deviceProtectedDataDir=/data/user_de/0/com.google.android.videos
+        credentialProtectedDataDir=/data/user/0/com.google.android.videos
+        sharedLibraryFiles=[/system/framework/org.apache.http.legacy.boot.jar]
+        splitClassLoaderNames=[null, null]
+        enabled=true minSdkVersion=23 targetSdkVersion=33 versionCode=44015257 targetSandboxVersion=1
+        supportsRtl=true
+        fullBackupContent=true
+        category=2
+        HiddenApiEnforcementPolicy=2
+  Activity #68:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=false
+    ActivityInfo:
+      name=com.google.android.apps.play.movies.tv.usecase.tvinput.epg.TvInputSetupActivity
+      packageName=com.google.android.videos
+      enabled=true exported=true directBootAware=false
+      taskAffinity=com.google.android.videos targetActivity=null persistableMode=PERSIST_ROOT_ONLY
+      launchMode=0 flags=0x200 theme=0x7f1502d7
+      screenOrientation=-1 configChanges=0x3 softInputMode=0x0
+      lockTaskLaunchMode=LOCK_TASK_LAUNCH_MODE_DEFAULT
+      resizeMode=RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION
+      ApplicationInfo:
+        name=com.google.android.apps.play.movies.tv.TvVideosApplication
+        packageName=com.google.android.videos
+        labelRes=0x7f140319 nonLocalizedLabel=null icon=0x7f110003 banner=0x7f110006
+        className=com.google.android.apps.play.movies.tv.TvVideosApplication
+        processName=com.google.android.videos
+        taskAffinity=com.google.android.videos
+        uid=10059 flags=0x20dbbcc5 privateFlags=0x1110 theme=0x7f150026
+        requiresSmallestWidthDp=0 compatibleWidthLimitDp=0 largestWidthLimitDp=0
+        sourceDir=/data/app/com.google.android.videos-Xj7dP1MCZTWymeCMLBRCTw==/base.apk
+        splitSourceDirs=[/data/app/com.google.android.videos-Xj7dP1MCZTWymeCMLBRCTw==/split_config.armeabi_v7a.apk, /data/app/com.google.android.videos-Xj7dP1MCZTWymeCMLBRCTw==/split_config.tvdpi.apk]
+        seinfo=default:targetSdkVersion=33
+        seinfoUser=:complete
+        dataDir=/data/user/0/com.google.android.videos
+        deviceProtectedDataDir=/data/user_de/0/com.google.android.videos
+        credentialProtectedDataDir=/data/user/0/com.google.android.videos
+        sharedLibraryFiles=[/system/framework/org.apache.http.legacy.boot.jar]
+        splitClassLoaderNames=[null, null]
+        enabled=true minSdkVersion=23 targetSdkVersion=33 versionCode=44015257 targetSandboxVersion=1
+        supportsRtl=true
+        fullBackupContent=true
+        category=2
+        HiddenApiEnforcementPolicy=2
+  Activity #69:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=false
+    ActivityInfo:
+      name=com.google.android.videos.tv.usecase.tvinput.epg.TvInputSetupActivity
+      packageName=com.google.android.videos
+      enabled=true exported=true directBootAware=false
+      taskAffinity=com.google.android.videos targetActivity=com.google.android.apps.play.movies.tv.usecase.tvinput.epg.TvInputSetupActivity persistableMode=PERSIST_ROOT_ONLY
+      launchMode=0 flags=0x200 theme=0x7f1502d7
+      screenOrientation=-1 configChanges=0x3 softInputMode=0x0
+      lockTaskLaunchMode=LOCK_TASK_LAUNCH_MODE_DEFAULT
+      resizeMode=RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION
+      ApplicationInfo:
+        name=com.google.android.apps.play.movies.tv.TvVideosApplication
+        packageName=com.google.android.videos
+        labelRes=0x7f140319 nonLocalizedLabel=null icon=0x7f110003 banner=0x7f110006
+        className=com.google.android.apps.play.movies.tv.TvVideosApplication
+        processName=com.google.android.videos
+        taskAffinity=com.google.android.videos
+        uid=10059 flags=0x20dbbcc5 privateFlags=0x1110 theme=0x7f150026
+        requiresSmallestWidthDp=0 compatibleWidthLimitDp=0 largestWidthLimitDp=0
+        sourceDir=/data/app/com.google.android.videos-Xj7dP1MCZTWymeCMLBRCTw==/base.apk
+        splitSourceDirs=[/data/app/com.google.android.videos-Xj7dP1MCZTWymeCMLBRCTw==/split_config.armeabi_v7a.apk, /data/app/com.google.android.videos-Xj7dP1MCZTWymeCMLBRCTw==/split_config.tvdpi.apk]
+        seinfo=default:targetSdkVersion=33
+        seinfoUser=:complete
+        dataDir=/data/user/0/com.google.android.videos
+        deviceProtectedDataDir=/data/user_de/0/com.google.android.videos
+        credentialProtectedDataDir=/data/user/0/com.google.android.videos
+        sharedLibraryFiles=[/system/framework/org.apache.http.legacy.boot.jar]
+        splitClassLoaderNames=[null, null]
+        enabled=true minSdkVersion=23 targetSdkVersion=33 versionCode=44015257 targetSandboxVersion=1
+        supportsRtl=true
+        fullBackupContent=true
+        category=2
+        HiddenApiEnforcementPolicy=2
+  Activity #70:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=false
+    ActivityInfo:
+      name=com.mitv.gallery.activity.HomePageActivity
+      packageName=com.mitv.gallery
+      labelRes=0x0 nonLocalizedLabel=null icon=0x7f080097 banner=0x7f080098
+      enabled=true exported=true directBootAware=false
+      taskAffinity=com.mitv.gallery targetActivity=null persistableMode=PERSIST_ROOT_ONLY
+      launchMode=0 flags=0x200 theme=0x0
+      screenOrientation=-1 configChanges=0x3 softInputMode=0x20
+      lockTaskLaunchMode=LOCK_TASK_LAUNCH_MODE_DEFAULT
+      resizeMode=RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION
+      ApplicationInfo:
+        name=com.miui.gallery.GalleryApp
+        packageName=com.mitv.gallery
+        labelRes=0x7f0f004b nonLocalizedLabel=null icon=0x7f080097 banner=0x7f080098
+        className=com.miui.gallery.GalleryApp
+        processName=com.mitv.gallery
+        taskAffinity=com.mitv.gallery
+        uid=10025 flags=0x38f8be45 privateFlags=0x101008 theme=0x7f100005
+        requiresSmallestWidthDp=0 compatibleWidthLimitDp=0 largestWidthLimitDp=0
+        sourceDir=/system/priv-app/MiTVGallery/MiTVGallery.apk
+        seinfo=platform:privapp:targetSdkVersion=29
+        seinfoUser=:complete
+        dataDir=/data/user/0/com.mitv.gallery
+        deviceProtectedDataDir=/data/user_de/0/com.mitv.gallery
+        credentialProtectedDataDir=/data/user/0/com.mitv.gallery
+        enabled=true minSdkVersion=18 targetSdkVersion=29 versionCode=130 targetSandboxVersion=1
+        supportsRtl=true
+        fullBackupContent=true
+        HiddenApiEnforcementPolicy=0
+  Activity #71:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=false
+    ActivityInfo:
+      name=com.netflix.ninja.MainActivity
+      packageName=com.netflix.ninja
+      labelRes=0x7f0f001d nonLocalizedLabel=null icon=0x0 banner=0x7f0d0000
+      enabled=true exported=true directBootAware=false
+      taskAffinity=com.netflix.ninja targetActivity=null persistableMode=PERSIST_ROOT_ONLY
+      launchMode=2 flags=0x300200 theme=0x7f100140
+      screenOrientation=-1 configChanges=0x4000227f softInputMode=0x0
+      lockTaskLaunchMode=LOCK_TASK_LAUNCH_MODE_DEFAULT
+      resizeMode=RESIZE_MODE_UNRESIZEABLE
+      ApplicationInfo:
+        name=com.netflix.ninja.NetflixApplication
+        packageName=com.netflix.ninja
+        labelRes=0x7f0f001d nonLocalizedLabel=null icon=0x7f0d0001 banner=0x7f0d0000
+        className=com.netflix.ninja.NetflixApplication
+        processName=com.netflix.ninja
+        taskAffinity=com.netflix.ninja
+        uid=10049 flags=0x30883ec5 privateFlags=0x1110 theme=0x7f100140
+        requiresSmallestWidthDp=0 compatibleWidthLimitDp=0 largestWidthLimitDp=0
+        sourceDir=/data/app/com.netflix.ninja-GK0Y_hxRFOaefR9za0cnIQ==/base.apk
+        seinfo=default:targetSdkVersion=31
+        seinfoUser=:complete
+        dataDir=/data/user/0/com.netflix.ninja
+        deviceProtectedDataDir=/data/user_de/0/com.netflix.ninja
+        credentialProtectedDataDir=/data/user/0/com.netflix.ninja
+        enabled=true minSdkVersion=22 targetSdkVersion=31 versionCode=12041 targetSandboxVersion=1
+        supportsRtl=false
+        fullBackupContent=true
+        networkSecurityConfigRes=0x7f130001
+        HiddenApiEnforcementPolicy=2
+  Activity #72:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=false
+    ActivityInfo:
+      name=com.xiaomi.mitv.handbook.ui.MainActivity
+      packageName=com.xiaomi.mitv.handbook
+      labelRes=0x7f0f001b nonLocalizedLabel=null icon=0x0 banner=0x7f070060
+      enabled=true exported=true directBootAware=false
+      taskAffinity=com.xiaomi.mitv.handbook targetActivity=null persistableMode=PERSIST_ROOT_ONLY
+      launchMode=2 flags=0x200 theme=0x7f1001d3
+      screenOrientation=-1 configChanges=0x3 softInputMode=0x0
+      lockTaskLaunchMode=LOCK_TASK_LAUNCH_MODE_DEFAULT
+      resizeMode=RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION
+      ApplicationInfo:
+        name=com.xiaomi.mitv.handbook.MainApplication
+        packageName=com.xiaomi.mitv.handbook
+        labelRes=0x7f0f001b nonLocalizedLabel=null icon=0x7f0700b6 banner=0x7f070060
+        className=com.xiaomi.mitv.handbook.MainApplication
+        processName=com.xiaomi.mitv.handbook
+        taskAffinity=com.xiaomi.mitv.handbook
+        uid=10043 flags=0x38c8be45 privateFlags=0x101100 theme=0x0
+        requiresSmallestWidthDp=0 compatibleWidthLimitDp=0 largestWidthLimitDp=0
+        sourceDir=/system/app/MiTVHandbook_IND/MiTVHandbook_IND.apk
+        seinfo=platform:targetSdkVersion=29
+        seinfoUser=:complete
+        dataDir=/data/user/0/com.xiaomi.mitv.handbook
+        deviceProtectedDataDir=/data/user_de/0/com.xiaomi.mitv.handbook
+        credentialProtectedDataDir=/data/user/0/com.xiaomi.mitv.handbook
+        enabled=true minSdkVersion=22 targetSdkVersion=29 versionCode=60000036 targetSandboxVersion=1
+        supportsRtl=true
+        fullBackupContent=true
+        HiddenApiEnforcementPolicy=0
+  Activity #73:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=false
+    ActivityInfo:
+      name=com.xiaomi.mitv.smartshare.wifidisplay.WfdActivity
+      packageName=com.xiaomi.mitv.smartshare
+      labelRes=0x7f090000 nonLocalizedLabel=null icon=0x0 banner=0x0
+      enabled=true exported=true directBootAware=false
+      taskAffinity=com.xiaomi.mitv.smartshare targetActivity=null persistableMode=PERSIST_ROOT_ONLY
+      launchMode=0 flags=0x200 theme=0x0
+      screenOrientation=-1 configChanges=0x4a3 softInputMode=0x0
+      lockTaskLaunchMode=LOCK_TASK_LAUNCH_MODE_DEFAULT
+      resizeMode=RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION
+      ApplicationInfo:
+        name=com.xiaomi.mitv.smartshare.SmartShareApplication
+        packageName=com.xiaomi.mitv.smartshare
+        labelRes=0x7f090000 nonLocalizedLabel=null icon=0x7f050039 banner=0x7f050038
+        className=com.xiaomi.mitv.smartshare.SmartShareApplication
+        processName=com.xiaomi.mitv.smartshare
+        taskAffinity=com.xiaomi.mitv.smartshare
+        uid=1000 flags=0x30d83e45 privateFlags=0x101008 theme=0x7f0a0001
+        requiresSmallestWidthDp=0 compatibleWidthLimitDp=0 largestWidthLimitDp=0
+        sourceDir=/system/priv-app/MiTVMultiCast_india/MiTVMultiCast_india.apk
+        seinfo=platform:privapp:targetSdkVersion=23
+        seinfoUser=:complete
+        dataDir=/data/user/0/com.xiaomi.mitv.smartshare
+        deviceProtectedDataDir=/data/user_de/0/com.xiaomi.mitv.smartshare
+        credentialProtectedDataDir=/data/user/0/com.xiaomi.mitv.smartshare
+        enabled=true minSdkVersion=21 targetSdkVersion=29 versionCode=50 targetSandboxVersion=1
+        supportsRtl=true
+        fullBackupContent=true
+        HiddenApiEnforcementPolicy=0
+  Activity #74:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=false
+    ActivityInfo:
+      name=com.xiaomi.mitv.tvmanager.MainTvManagerActivity
+      packageName=com.xiaomi.mitv.tvmanager
+      labelRes=0x7f0e0007 nonLocalizedLabel=null icon=0x7f07001f banner=0x7f070020
+      enabled=true exported=true directBootAware=false
+      taskAffinity=com.xiaomi.mitv.tvmanager targetActivity=null persistableMode=PERSIST_ROOT_ONLY
+      launchMode=2 flags=0x200 theme=0x0
+      screenOrientation=-1 configChanges=0x3 softInputMode=0x0
+      lockTaskLaunchMode=LOCK_TASK_LAUNCH_MODE_DEFAULT
+      resizeMode=RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION
+      ApplicationInfo:
+        name=com.xiaomi.mitv.tvmanager.ManagerApplication
+        packageName=com.xiaomi.mitv.tvmanager
+        labelRes=0x7f0e0007 nonLocalizedLabel=null icon=0x7f07001f banner=0x7f070020
+        className=com.xiaomi.mitv.tvmanager.ManagerApplication
+        processName=com.xiaomi.mitv.tvmanager
+        taskAffinity=com.xiaomi.mitv.tvmanager
+        uid=1000 flags=0x30c8b845 privateFlags=0x101008 theme=0x7f0f0000
+        requiresSmallestWidthDp=0 compatibleWidthLimitDp=0 largestWidthLimitDp=0
+        sourceDir=/system/priv-app/TVManager/TVManager.apk
+        seinfo=platform:privapp:targetSdkVersion=23
+        seinfoUser=:complete
+        dataDir=/data/user/0/com.xiaomi.mitv.tvmanager
+        deviceProtectedDataDir=/data/user_de/0/com.xiaomi.mitv.tvmanager
+        credentialProtectedDataDir=/data/user/0/com.xiaomi.mitv.tvmanager
+        enabled=true minSdkVersion=19 targetSdkVersion=30 versionCode=126 targetSandboxVersion=1
+        supportsRtl=true
+        fullBackupContent=true
+        HiddenApiEnforcementPolicy=0
+  Activity #75:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=false
+    ActivityInfo:
+      name=com.xiaomi.statistic.TestActivity
+      packageName=com.xiaomi.statistic
+      enabled=true exported=true directBootAware=false
+      taskAffinity=com.xiaomi.statistic targetActivity=null persistableMode=PERSIST_ROOT_ONLY
+      launchMode=0 flags=0x200 theme=0x0
+      screenOrientation=-1 configChanges=0x3 softInputMode=0x0
+      lockTaskLaunchMode=LOCK_TASK_LAUNCH_MODE_DEFAULT
+      resizeMode=RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION
+      ApplicationInfo:
+        name=com.xiaomi.statistic.App
+        packageName=com.xiaomi.statistic
+        className=com.xiaomi.statistic.App
+        processName=com.xiaomi.statistic
+        taskAffinity=com.xiaomi.statistic
+        uid=1000 flags=0x3888be45 privateFlags=0x101000 theme=0x0
+        requiresSmallestWidthDp=0 compatibleWidthLimitDp=0 largestWidthLimitDp=0
+        sourceDir=/system/app/MiTVStat/MiTVStat.apk
+        seinfo=platform:privapp:targetSdkVersion=23
+        seinfoUser=:complete
+        dataDir=/data/user/0/com.xiaomi.statistic
+        deviceProtectedDataDir=/data/user_de/0/com.xiaomi.statistic
+        credentialProtectedDataDir=/data/user/0/com.xiaomi.statistic
+        enabled=true minSdkVersion=26 targetSdkVersion=26 versionCode=1 targetSandboxVersion=1
+        supportsRtl=false
+        fullBackupContent=true
+        HiddenApiEnforcementPolicy=0
+  Activity #76:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=false
+    ActivityInfo:
+      name=com.xiaomi.webview.MainActivity
+      packageName=com.xm.webcontent
+      labelRes=0x7f090001 nonLocalizedLabel=null icon=0x0 banner=0x0
+      enabled=true exported=true directBootAware=false
+      taskAffinity=com.xm.webcontent targetActivity=null persistableMode=PERSIST_ROOT_ONLY
+      launchMode=3 flags=0x200 theme=0x7f0a0003
+      screenOrientation=-1 configChanges=0x4e3 softInputMode=0x0
+      lockTaskLaunchMode=LOCK_TASK_LAUNCH_MODE_DEFAULT
+      resizeMode=RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION
+      ApplicationInfo:
+        name=com.xiaomi.webview.App
+        packageName=com.xm.webcontent
+        labelRes=0x7f090001 nonLocalizedLabel=null icon=0x7f040002 banner=0x0
+        className=com.xiaomi.webview.App
+        processName=com.xm.webcontent
+        taskAffinity=com.xm.webcontent
+        uid=10070 flags=0x38983ec5 privateFlags=0x141000 theme=0x0
+        requiresSmallestWidthDp=0 compatibleWidthLimitDp=0 largestWidthLimitDp=0
+        sourceDir=/data/app/com.xm.webcontent-A9tZoEdrt91q9Mifv8PklQ==/base.apk
+        seinfo=platform:targetSdkVersion=29
+        seinfoUser=:complete
+        dataDir=/data/user/0/com.xm.webcontent
+        deviceProtectedDataDir=/data/user_de/0/com.xm.webcontent
+        credentialProtectedDataDir=/data/user/0/com.xm.webcontent
+        enabled=true minSdkVersion=23 targetSdkVersion=29 versionCode=108 targetSandboxVersion=1
+        supportsRtl=false
+        fullBackupContent=true
+        HiddenApiEnforcementPolicy=0
+  Activity #77:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=false
+    ActivityInfo:
+      name=com.xiaomi.webview.WebViewActivity
+      packageName=com.xm.webcontent
+      enabled=true exported=true directBootAware=false
+      taskAffinity=com.xm.webcontent targetActivity=null persistableMode=PERSIST_ROOT_ONLY
+      launchMode=0 flags=0x200 theme=0x1030011
+      screenOrientation=-1 configChanges=0x4e3 softInputMode=0x0
+      lockTaskLaunchMode=LOCK_TASK_LAUNCH_MODE_DEFAULT
+      resizeMode=RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION
+      ApplicationInfo:
+        name=com.xiaomi.webview.App
+        packageName=com.xm.webcontent
+        labelRes=0x7f090001 nonLocalizedLabel=null icon=0x7f040002 banner=0x0
+        className=com.xiaomi.webview.App
+        processName=com.xm.webcontent
+        taskAffinity=com.xm.webcontent
+        uid=10070 flags=0x38983ec5 privateFlags=0x141000 theme=0x0
+        requiresSmallestWidthDp=0 compatibleWidthLimitDp=0 largestWidthLimitDp=0
+        sourceDir=/data/app/com.xm.webcontent-A9tZoEdrt91q9Mifv8PklQ==/base.apk
+        seinfo=platform:targetSdkVersion=29
+        seinfoUser=:complete
+        dataDir=/data/user/0/com.xm.webcontent
+        deviceProtectedDataDir=/data/user_de/0/com.xm.webcontent
+        credentialProtectedDataDir=/data/user/0/com.xm.webcontent
+        enabled=true minSdkVersion=23 targetSdkVersion=29 versionCode=108 targetSandboxVersion=1
+        supportsRtl=false
+        fullBackupContent=true
+        HiddenApiEnforcementPolicy=0
+  Activity #78:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=false
+    ActivityInfo:
+      name=com.sonyliv.ui.splash.SplashActivity
+      packageName=com.sonyliv
+      enabled=true exported=true directBootAware=false
+      taskAffinity=com.sonyliv targetActivity=null persistableMode=PERSIST_ROOT_ONLY
+      launchMode=1 flags=0x300280 theme=0x7f130179
+      screenOrientation=-1 configChanges=0x3 softInputMode=0x0
+      lockTaskLaunchMode=LOCK_TASK_LAUNCH_MODE_DEFAULT
+      resizeMode=RESIZE_MODE_UNRESIZEABLE
+      ApplicationInfo:
+        name=com.sonyliv.SonyLiveApp
+        packageName=com.sonyliv
+        labelRes=0x7f1200ed nonLocalizedLabel=null icon=0x7f0f0000 banner=0x7f08024d
+        className=com.sonyliv.SonyLiveApp
+        processName=com.sonyliv
+        taskAffinity=com.sonyliv
+        uid=10073 flags=0x38d8be44 privateFlags=0x910 theme=0x7f13000a
+        requiresSmallestWidthDp=0 compatibleWidthLimitDp=0 largestWidthLimitDp=0
+        sourceDir=/data/app/com.sonyliv-Q2KVPvUWlynKQWD1HmfWiQ==/base.apk
+        seinfo=default:targetSdkVersion=33
+        seinfoUser=:complete
+        dataDir=/data/user/0/com.sonyliv
+        deviceProtectedDataDir=/data/user_de/0/com.sonyliv
+        credentialProtectedDataDir=/data/user/0/com.sonyliv
+        enabled=true minSdkVersion=22 targetSdkVersion=33 versionCode=10565 targetSandboxVersion=1
+        supportsRtl=true
+        fullBackupContent=true
+        HiddenApiEnforcementPolicy=2
+  Activity #79:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=false
+    ActivityInfo:
+      name=in.startv.hotstar.ui.splash.TVSplashActivity
+      packageName=in.startv.hotstar
+      enabled=true exported=true directBootAware=false
+      taskAffinity=in.startv.hotstar targetActivity=null persistableMode=PERSIST_ROOT_ONLY
+      launchMode=0 flags=0x300280 theme=0x7f130141
+      screenOrientation=-1 configChanges=0x2007 softInputMode=0x0
+      lockTaskLaunchMode=LOCK_TASK_LAUNCH_MODE_DEFAULT
+      resizeMode=RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION
+      ApplicationInfo:
+        name=in.startv.hotstar.BaseApplication
+        packageName=in.startv.hotstar
+        labelRes=0x7f120229 nonLocalizedLabel=null icon=0x7f0f0001 banner=0x7f080171
+        className=in.startv.hotstar.BaseApplication
+        processName=in.startv.hotstar
+        taskAffinity=in.startv.hotstar
+        uid=10072 flags=0x30d83e44 privateFlags=0x1100 theme=0x7f1301ec
+        requiresSmallestWidthDp=0 compatibleWidthLimitDp=0 largestWidthLimitDp=0
+        sourceDir=/data/app/in.startv.hotstar-UVKBUsq816mKk8DyWJYkug==/base.apk
+        seinfo=default:targetSdkVersion=30
+        seinfoUser=:complete
+        dataDir=/data/user/0/in.startv.hotstar
+        deviceProtectedDataDir=/data/user_de/0/in.startv.hotstar
+        credentialProtectedDataDir=/data/user/0/in.startv.hotstar
+        enabled=true minSdkVersion=19 targetSdkVersion=30 versionCode=1103 targetSandboxVersion=1
+        supportsRtl=true
+        fullBackupContent=true
+        networkSecurityConfigRes=0x7f160000
+        HiddenApiEnforcementPolicy=2
+  Activity #80:
+    priority=-100 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=true
+    ActivityInfo:
+      name=com.google.android.gms.auth.uiflows.addaccount.AccountIntroActivity
+      packageName=com.google.android.gms
+      processName=com.google.android.gms.ui
+      enabled=true exported=true directBootAware=false
+      taskAffinity=com.google.android.gms targetActivity=null persistableMode=PERSIST_ROOT_ONLY
+      launchMode=0 flags=0x100200 theme=0x1030055
+      screenOrientation=-1 configChanges=0x3 softInputMode=0x0
+      lockTaskLaunchMode=LOCK_TASK_LAUNCH_MODE_DEFAULT
+      resizeMode=RESIZE_MODE_RESIZEABLE
+      ApplicationInfo:
+        name=co.g.App
+        packageName=com.google.android.gms
+        labelRes=0x7f1c0024 nonLocalizedLabel=null icon=0x7f08022f banner=0x0
+        className=co.g.App
+        processName=com.google.android.gms
+        taskAffinity=com.google.android.gms
+        uid=10007 flags=0xb0c83ec5 privateFlags=0x1118 theme=0x0
+        requiresSmallestWidthDp=0 compatibleWidthLimitDp=0 largestWidthLimitDp=0
+        sourceDir=/data/app/com.google.android.gms-rhpYNPR6EAphvBQplO9heQ==/base.apk
+        seinfo=default:privapp:targetSdkVersion=28
+        seinfoUser=:complete
+        dataDir=/data/user/0/com.google.android.gms
+        deviceProtectedDataDir=/data/user_de/0/com.google.android.gms
+        credentialProtectedDataDir=/data/user/0/com.google.android.gms
+        enabled=true minSdkVersion=24 targetSdkVersion=37 versionCode=264231112 targetSandboxVersion=1
+        manageSpaceActivityName=co.g.Space
+        supportsRtl=true
+        fullBackupContent=true
+        networkSecurityConfigRes=0x7f190092
+        category=7
+        HiddenApiEnforcementPolicy=2
+  Activity #81:
+    priority=-1000 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=true
+    ActivityInfo:
+      name=com.android.tv.settings.system.FallbackHome
+      packageName=com.android.tv.settings
+      enabled=true exported=true directBootAware=true
+      taskAffinity=com.android.tv.settings targetActivity=null persistableMode=PERSIST_ROOT_ONLY
+      launchMode=0 flags=0x220 theme=0x7f1000b4
+      screenOrientation=-1 configChanges=0x40002ff7 softInputMode=0x0
+      lockTaskLaunchMode=LOCK_TASK_LAUNCH_MODE_DEFAULT
+      resizeMode=RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION
+      ApplicationInfo:
+        packageName=com.android.tv.settings
+        labelRes=0x7f0f0362 nonLocalizedLabel=null icon=0x7f080102 banner=0x7f080091
+        processName=com.android.tv.settings
+        taskAffinity=com.android.tv.settings
+        uid=1000 flags=0x38c8be45 privateFlags=0x101068 theme=0x7f1001a0
+        requiresSmallestWidthDp=0 compatibleWidthLimitDp=0 largestWidthLimitDp=0
+        sourceDir=/system/priv-app/TvSettings/TvSettings.apk
+        seinfo=platform:privapp:targetSdkVersion=23
+        seinfoUser=:complete
+        dataDir=/data/user_de/0/com.android.tv.settings
+        deviceProtectedDataDir=/data/user_de/0/com.android.tv.settings
+        credentialProtectedDataDir=/data/user/0/com.android.tv.settings
+        enabled=true minSdkVersion=23 targetSdkVersion=28 versionCode=1 targetSandboxVersion=1
+        supportsRtl=true
+        fullBackupContent=true
+        HiddenApiEnforcementPolicy=0
