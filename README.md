@@ -1,5 +1,10 @@
 # Xiaomi Mi TV Stick (MDZ-24-AA / dangal) — Deep Forensic Analysis, Hidden Features & Ultimate Lag Fix
 
+> [!CAUTION]
+> **IMPORTANT DISCLAIMER**
+> 
+> This repository and its linked content are strictly for educational and research purposes. We do not support, promote, or encourage any illegal activities or Terms of Service violations. Modifying your ODU/IDU devices or firmware carries inherent risks, including voiding your warranty or permanently bricking your device. Proceed entirely at your own risk. The devices used for this research were obtained from the second-hand/scrap market and are not associated with any active official ISP subscription. We strongly discourage anyone from retaining or modifying equipment that is still under an active service agreement.
+
 [![Platform](https://img.shields.io/badge/Platform-Amlogic%20S805Y%20(txlx)-blue.svg)](https://www.amlogic.com/)
 [![Android](https://img.shields.io/badge/OS-Android%20TV%209.0%20(Pie)-green.svg)](https://android.com)
 [![DRM](https://img.shields.io/badge/Widevine-Level%201%20(L1)-success.svg)]()
